@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}مستكشف النيش{% endblock %}
+{% block head %}{% if jobs and (jobs|selectattr('status','in',['queued','running'])|list) %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
+{% block body %}
+<header class="top"><div><h1>مستكشف النيش 2.0</h1>
+<div class="sub">اكتب النيش الكبير (زي <span class="ltr">medicare</span> أو <span class="ltr">us citizenship test</span>). البرنامج: (1) يجمع كل اللي الأمريكان بيكتبوه فعلاً في بحث يوتيوب عن النيش ده، (2) يقسّمه لـ<b>نيشات فرعية</b> ويعرف <b>نية الباحث</b> و<b>شرايح الجمهور</b>، (3) يبحث في يوتيوب عن كل فرع ويجيب القنوات وأعمارها ومشتركينها، (4) يقيس الطلب والمنافسة والفرصة والفجوة لكل فرع، (5) يقولك النيش قابل للتوسع ولا لأ ويطلّعلك خطة بداية.</div></div></header>
+
+<form method="post" class="card">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="seeds">النيش (نيش في كل سطر لو عايز كذا واحد ورا بعض · ممكن تكتب اسم: نيش)</label>
+  <textarea id="seeds" name="seeds" class="ltr" style="min-height:130px" placeholder="medicare&#10;Citizenship: us citizenship test&#10;Driving (ES): examen de manejo" required></textarea>
+  <div class="row">
+    <div><label for="market">السوق</label><select id="market" name="market">{% for k, m in MARKETS.items() %}<option value="{{ k }}">{{ m.label }}</option>{% endfor %}</select></div>
+    <div><label for="depth">العمق</label><select id="depth" name="depth">{% for k, d in DEPTHS.items() %}<option value="{{ k }}" {{ 'selected' if k == 'deep' }}>{{ d.label }}</option>{% endfor %}</select></div>
+  </div>
+  <p><button class="btn primary">استكشف النيش</button></p>
+  <p class="sub">اكتب النيش <b>بلغة الجمهور</b>: إنجليزي للسوق الإنجليزي، وإسباني للسوق الإسباني. وخليه عام شوية (2–3 كلمات) علشان البرنامج يلاقي الفروع بنفسه.</p>
+</form>
+
+{% if ranked %}
+<h2>ترتيب النيشات</h2>
+<form method="post" action="{{ url_for('explore_combined') }}" class="card">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <div class="tablewrap"><table>
+  <tr><th></th><th>#</th><th>النيش</th><th>الدرجة</th><th></th></tr>
+  {% for j in ranked %}<tr><td><input type="checkbox" name="sel" value="{{ j.id }}" aria-label="اختار {{ j.name }}"></td><td>{{ loop.index }}</td>
+  <td><a href="{{ url_for('explore_report', jid=j.id) }}">{{ j.name }}</a> <span class="sub">{{ MARKETS[j.market].label }}</span></td>
+  <td><b>{{ j.score }}</b>/100</td><td class="sub">{{ j.progress }}</td></tr>{% endfor %}
+  </table></div>
+  <div class="row"><button class="btn" name="fmt" value="json">تحميل المحدد (للمقارنة)</button>
+  <button class="btn primary" name="fmt" value="drive">احفظ المحدد في درايف لـClaude</button></div>
+</form>
+{% endif %}
+
+<h2>الطابور</h2>
+<div class="card"><div class="tablewrap"><table>
+<tr><th>النيش</th><th>الحالة</th><th>الإعدادات</th><th>بدأ</th><th></th></tr>
+{% for j in jobs %}
+<tr>
+  <td><a href="{{ url_for('explore_report', jid=j.id) }}">{{ j.name }}</a>{% if j.name != j.seed %}<div class="sub ltr">{{ j.seed }}</div>{% endif %}</td>
+  <td>{% if j.status == 'done' %}<span class="chip ok">{{ j.progress }}</span>{% elif j.status == 'failed' %}<span class="chip err">فشل</span>{% elif j.status == 'cancelled' %}<span class="chip">اتلغى</span>{% elif j.status == 'running' %}<span class="chip warn">{{ j.progress }}</span>{% else %}<span class="chip warn">في الطابور</span>
+    <form method="post" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn small" name="cancel" value="{{ j.id }}">شيله</button></form>{% endif %}</td>
+  <td class="sub">{{ MARKETS[j.market].label }} · {{ DEPTHS[j.depth].label.split(' (')[0] }}</td>
+  <td class="sub">{{ j.created|cairo }}</td>
+  <td><form method="post" action="{{ url_for('explore_delete', jid=j.id) }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn small">مسح</button></form></td>
+</tr>
+{% else %}<tr><td colspan="5" class="empty">لسه مفيش</td></tr>{% endfor %}
+</table></div></div>
+{% endblock %}

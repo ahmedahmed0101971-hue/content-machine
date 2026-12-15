@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}نيش: {{ job.name }}{% endblock %}
+{% block head %}{% if job.status in ['queued','running'] %}<meta http-equiv="refresh" content="8">{% endif %}
+<style>
+.big{font-size:52px;font-weight:800;line-height:1}.meter{height:9px;border-radius:5px;background:#1a2440;overflow:hidden;margin:3px 0 8px}.meter i{display:block;height:100%}
+.m-d i{background:#34d399}.m-o i{background:#60a5fa}.m-c i{background:#f87171}.m-g i{background:#fbbf24}.m-x i{background:#a78bfa}
+.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.sn{background:#111a2e;border-radius:14px;padding:14px}.sn h3{margin:0 0 4px}.sn .sc{font-size:28px;font-weight:800}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.kpi{background:#111a2e;border-radius:12px;padding:10px}.kpi b{display:block;font-size:19px}.kpi span{font-size:12px;opacity:.75}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.thumbs a{color:inherit;text-decoration:none}.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.thumbs .m{font-size:11px;opacity:.75;direction:ltr;text-align:left}
+.kw{display:inline-block;margin:2px;padding:2px 8px;border-radius:999px;background:#1a2440;font-size:12px;direction:ltr}
+th.sort{cursor:pointer;white-space:nowrap}th.sort:after{content:" ⇅";opacity:.4}
+</style>{% endblock %}
+{% block body %}
+<header class="top"><div><h1>{{ job.name }}</h1><div class="sub"><span class="ltr">{{ job.seed }}</span> · {{ MARKETS[job.market].label }}</div></div></header>
+
+{% if job.status != 'done' %}
+<div class="card">{% if job.status == 'failed' %}<p class="flash err">فشل: {{ job.error }}</p>
+{% else %}<p><span class="chip warn">{{ 'في الطابور، هيبدأ بعد اللي قبله' if job.status == 'queued' else job.progress }}</span></p><p class="sub">الصفحة بتتحدّث لوحدها.</p>{% endif %}</div>
+{% else %}
+{% set n = rep.niche %}
+<div class="row">
+  <a class="btn primary" href="{{ url_for('explore_download', jid=job.id, fmt='xlsx') }}">تحميل Excel (7 شيتات)</a>
+  <a class="btn" href="{{ url_for('explore_download', jid=job.id, fmt='json') }}">JSON</a>
+</div>
+{% if rep.warnings %}<p class="flash warn">{{ rep.warnings|join(' · ') }}</p>{% endif %}
+
+<div class="card">
+  <div class="row" style="align-items:center;gap:22px">
+    <div class="big">{{ n.score }}<span class="sub">/100</span></div>
+    <div><h3 style="margin:0">{{ n.verdict }}</h3><div class="sub">الدرجة = قوة أهم 5 فروع + قابلية التوسع + قيمة الإعلانات</div></div>
+  </div>
+  <p class="sub">قوة أهم الفروع: <b>{{ n.core }}</b></p><div class="meter m-d"><i style="width:{{ n.core }}%"></i></div>
+  <p class="sub">قابلية التوسع (فروع + شرايح جمهور + عدد الكلمات): <b>{{ n.expandability }}</b></p><div class="meter m-x"><i style="width:{{ n.expandability }}%"></i></div>
+  <p class="sub">قيمة الإعلانات: <b>{{ n.monetization.label }}</b></p><div class="meter m-g"><i style="width:{{ n.monetization.score }}%"></i></div>
+  <ul>{% for r in n.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+</div>
+
+<h2>خطة البداية المقترحة</h2>
+<div class="card">
+{% for p in n.roadmap.pillars %}
+  <h3>فرع أساسي {{ loop.index }}: <span class="ltr">{{ p.sub_niche }}</span></h3>
+  <p class="sub">{{ p.format }}{% if p.length_minutes %} · الناجح فيه حوالي {{ p.length_minutes }} دقيقة{% endif %} · {{ p.why }}</p>
+  <p>أول فيديوهات (جمل بحث حقيقية):</p><p>{% for i in p.first_videos %}<span class="kw">{{ i }}</span>{% endfor %}</p>
+{% else %}<p class="empty">مفيش فرع طلبه كفاية يبقى أساسي.</p>{% endfor %}
+{% if n.angles %}<h3>زوايا تتعمل في كل الفروع</h3><p>{% for a in n.angles %}<span class="chip">{{ a.label }} · {{ a.score }}</span> {% endfor %}</p>{% endif %}
+{% if n.roadmap.expansion %}<h3>للتوسع بعد كده</h3><ul>{% for e in n.roadmap.expansion %}<li><span class="ltr">{{ e.sub_niche }}</span> ({{ e.score }}/100): {% for k in e.keywords %}<span class="kw">{{ k }}</span>{% endfor %}</li>{% endfor %}</ul>{% endif %}
+</div>
+
+<h2>شرايح الجمهور ونية البحث</h2>
+<div class="card">
+  <p><b>الشرايح:</b> {% for k, s in n.segments.items() %}<span class="chip {{ 'ok' if s.keywords >= 3 }}">{{ s.label }} · {{ s.keywords }}</span> {% else %}—{% endfor %}</p>
+  <p><b>نية البحث:</b> {% for k, s in n.intents.items() %}<span class="chip">{{ s.label }} · {{ s.keywords }}</span> {% else %}—{% endfor %}</p>
+</div>
+
+<h2>النيشات الفرعية ({{ rep.sub_niches|length }})</h2>
+<div class="subs">
+{% for c in rep.sub_niches %}{% set s = c.scores %}
+<div class="sn">
+  <div class="row between"><h3 class="ltr">{{ c.label }}{% if c.kind == 'angle' %} <span class="chip">زاوية/شريحة</span>{% endif %}</h3><div class="sc">{{ s.total }}</div></div>
+  <div class="sub">الطلب {{ s.demand }}</div><div class="meter m-d"><i style="width:{{ s.demand }}%"></i></div>
+  <div class="sub">الفرصة {{ s.opportunity }}</div><div class="meter m-o"><i style="width:{{ s.opportunity }}%"></i></div>
+  <div class="sub">المنافسة {{ s.competition }} (أقل = أسهل)</div><div class="meter m-c"><i style="width:{{ s.competition }}%"></i></div>
+  <div class="sub">الفجوة {{ s.gap }}</div><div class="meter m-g"><i style="width:{{ s.gap }}%"></i></div>
+  <div class="kpis">
+    <div class="kpi"><b>{{ '{:,}'.format(c.median_views) }}</b><span>مشاهدات الفيديو العادي</span></div>
+    <div class="kpi"><b>{{ c.outliers }}</b><span>فيديو صغير كسب فوق حجمه</span></div>
+    <div class="kpi"><b>{{ c.new_winners }}</b><span>قناة جديدة كسبت</span></div>
+    <div class="kpi"><b>{{ c.giants_pct }}%</b><span>نتايج لقنوات +مليون</span></div>
+    <div class="kpi"><b>{{ c.title_match_pct }}%</b><span>نتايج بترد على البحث</span></div>
+    <div class="kpi"><b>{{ c.winner_median_minutes or '—' }}</b><span>مدة الناجح (د) · شورتس {{ c.shorts_pct }}%</span></div>
+  </div>
+  <ul class="sub">{% for e in c.explain %}<li>{{ e }}</li>{% endfor %}</ul>
+  <details><summary class="sub">{{ c.keyword_count }} جملة بحث</summary><p>{% for k in c.keywords %}<span class="kw">{{ k }}</span>{% endfor %}</p></details>
+  {% if c.outlier_videos %}<p class="sub">فيديوهات قنوات صغيرة كسبت:</p><div class="thumbs">{% for v in c.outlier_videos[:3] %}
+  <a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener"><img loading="lazy" src="{{ v.thumbnail }}" alt=""><div class="m">{{ '{:,}'.format(v.views or 0) }} views · {{ '{:,}'.format(v.ch_subs or 0) }} subs · ×{{ v.ratio }}</div></a>{% endfor %}</div>{% endif %}
+</div>
+{% endfor %}
+</div>
+
+{% if rep.new_channels %}
+<h2>قنوات جديدة (أقل من سنة ونص) طالعة في البحث</h2>
+<div class="card"><div class="tablewrap"><table>
+<tr><th>القناة</th><th>اتعملت</th><th>مشتركين</th><th>مشاهدات/يوم</th><th>فيديوهات</th><th>أقوى فيديو</th><th></th></tr>
+{% for c in rep.new_channels %}<tr><td class="ltr"><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a></td><td class="ltr">{{ c.created }}</td>
+<td>{{ '{:,}'.format(c.subs) if c.subs is not none else '—' }}</td><td>{{ '{:,}'.format(c.views_per_day) }}</td><td>{{ c.videos or '—' }}</td>
+<td class="ltr sub">{% if c.best %}{{ c.best.title[:60] }} ({{ '{:,}'.format(c.best.views or 0) }}){% endif %}</td>
+<td><a class="btn small" href="{{ url_for('yt_page', url=c.url) }}">حلّلها</a></td></tr>{% endfor %}
+</table></div></div>
+{% endif %}
+
+<h2>كل الكلمات ({{ rep.keywords|length }})</h2>
+<div class="row"><input id="q" class="ltr" placeholder="ابحث…" oninput="filt()" style="max-width:280px"></div>
+<div class="card"><div class="tablewrap"><table id="kt">
+<thead><tr><th class="sort" data-k="k">الكلمة</th><th class="sort" data-k="s">القوة</th><th>الفرع</th><th>النية</th><th>الشريحة</th></tr></thead>
+<tbody>{% for r in rep.keywords %}<tr data-k="{{ r.keyword }}" data-s="{{ r.strength }}">
+<td class="ltr">{{ r.keyword }}</td><td>{{ '%.2f'|format(r.strength) }}</td><td class="ltr sub">{{ r.sub_niche }}</td>
+<td class="sub">{% for i in r.intents %}{{ INTENT_AR[i] }}{{ '، ' if not loop.last }}{% endfor %}</td>
+<td class="sub">{% for s in r.segments %}{{ SEGMENTS[s][1] }}{{ '، ' if not loop.last }}{% endfor %}</td></tr>{% endfor %}</tbody>
+</table></div></div>
+<p class="sub">القوة = الكلمة ظهرت في اقتراحات يوتيوب كام مرة وفي أنهي ترتيب. يوتيوب مابيعلنش أعداد البحث، فده مؤشر نسبي جوه النيش، مش رقم بحث شهري.</p>
+<script>
+function filt(){const q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('#kt tbody tr').forEach(r=>{r.style.display=(!q||r.dataset.k.includes(q))?'':'none'})}
+document.querySelectorAll('#kt th.sort').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k,tb=document.querySelector('#kt tbody');const rows=[...tb.rows],asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{let x=a.dataset[k],y=b.dataset[k];if(k==='s'){x=+x;y=+y}return (x>y?1:x<y?-1:0)*(asc?1:-1)});rows.forEach(r=>tb.appendChild(r))}));
+</script>
+{% endif %}
+{% endblock %}

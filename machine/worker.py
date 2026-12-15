@@ -108,7 +108,10 @@ def _maybe_ytjob() -> None:
     if not job:
         if time.time() - db.kv_get("niche_last_done", 0) < 45:
             return                      # small pause between queued niches so YouTube doesn't see a burst
-        job, runner = niche.next_queued(), niche.run_job
+        from . import nichex
+        job, runner = nichex.next_queued(), nichex.run_job
+        if not job:
+            job, runner = niche.next_queued(), niche.run_job
     if not job:
         return
 
@@ -175,7 +178,8 @@ def recover() -> None:
     try:
         from . import ytanalyze
         from . import niche
-        for mod, key in ((ytanalyze, "ytjob"), (niche, "nichejob")):
+        from . import nichex
+        for mod, key in ((ytanalyze, "ytjob"), (niche, "nichejob"), (nichex, "xjob")):
             for j in mod.list_jobs():
                 if j["status"] == "running":      # interrupted by a restart -> run again
                     j["status"], j["progress"] = "queued", "في الطابور (اتعاد بعد restart)"

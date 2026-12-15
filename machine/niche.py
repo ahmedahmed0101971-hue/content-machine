@@ -39,9 +39,13 @@ def search_url(query: str, sort: str, period: str) -> str:
     return url + (f"&sp={quote_plus(sp)}" if sp else "")
 
 
-def search(query: str, sort: str, period: str, limit: int) -> list[dict]:
+def search(query: str, sort: str, period: str, limit: int, lang: str | None = None) -> list[dict]:
     log = _Log()
-    with _ydl({"extract_flat": "in_playlist", "playlistend": limit, "lazy_playlist": True}, log) as y:
+    xargs = {"youtubetab": {"approximate_date": [""]}}
+    if lang:
+        xargs["youtube"] = {"lang": [lang]}
+    with _ydl({"extract_flat": "in_playlist", "playlistend": limit, "lazy_playlist": True,
+               "extractor_args": xargs}, log) as y:
         info = y.extract_info(search_url(query, sort, period), download=False) or {}
     out = []
     for e in info.get("entries") or []:
@@ -52,6 +56,8 @@ def search(query: str, sort: str, period: str, limit: int) -> list[dict]:
             "duration": e.get("duration"), "channel_id": e["channel_id"], "channel": e.get("channel") or "",
             "short": "/shorts/" in (e.get("url") or "") or (e.get("duration") or 999) <= 60,
             "thumbnail": f"https://i.ytimg.com/vi/{e['id']}/hqdefault.jpg", "query": query,
+            "timestamp": e.get("timestamp"), "snippet": (e.get("description") or "")[:300],
+            "verified": bool(e.get("channel_is_verified")), "live": e.get("live_status") or "",
         })
     if not out and log.errors:
         raise RuntimeError(explain(log.errors[-1]))

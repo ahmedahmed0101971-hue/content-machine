@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import tempfile
 import threading
+import json
 import re
 import time
 from datetime import datetime, timezone
@@ -23,7 +24,7 @@ from ..google.http import GoogleError
 
 CAIRO = ZoneInfo("Africa/Cairo")
 ET = ZoneInfo("America/New_York")
-NAV = [("review", "المراجعة"), ("radar_page", "الرادار"), ("settings_page", "الإعدادات"), ("sources_page", "المصادر"), ("log_page", "السجل"), ("niche_page", "باحث النيشات"), ("yt_page", "تحليل قناة"), ("health_page", "الفحص")]
+NAV = [("review", "المراجعة"), ("radar_page", "الرادار"), ("settings_page", "الإعدادات"), ("sources_page", "المصادر"), ("log_page", "السجل"), ("explore_page", "مستكشف النيش"), ("niche_page", "باحث النيشات"), ("yt_page", "تحليل قناة"), ("health_page", "الفحص")]
 
 
 def create_app() -> Flask:
@@ -320,6 +321,83 @@ def create_app() -> Flask:
 
     # ---------------------------------------------------------------- log
     # ---------------------------------------------------------------- channel analyzer
+    # ---------------------------------------------------------------- niche explorer 2.0
+    @app.route("/explore", methods=["GET", "POST"])
+    @login_required
+    def explore_page():
+        from .. import nichex
+        if request.method == "POST":
+            f = request.form
+            if f.get("cancel"):
+                nichex.cancel(f["cancel"])
+                flash("اتشال من الطابور", "ok")
+                return redirect(url_for("explore_page"))
+            try:
+                ids = nichex.new_batch(f.get("seeds", ""), f.get("market", "en-US"), f.get("depth", "deep"))
+                if len(ids) == 1:
+                    flash("التحليل بدأ. الصفحة بتتحدّث لوحدها.", "ok")
+                    return redirect(url_for("explore_report", jid=ids[0]))
+                flash(f"اتضاف {len(ids)} نيش للطابور، هيتعملوا ورا بعض لوحدهم.", "ok")
+            except ValueError as e:
+                flash(str(e), "err")
+            return redirect(url_for("explore_page"))
+        jobs = nichex.list_jobs()
+        ranked = sorted([j for j in jobs if j["status"] == "done" and j.get("score") is not None],
+                        key=lambda j: j["score"], reverse=True)
+        return render_template("explore.html", jobs=jobs, ranked=ranked, MARKETS=nichex.MARKETS, DEPTHS=nichex.DEPTHS)
+
+    @app.route("/explore/<jid>")
+    @login_required
+    def explore_report(jid):
+        from .. import nichex
+        job = nichex.get_job(jid) or abort(404)
+        rep = nichex.load_report(jid) if job["status"] == "done" else None
+        return render_template("explore_report.html", job=job, rep=rep, INTENT_AR=nichex.INTENT_AR,
+                               SEGMENTS=nichex.SEGMENTS, MARKETS=nichex.MARKETS)
+
+    @app.route("/explore/<jid>/download/<fmt>")
+    @login_required
+    def explore_download(jid, fmt):
+        from .. import nichex
+        if not re.fullmatch(r"[\w-]+", jid) or fmt not in ("xlsx", "json"):
+            abort(404)
+        job = nichex.get_job(jid) or abort(404)
+        p = nichex.reports_dir() / f"{jid}.{fmt}"
+        if not p.exists():
+            abort(404)
+        name = re.sub(r"[^\w-]+", "-", job.get("name") or job["seed"])[:40] or "niche"
+        return send_file(str(p), as_attachment=True, download_name=f"explore-{name}-{jid}.{fmt}")
+
+    @app.post("/explore/combined")
+    @login_required
+    def explore_combined():
+        from .. import nichex
+        ids = [i for i in request.form.getlist("sel") if re.fullmatch(r"[\w-]+", i)]
+        reps = [r for r in (nichex.load_report(i) for i in ids) if r]
+        if not reps:
+            flash("اختار نيش واحد على الأقل من اللي خلصوا", "err")
+            return redirect(url_for("explore_page"))
+        pack = nichex.combine(reps)
+        stem = "explore-compare-" + time.strftime("%Y%m%d-%H%M%S")
+        p = nichex.reports_dir() / f"{stem}.json"
+        p.write_text(json.dumps(pack, ensure_ascii=False, default=str), encoding="utf-8")
+        if request.form.get("fmt") == "drive":
+            ok = nichex.save_to_drive(f"{stem}.json", pack)
+            flash("اتحفظ ملف المقارنة في درايف. قول لـClaude «قارن النيشات»." if ok else
+                  "درايف مش متاح دلوقتي، حمّل الملف.", "ok" if ok else "err")
+            return redirect(url_for("explore_page"))
+        return send_file(str(p), as_attachment=True, download_name=f"{stem}.json")
+
+    @app.post("/explore/<jid>/delete")
+    @login_required
+    def explore_delete(jid):
+        from .. import nichex
+        db.kv_set("xjobs", [i for i in db.kv_get("xjobs", []) if i != jid])
+        for ext in ("json", "xlsx"):
+            (nichex.reports_dir() / f"{jid}.{ext}").unlink(missing_ok=True)
+        flash("اتمسح", "ok")
+        return redirect(url_for("explore_page"))
+
     @app.route("/niche", methods=["GET", "POST"])
     @login_required
     def niche_page():
