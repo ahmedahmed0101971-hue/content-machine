@@ -388,6 +388,14 @@ def create_app() -> Flask:
             return redirect(url_for("explore_page"))
         return send_file(str(p), as_attachment=True, download_name=f"{stem}.json")
 
+    @app.post("/explore/wipe")
+    @login_required
+    def explore_wipe():
+        from .. import niche, nichex
+        n = nichex.wipe_all() + niche.wipe_all()
+        flash(f"اتمسح كل حاجة ({n}). اللي كان شغال هيقف خلال ثواني.", "ok")
+        return redirect(url_for("explore_page"))
+
     @app.post("/explore/<jid>/delete")
     @login_required
     def explore_delete(jid):

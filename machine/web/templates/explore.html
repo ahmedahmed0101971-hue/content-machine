@@ -46,4 +46,11 @@
 </tr>
 {% else %}<tr><td colspan="5" class="empty">لسه مفيش</td></tr>{% endfor %}
 </table></div></div>
+{% if jobs %}
+<form method="post" action="{{ url_for('explore_wipe') }}" class="card" onsubmit="return confirm('هيتمسح كل النيشات (الجديد والقديم) واللي شغال هيقف. متأكد؟')">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <button class="btn">امسح كل حاجة وابدأ على نضافة</button>
+  <span class="sub">بيمسح كل النيشات من هنا ومن «باحث النيشات» القديم، وبيوقف اللي شغال. نسخ درايف بتفضل زي ما هي.</span>
+</form>
+{% endif %}
 {% endblock %}

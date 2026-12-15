@@ -132,3 +132,24 @@ def test_cluster_drops_noise_and_merges():
     heads = [c["head"] for c in cl]
     assert "commercial" not in heads and "hindi" not in heads
     assert len([h for h in heads if h.startswith("spous")]) == 1
+
+
+def test_wipe_stops_running_job(clean_db, monkeypatch):
+    jid = nichex.new_job("medicare")
+    job = nichex.get_job(jid)
+    nichex._save(job, status="running")
+    (nichex.reports_dir()).mkdir(parents=True, exist_ok=True)
+    (nichex.reports_dir() / "x.json").write_text("{}")
+    assert nichex.wipe_all() == 1
+    assert nichex.list_jobs() == [] and not (nichex.reports_dir() / "x.json").exists()
+    import pytest
+    with pytest.raises(nichex.Wiped):
+        nichex._save(job, progress="x")
+
+    def wiper(q, hl, gl):
+        nichex.wipe_all()
+        return ["medicare a"]
+    jid = nichex.new_job("medicare")
+    monkeypatch.setattr(nichex, "fetch_suggest", wiper)
+    monkeypatch.setattr(nichex.time, "sleep", lambda s: None)
+    assert nichex.run_job(nichex.get_job(jid)) == {} and nichex.list_jobs() == []

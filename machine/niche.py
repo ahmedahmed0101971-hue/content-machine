@@ -314,9 +314,29 @@ def next_queued():
     return None
 
 
+class Wiped(Exception):
+    """The user pressed «امسح كل حاجة» while this job was running."""
+
+
 def _save(job, **kw):
+    if job.get("status") == "running" and job["id"] not in db.kv_get("nichejobs", []):
+        raise Wiped()
     job.update(kw)
     db.kv_set(f"nichejob:{job['id']}", job)
+
+
+def wipe_all() -> int:
+    """Forget every job (queued, running, done) and delete their local reports."""
+    ids = db.kv_get("nichejobs", [])
+    db.kv_set("nichejobs", [])
+    for i in ids:
+        db.kv_set(f"nichejob:{i}", None)
+    d = reports_dir()
+    if d.exists():
+        for f in d.iterdir():
+            if f.is_file():
+                f.unlink(missing_ok=True)
+    return len(ids)
 
 
 def reports_dir():
@@ -386,7 +406,11 @@ def run_job(job: dict) -> dict:
         _save(job, status="done", progress=f"خلص: {len(res['channels'])} قناة · الفرصة {res['niche']['score']}/100",
               finished=time.time(), score=res["niche"]["score"])
         return rep
+    except Wiped:
+        return {}
     except Exception as e:
+        if job["id"] not in db.kv_get("nichejobs", []):
+            return {}
         _save(job, status="failed", progress="فشل", error=str(e)[:400], finished=time.time())
         raise
     finally:

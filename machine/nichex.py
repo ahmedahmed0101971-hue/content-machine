@@ -508,9 +508,29 @@ def cancel(jid):
     return False
 
 
+class Wiped(Exception):
+    """The user pressed «امسح كل حاجة» while this job was running."""
+
+
 def _save(job, **kw):
+    if job.get("status") == "running" and job["id"] not in db.kv_get("xjobs", []):
+        raise Wiped()
     job.update(kw)
     db.kv_set(f"xjob:{job['id']}", job)
+
+
+def wipe_all() -> int:
+    """Forget every job (queued, running, done) and delete their local reports."""
+    ids = db.kv_get("xjobs", [])
+    db.kv_set("xjobs", [])
+    for i in ids:
+        db.kv_set(f"xjob:{i}", None)
+    d = reports_dir()
+    if d.exists():
+        for f in d.iterdir():
+            if f.is_file():
+                f.unlink(missing_ok=True)
+    return len(ids)
 
 
 def run_job(job: dict) -> dict:
@@ -574,6 +594,7 @@ def run_job(job: dict) -> dict:
                               "subs in views + new channels (<18 months) above median. Gap = results that don't match "
                               "the query + old results. Niche score = 0.45 core (top-5 sub-niches) + 0.30 "
                               "expandability + 0.25 monetization."}
+        _save(job, progress="بحفظ التقرير…")
         reports_dir().mkdir(parents=True, exist_ok=True)
         (reports_dir() / f"{job['id']}.json").write_text(json.dumps(rep, ensure_ascii=False, default=str), encoding="utf-8")
         try:
@@ -584,7 +605,11 @@ def run_job(job: dict) -> dict:
         _save(job, status="done", finished=time.time(), score=verdict["score"],
               progress=f"خلص: {len(subs)} فرع · {len(kw)} كلمة · الدرجة {verdict['score']}/100")
         return rep
+    except Wiped:
+        return {}
     except Exception as e:
+        if job["id"] not in db.kv_get("xjobs", []):
+            return {}
         _save(job, status="failed", progress="فشل", error=str(e)[:400], finished=time.time())
         raise
     finally:
