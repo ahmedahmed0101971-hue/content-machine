@@ -332,6 +332,14 @@ def create_app() -> Flask:
                 nichex.cancel(f["cancel"])
                 flash("اتشال من الطابور", "ok")
                 return redirect(url_for("explore_page"))
+            if f.get("retry"):
+                nichex.retry(f["retry"])
+                flash("رجع للطابور", "ok")
+                return redirect(url_for("explore_page"))
+            if f.get("retry_all"):
+                n = sum(nichex.retry(j["id"]) for j in nichex.list_jobs() if j["status"] == "failed")
+                flash(f"رجع {n} للطابور", "ok")
+                return redirect(url_for("explore_page"))
             try:
                 ids = nichex.new_batch(f.get("seeds", ""), f.get("market", "en-US"), f.get("depth", "deep"))
                 if len(ids) == 1:

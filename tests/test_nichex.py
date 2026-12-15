@@ -153,3 +153,22 @@ def test_wipe_stops_running_job(clean_db, monkeypatch):
     monkeypatch.setattr(nichex, "fetch_suggest", wiper)
     monkeypatch.setattr(nichex.time, "sleep", lambda s: None)
     assert nichex.run_job(nichex.get_job(jid)) == {} and nichex.list_jobs() == []
+
+
+def test_money_seed_wins_and_blocked_requeues(clean_db, monkeypatch):
+    assert nichex.monetization("minecraft car tutorial app", "minecraft")["tier"] == "low"
+    assert nichex.monetization("credit score card", "credit score")["tier"] == "high"
+    assert nichex._stem("illinois") == "illinois"
+
+    def blocked(*a, **k):
+        raise RuntimeError("Unable to download API page: HTTP Error 403: Forbidden")
+    monkeypatch.setattr(nichex, "fetch_suggest", fake_suggest)
+    monkeypatch.setattr(nichex.time, "sleep", lambda s: None)
+    monkeypatch.setattr(niche, "search", blocked)
+    jid = nichex.new_job("medicare", depth="fast")
+    nichex.run_job(nichex.get_job(jid))
+    j = nichex.get_job(jid)
+    assert j["status"] == "queued" and j["blocked"] == 1 and nichex.next_queued() is None
+    j["status"] = "failed"
+    nichex._save(j)
+    assert nichex.retry(jid) and nichex.next_queued()["id"] == jid

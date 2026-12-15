@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import math
+import random
 import re
 import statistics
 import time
@@ -102,7 +103,7 @@ MONEY_TIERS = [
      r"citizenship|test|exam|course|career|job|salary|health|real estate|house|home buy|software|app|tech|car|truck|license|ciudadan|examen|trabajo|salud|casa|licencia|manejo"),
     ("mid", 55, "متوسط (لايف ستايل/طبخ/سفر/how-to عام)",
      r"recipe|cook|travel|diy|fitness|garden|pet|fashion|beauty|receta|viaje|cocina"),
-    ("low", 30, "منخفض (ترفيه/ألعاب/مزيكا/ميمز)", r"game|gaming|music|song|meme|funny|prank|movie|anime|juego|música|chistes"),
+    ("low", 30, "منخفض (ترفيه/ألعاب/مزيكا/ميمز)", r"minecraft|roblox|fortnite|game|gaming|music|song|meme|funny|prank|movie|anime|juego|música|chistes"),
 ]
 
 
@@ -140,11 +141,15 @@ def parse_suggest(text: str) -> list[str]:
 def fetch_suggest(q: str, hl: str, gl: str) -> list[str]:
     from .google.http import request
     url = (f"https://suggestqueries.google.com/complete/search?client=youtube&ds=yt&hl={hl}&gl={gl}"
-           f"&q={quote_plus(q)}")
+           f"&ie=utf-8&oe=utf-8&q={quote_plus(q)}")
     r = request("GET", url, timeout=15, retries=1)
     if r.status_code != 200:
         raise RuntimeError(f"autocomplete {r.status_code}")
-    return parse_suggest(r.content.decode("utf-8", "replace"))
+    try:
+        text = r.content.decode("utf-8")
+    except UnicodeDecodeError:       # Google answers latin-1 for some languages (español -> espa�ol)
+        text = r.content.decode("latin-1")
+    return [re.sub(r"\s*@\w+", "", s).strip() for s in parse_suggest(text)]
 
 
 def expand_keywords(seed: str, market: str, expand2: int, progress=None) -> dict[str, dict]:
@@ -196,6 +201,8 @@ def tokens(t: str) -> list[str]:
 
 def _stem(w: str) -> str:
     w = _strip_accents(w)
+    if w.endswith(("is", "us", "ss", "ous")):     # illinois, bonus, process
+        return w
     for suf in ("ing", "es", "s"):
         if len(w) > 4 and w.endswith(suf):
             return w[: -len(suf)]
@@ -219,9 +226,20 @@ def tag_keyword(k: str, seed: str = "") -> dict:
     return {"intents": intents, "segments": segs, "flags": flags}
 
 
-def monetization(text: str) -> dict:
-    for key, score, label, rx in MONEY_TIERS:
-        if re.search(rx, text, re.I):
+def monetization(text: str, seed: str = "") -> dict:
+    """The seed decides when it is clear (minecraft = gaming, whatever the keywords say);
+    otherwise the tier with the most whole-word hits across the keywords."""
+    def hits(t):
+        return {key: len(re.findall(r"\b(?:" + rx + r")", t, re.I)) for key, _, _, rx in MONEY_TIERS}
+    pick = None
+    if seed:
+        h = hits(seed)
+        pick = max(h, key=h.get) if max(h.values()) else None
+    if not pick:
+        h = hits(text)
+        pick = max(h, key=h.get) if max(h.values()) else None
+    for key, score, label, _ in MONEY_TIERS:
+        if key == pick:
             return {"tier": key, "score": score, "label": label}
     return {"tier": "mid", "score": 55, "label": "متوسط (مش واضح من الكلمات)"}
 
@@ -230,7 +248,7 @@ def cluster_keywords(kw: dict[str, dict], seed: str, max_clusters: int) -> list[
     """Sub-niches: each keyword joins the cluster of its most common meaningful word (seed words excluded)."""
     seed_stems = {_stem(w) for w in tokens(seed)}
     content = {k: [_stem(w) for w in tokens(k) if _stem(w) not in seed_stems and w not in GENERIC and len(w) > 2
-                   and w not in LANG_WORDS]
+                   and w not in LANG_WORDS and not re.fullmatch(r"(19|20)\d\d", w)]
                for k in kw if not tag_keyword(k, seed)["flags"]}
     freq = Counter(w for ws in content.values() for w in set(ws))
     heads: dict[str, list[str]] = defaultdict(list)
@@ -322,7 +340,7 @@ def evaluate_cluster(cl: dict, videos: list[dict], chans: dict[str, dict], now: 
     winners = sorted([v for v in vids if v.get("views")], key=lambda v: v["views"], reverse=True)[:10]
     win_dur = _med([v["duration"] for v in winners if v.get("duration") and not v.get("short")])
     vpds = [v["vpd"] for v in vids if v.get("vpd")]
-    money = monetization(" ".join(cl["keywords"][:30]))
+    money = monetization(" ".join(cl["keywords"][:30]), cl.get("seed", ""))
     # navigational: people are looking for ONE channel/brand by name (e.g. "medicare school") -> not an opening
     head = cl.get("head", "")
     kind = cl.get("kind", "topic")
@@ -342,9 +360,12 @@ def evaluate_cluster(cl: dict, videos: list[dict], chans: dict[str, dict], now: 
     competition = _clamp(0.45 * _pct(len(giants), len(known) or 1) +
                          0.35 * min(100, 20 * math.log10(1 + (_med(subs) or 0))) +
                          0.20 * _pct(top3, n))
-    opportunity = _clamp(260 * (len(outliers) / n if n else 0) + 12 * len({v['channel_id'] for v in new_winners})
-                         + 0.25 * _pct(len(small), len(known) or 1))
-    gap = _clamp(0.6 * (100 - match_pct) + 0.4 * (100 - _pct(len(recent), len(dated) or 1)))
+    opportunity = _clamp(170 * (len(outliers) / n if n else 0) + min(30, 7 * len({v['channel_id'] for v in new_winners}))
+                         + 0.2 * _pct(len(small), len(known) or 1))
+    if len(dated) >= 5:
+        gap = _clamp(0.6 * (100 - match_pct) + 0.4 * (100 - _pct(len(recent), len(dated))))
+    else:                            # no dates -> judge only by how well results answer the query
+        gap = _clamp(100 - match_pct)
     score = _clamp(0.28 * demand + 0.27 * opportunity + 0.20 * (100 - competition) + 0.15 * gap + 0.10 * money["score"])
     tags = Counter()
     segs = Counter()
@@ -410,7 +431,7 @@ def niche_verdict(seed: str, kw: dict, subs: list[dict]) -> dict:
     segs_ok = [s for s, n in seg_counts.items() if n >= 3 and s != "states"]
     top5 = sorted((c["scores"]["total"] for c in (topics or subs)), reverse=True)[:5]
     core = sum(top5) / len(top5) if top5 else 0
-    money = monetization(seed + " " + " ".join(list(kw)[:60]))
+    money = monetization(" ".join(list(kw)[:80]), seed)
     expand = _clamp(min(60, 8 * len(viable)) + min(25, 5 * len(segs_ok)) + min(5, 2 * len(angles)) + min(10, len(kw) / 40))
     score = _clamp(0.45 * core + 0.30 * expand + 0.25 * money["score"])
     verdict = ("🟢 نيش قوي وقابل للتوسع: يستاهل قناة" if score >= 65 and len(viable) >= 4 else
@@ -450,6 +471,29 @@ def niche_verdict(seed: str, kw: dict, subs: list[dict]) -> dict:
             "angles": [{"label": c["label"], "score": c["scores"]["total"], "keywords": c["keywords"][:6]} for c in angles],
             "roadmap": {"pillars": plan, "expansion": [{"sub_niche": c["label"], "score": c["scores"]["total"],
                                                         "keywords": c["keywords"][:5]} for c in expansion]}}
+
+
+# ------------------------------------------------------------------ talking to YouTube politely
+class Blocked(Exception):
+    """YouTube refused the server's searches (HTTP 403/429 or 'confirm you're not a bot')."""
+
+
+BLOCK_RX = re.compile(r"\b(403|429)\b|forbidden|too many requests|not a bot|sign in to confirm", re.I)
+
+
+def yt_search(q: str, limit: int) -> list[dict]:
+    """niche.search with a human-ish pace; on a block: wait 1.5 min, then 4 min, then give up (Blocked)."""
+    for wait in (90, 240, None):
+        try:
+            res = niche.search(q, "relevance", "any", limit)   # English UI: upload dates parse reliably
+            time.sleep(random.uniform(5, 9))
+            return res
+        except Exception as e:
+            if not BLOCK_RX.search(str(e)):
+                raise
+            if wait is None:
+                raise Blocked(str(e)[:200])
+            time.sleep(wait)
 
 
 # ------------------------------------------------------------------ job
@@ -494,10 +538,19 @@ def list_jobs():
 
 
 def next_queued():
+    now = time.time()
     for j in reversed(list_jobs()):
-        if j["status"] == "queued":
+        if j["status"] == "queued" and j.get("not_before", 0) <= now:
             return j
     return None
+
+
+def retry(jid) -> bool:
+    j = get_job(jid)
+    if j and j["status"] == "failed":
+        _save(j, status="queued", progress="في الطابور (إعادة)", error="", blocked=0, not_before=0)
+        return True
+    return False
 
 
 def cancel(jid):
@@ -552,14 +605,17 @@ def run_job(job: dict) -> dict:
             vids = []
             for q in cl["keywords"][:2]:
                 try:
-                    vids += niche.search(q, "relevance", "any", cfg["per_search"], lang=market["hl"])
+                    vids += yt_search(q, cfg["per_search"])
+                except Blocked:
+                    raise
                 except Exception as e:
                     warnings.append(f"«{q}»: {str(e)[:120]}")
-                time.sleep(2)
             per[cl["head"]] = vids
             all_videos += vids
         try:
-            seed_vids = niche.search(job["seed"], "relevance", "any", cfg["per_search"], lang=market["hl"])
+            seed_vids = yt_search(job["seed"], cfg["per_search"])
+        except Blocked:
+            raise
         except Exception as e:
             seed_vids = []
             warnings.append(f"البحث الأساسي: {str(e)[:120]}")
@@ -606,6 +662,16 @@ def run_job(job: dict) -> dict:
               progress=f"خلص: {len(subs)} فرع · {len(kw)} كلمة · الدرجة {verdict['score']}/100")
         return rep
     except Wiped:
+        return {}
+    except Blocked:
+        tries = job.get("blocked", 0) + 1
+        if tries > 3:
+            _save(job, status="failed", progress="فشل", finished=time.time(),
+                  error="يوتيوب رافض بحث السيرفر بقاله فترة. استنى كام ساعة واضغط «أعد المحاولة».")
+            return {}
+        at = time.time() + 45 * 60 * tries
+        _save(job, status="queued", blocked=tries, not_before=at,
+              progress=f"يوتيوب طلب نهدّى شوية. هيكمّل لوحده الساعة {time.strftime('%H:%M', time.localtime(at + 2 * 3600))} (محاولة {tries}/3)")
         return {}
     except Exception as e:
         if job["id"] not in db.kv_get("xjobs", []):
