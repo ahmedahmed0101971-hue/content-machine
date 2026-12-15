@@ -108,3 +108,27 @@ def test_suggest_down_fails_clearly(clean_db, monkeypatch):
     except RuntimeError:
         pass
     assert nichex.get_job(jid)["status"] == "failed" and "الاقتراحات" in nichex.get_job(jid)["error"]
+
+
+def test_segments_ignore_seed_and_flags():
+    t = nichex.tag_keyword("medicare part b", "medicare")
+    assert "seniors" not in t["segments"]
+    assert "seniors" in nichex.tag_keyword("medicare for seniors", "medicare")["segments"]
+    assert "politics" in nichex.tag_keyword("medicare for all debate", "medicare")["flags"]
+    assert "noise" in nichex.tag_keyword("medicare talking dog commercial", "medicare")["flags"]
+    assert "languages" in nichex.tag_keyword("medicare explained in hindi", "medicare")["segments"]
+
+
+def test_cluster_drops_noise_and_merges():
+    kw = {}
+    for s in ["spouse", "spousal"]:
+        for e in ["benefits", "rules", "2026 guide", "explained now"]:
+            kw[f"social security {s} {e}"] = {"strength": 1.0}
+    for e in ["", " funny", " new", " dog"]:
+        kw[f"social security commercial{e}"] = {"strength": 5.0}
+    for e in ["hindi a", "hindi b", "hindi c"]:
+        kw[f"social security {e}"] = {"strength": 5.0}
+    cl = nichex.cluster_keywords(kw, "social security", 10)
+    heads = [c["head"] for c in cl]
+    assert "commercial" not in heads and "hindi" not in heads
+    assert len([h for h in heads if h.startswith("spous")]) == 1

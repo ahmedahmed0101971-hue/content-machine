@@ -58,7 +58,7 @@ th.sort{cursor:pointer;white-space:nowrap}th.sort:after{content:" ⇅";opacity:.
 <div class="subs">
 {% for c in rep.sub_niches %}{% set s = c.scores %}
 <div class="sn">
-  <div class="row between"><h3 class="ltr">{{ c.label }}{% if c.kind == 'angle' %} <span class="chip">زاوية/شريحة</span>{% endif %}</h3><div class="sc">{{ s.total }}</div></div>
+  <div class="row between"><h3 class="ltr">{{ c.label }}{% if c.kind == 'angle' %} <span class="chip">زاوية/شريحة</span>{% elif c.kind == 'brand' %} <span class="chip err">اسم قناة/براند</span>{% elif c.kind == 'foreign' %} <span class="chip err">جمهور برا أمريكا</span>{% endif %}</h3><div class="sc">{{ s.total }}</div></div>
   <div class="sub">الطلب {{ s.demand }}</div><div class="meter m-d"><i style="width:{{ s.demand }}%"></i></div>
   <div class="sub">الفرصة {{ s.opportunity }}</div><div class="meter m-o"><i style="width:{{ s.opportunity }}%"></i></div>
   <div class="sub">المنافسة {{ s.competition }} (أقل = أسهل)</div><div class="meter m-c"><i style="width:{{ s.competition }}%"></i></div>

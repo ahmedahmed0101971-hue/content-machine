@@ -50,6 +50,17 @@ un una del al que es se mi su sus como cómo qué cuánto cuando cuándo donde d
 GENERIC = set("""2024 2025 2026 2027 2028 new news update updates video videos youtube explained tips guide full best top
 today latest easy fast free nuevo nueva nuevos noticias hoy""".split())
 
+LANG_RX = (r"\b(hindi|telugu|tamil|urdu|bangla|bengali|gujarati|punjabi|khmer|vietnamese|arabic|tagalog|filipino|chinese|"
+           r"mandarin|cantonese|korean|haitian|creole|portuguese|russian|ukrainian|nepali|marathi|malayalam|kannada|"
+           r"french|polish|farsi|persian|amharic|somali|hmong|burmese|swahili|turkish|japanese|italian)\b")
+# searches for ads/songs/memes: people look for something they saw, not for an answer -> not a content opportunity
+NOISE_RX = (r"\b(commercials?|ads?|advert\w*|jingle|song|lyrics|meme|memes|funny|prank|reaction|tiktok|actor|actress|"
+            r"cartoon|asmr|movie|trailer|dog commercial|talking dog)\b")
+# politics is a blocked topic on our channels
+POLITICS_RX = (r"\b(for all|debate|trump|biden|harris|obama|vance|election|congress\w*|republican\w*|democrat\w*|"
+               r"senate|senator|vote|voting|gop|maga|liberal|conservative|politic\w*)\b")
+LANG_WORDS = set(re.findall(r"[a-z]+", LANG_RX.split("(", 1)[1]))
+
 # words that describe an ANGLE or AUDIENCE across all topics, not a topic of its own
 ANGLE_STEMS = {"mistake", "tip", "explained", "beginner", "senior", "requirement", "question", "error", "consejo",
                "requisito", "pregunta", "explicado", "calculator", "spanish", "espanol", "español", "near", "how",
@@ -81,6 +92,7 @@ SEGMENTS = {
     "low_income": (r"low income|snap|food stamp|ebt|medicaid|welfare|bajos ingresos|cupones", "دخل محدود"),
     "business": (r"small business|self employ|1099|freelanc|llc|business owner|negocio|autónomo|emprende", "أصحاب مشاريع"),
     "beginners": (r"beginner|first time|newbie|principiante|primera vez", "مبتدئين"),
+    "languages": (LANG_RX, "لغات تانية (هندي/عربي/فيتنامي/صيني…)"),
     "states": (INTENTS["local"], "حسب الولاية"),
 }
 MONEY_TIERS = [
@@ -190,10 +202,21 @@ def _stem(w: str) -> str:
     return w
 
 
-def tag_keyword(k: str) -> dict:
+def _without_seed(k: str, seed: str) -> str:
+    if not seed:
+        return k
+    seed_t = set(tokens(seed)) | set(re.findall(r"[a-z0-9\u00c0-\u024f']+", _norm(seed)))
+    return " ".join(w for w in _norm(k).split() if w not in seed_t)
+
+
+def tag_keyword(k: str, seed: str = "") -> dict:
+    """Intent from the whole phrase; audience SEGMENTS only from the words the person added to the seed
+    (otherwise 'medicare' would make every keyword 'seniors')."""
     intents = [i for i, rx in INTENTS.items() if re.search(rx, k, re.I)]
-    segs = [s for s, (rx, _) in SEGMENTS.items() if re.search(rx, k, re.I)]
-    return {"intents": intents, "segments": segs}
+    rest = _without_seed(k, seed)
+    segs = [s for s, (rx, _) in SEGMENTS.items() if re.search(rx, rest, re.I)]
+    flags = [f for f, rx in (("noise", NOISE_RX), ("politics", POLITICS_RX)) if re.search(rx, rest, re.I)]
+    return {"intents": intents, "segments": segs, "flags": flags}
 
 
 def monetization(text: str) -> dict:
@@ -206,8 +229,9 @@ def monetization(text: str) -> dict:
 def cluster_keywords(kw: dict[str, dict], seed: str, max_clusters: int) -> list[dict]:
     """Sub-niches: each keyword joins the cluster of its most common meaningful word (seed words excluded)."""
     seed_stems = {_stem(w) for w in tokens(seed)}
-    content = {k: [_stem(w) for w in tokens(k) if _stem(w) not in seed_stems and w not in GENERIC and len(w) > 2]
-               for k in kw}
+    content = {k: [_stem(w) for w in tokens(k) if _stem(w) not in seed_stems and w not in GENERIC and len(w) > 2
+                   and w not in LANG_WORDS]
+               for k in kw if not tag_keyword(k, seed)["flags"]}
     freq = Counter(w for ws in content.values() for w in set(ws))
     heads: dict[str, list[str]] = defaultdict(list)
     for k, ws in content.items():
@@ -226,10 +250,21 @@ def cluster_keywords(kw: dict[str, dict], seed: str, max_clusters: int) -> list[
         second = [w for w, n in co.most_common(2) if n >= 2]
         label_word = next((w for k in ks for w in tokens(k) if _stem(w) == head), head)
         kind = "angle" if head in ANGLE_STEMS else "topic"
-        clusters.append({"head": head, "kind": kind, "label": " · ".join([label_word] + second[:1]),
+        clusters.append({"head": head, "kind": kind, "seed": seed, "label": " · ".join([label_word] + second[:1]),
                          "keywords": ks, "strength": round(sum(kw[k]["strength"] for k in ks), 2)})
     clusters.sort(key=lambda c: c["strength"], reverse=True)
-    return clusters[:max_clusters]
+    # merge near-duplicates: spouse/spousal, or a small cluster whose head is the 2nd word of a bigger one
+    merged: list[dict] = []
+    for c in clusters:
+        host = next((m for m in merged if m["head"][:5] == c["head"][:5] or
+                     c["head"] in m["label"].split(" · ")[1:] or m["head"] in c["label"].split(" · ")[1:]), None)
+        if host:
+            host["keywords"] += [k for k in c["keywords"] if k not in host["keywords"]]
+            host["keywords"].sort(key=lambda k: kw[k]["strength"], reverse=True)
+            host["strength"] = round(host["strength"] + c["strength"], 2)
+        else:
+            merged.append(c)
+    return merged[:max_clusters]
 
 
 # ------------------------------------------------------------------ 4. evidence per sub-niche
@@ -288,6 +323,20 @@ def evaluate_cluster(cl: dict, videos: list[dict], chans: dict[str, dict], now: 
     win_dur = _med([v["duration"] for v in winners if v.get("duration") and not v.get("short")])
     vpds = [v["vpd"] for v in vids if v.get("vpd")]
     money = monetization(" ".join(cl["keywords"][:30]))
+    # navigational: people are looking for ONE channel/brand by name (e.g. "medicare school") -> not an opening
+    head = cl.get("head", "")
+    kind = cl.get("kind", "topic")
+    if head and len(top20) >= 5:
+        top_ch, top_n = Counter(v["channel_id"] for v in top20).most_common(1)[0]
+        top_name = next((v.get("channel") or "" for v in top20 if v["channel_id"] == top_ch), "")
+        if top_n / len(top20) >= 0.25 and head in _strip_accents(_norm(top_name)).replace(" ", ""):
+            kind = "brand"
+    # audience outside the US (e.g. an Indian cosmetics brand also called "medicare"): channel country from the API
+    countries = [chans.get(v["channel_id"], {}).get("country") for v in top20]
+    countries = [c for c in countries if c]
+    foreign_pct = _pct(sum(1 for c in countries if c != "US"), len(countries)) if len(countries) >= 5 else None
+    if cl.get("market", "en-US") == "en-US" and foreign_pct is not None and foreign_pct >= 50 and kind == "topic":
+        kind = "foreign"
 
     demand = _clamp(0.75 * min(100, 18 * math.log10(1 + med_views)) + 0.25 * min(100, 12 * cl["strength"]))
     competition = _clamp(0.45 * _pct(len(giants), len(known) or 1) +
@@ -300,11 +349,11 @@ def evaluate_cluster(cl: dict, videos: list[dict], chans: dict[str, dict], now: 
     tags = Counter()
     segs = Counter()
     for k in cl["keywords"]:
-        t = tag_keyword(k)
+        t = tag_keyword(k, cl.get("seed", ""))
         tags.update(t["intents"])
         segs.update(t["segments"])
     return {
-        "label": cl["label"], "head": cl["head"], "kind": cl.get("kind", "topic"), "keywords": cl["keywords"], "keyword_count": len(cl["keywords"]),
+        "label": cl["label"], "head": cl["head"], "kind": kind, "keywords": cl["keywords"], "keyword_count": len(cl["keywords"]),
         "autocomplete_strength": cl["strength"], "queries_searched": sorted({v["query"] for v in videos}),
         "results": n, "median_views": int(med_views), "p75_views": int(sorted(views)[int(0.75 * (len(views) - 1))]) if views else 0,
         "median_views_per_day": _med(vpds), "recent_results_pct": _pct(len(recent), len(dated) or 1),
@@ -313,7 +362,7 @@ def evaluate_cluster(cl: dict, videos: list[dict], chans: dict[str, dict], now: 
         "median_channel_subs": _med(subs), "top3_channels_share_pct": _pct(top3, n), "distinct_channels": len(ch_counts),
         "small_channels_pct": _pct(len(small), len(known) or 1), "outliers": len(outliers),
         "new_channels": len({v['channel_id'] for v in new_ch}), "new_winners": len({v['channel_id'] for v in new_winners}),
-        "shorts_pct": shorts_pct, "winner_median_minutes": round(win_dur / 60, 1) if win_dur else None,
+        "shorts_pct": shorts_pct, "foreign_channels_pct": foreign_pct, "winner_median_minutes": round(win_dur / 60, 1) if win_dur else None,
         "monetization": money, "intents": dict(tags.most_common()), "segments": dict(segs.most_common()),
         "scores": {"demand": demand, "competition": competition, "opportunity": opportunity, "gap": gap,
                    "monetization": money["score"], "total": score},
@@ -345,21 +394,24 @@ def _explain_cluster(med, cl, match, recent, dated, giants, known, outliers, new
 
 # ------------------------------------------------------------------ 5. verdict & roadmap
 def niche_verdict(seed: str, kw: dict, subs: list[dict]) -> dict:
-    topics = [c for c in subs if c.get("kind") != "angle"]
+    topics = [c for c in subs if c.get("kind") == "topic"]
+    brands = [c for c in subs if c.get("kind") == "brand"]
     angles = [c for c in subs if c.get("kind") == "angle"]
     viable = [c for c in topics if c["scores"]["total"] >= 55]
     strong = [c for c in topics if c["scores"]["total"] >= 65]
     seg_counts = Counter()
     int_counts = Counter()
+    flagged = Counter()
     for k in kw:
-        t = tag_keyword(k)
+        t = tag_keyword(k, seed)
+        flagged.update(t["flags"])
         seg_counts.update(t["segments"])
         int_counts.update(t["intents"])
-    segs_ok = [s for s, n in seg_counts.items() if n >= 3]
+    segs_ok = [s for s, n in seg_counts.items() if n >= 3 and s != "states"]
     top5 = sorted((c["scores"]["total"] for c in (topics or subs)), reverse=True)[:5]
     core = sum(top5) / len(top5) if top5 else 0
     money = monetization(seed + " " + " ".join(list(kw)[:60]))
-    expand = _clamp(10 * len(viable) + 6 * len(segs_ok) + 3 * len(angles) + min(20, len(kw) / 15))
+    expand = _clamp(min(60, 8 * len(viable)) + min(25, 5 * len(segs_ok)) + min(5, 2 * len(angles)) + min(10, len(kw) / 40))
     score = _clamp(0.45 * core + 0.30 * expand + 0.25 * money["score"])
     verdict = ("🟢 نيش قوي وقابل للتوسع: يستاهل قناة" if score >= 65 and len(viable) >= 4 else
                "🟢 نيش كويس: ابدأ بالفروع الأقوى" if score >= 55 else
@@ -382,6 +434,13 @@ def niche_verdict(seed: str, kw: dict, subs: list[dict]) -> dict:
         f"قيمة الإعلانات: {money['label']}.",
         ("زوايا بتنفع مع كل الفروع: " + "، ".join(c["label"] for c in angles) + ".") if angles else "",
         f"عالم الكلمات: {len(kw)} جملة بحث حقيقية من اقتراحات يوتيوب.",
+        ("اتشالوا من التحليل: " + "، ".join(f"{n} جملة {'سياسة (ممنوع عندنا)' if f == 'politics' else 'إعلانات/أغاني/ميمز'}"
+                                         for f, n in flagged.items()) + ".") if flagged else "",
+        ("فروع جمهورها برا أمريكا (أغلب القنوات اللي طالعة فيها مش أمريكية): "
+         + "، ".join(c["label"] for c in subs if c.get("kind") == "foreign") + ".")
+        if any(c.get("kind") == "foreign" for c in subs) else "",
+        ("فروع هي في الحقيقة اسم قناة أو براند (الناس بتدور عليها بالاسم، مش فرصة): "
+         + "، ".join(c["label"] for c in brands) + ".") if brands else "",
     ]
     return {"score": score, "verdict": verdict, "core": round(core), "expandability": expand,
             "viable_sub_niches": len(viable), "strong_sub_niches": len(strong), "keyword_universe": len(kw),
@@ -462,6 +521,8 @@ def run_job(job: dict) -> dict:
     try:
         kw = expand_keywords(job["seed"], job["market"], cfg["expand2"], progress=lambda t: _save(job, progress=t))
         clusters = cluster_keywords(kw, job["seed"], cfg["clusters"])
+        for c in clusters:
+            c["market"] = job["market"]
         if not clusters:
             raise RuntimeError("الكلمات قليلة أوي علشان تتقسم لفروع. جرّب كلمة أعم شوية.")
         all_videos: list[dict] = []
@@ -502,7 +563,7 @@ def run_job(job: dict) -> dict:
         seed_eval = evaluate_cluster({"label": job["seed"], "head": "_seed", "keywords": [job["seed"]],
                                       "strength": kw.get(job["seed"], {}).get("strength", 0)}, seed_vids, chans, now) if seed_vids else None
         new_channels = _new_channels(all_videos, chans, now)
-        keywords = sorted(({"keyword": k, **v, **tag_keyword(k),
+        keywords = sorted(({"keyword": k, **v, **tag_keyword(k, job["seed"]),
                             "sub_niche": next((c["label"] for c in subs if k in c["keywords"]), "")}
                            for k, v in kw.items()), key=lambda r: r["strength"], reverse=True)
         rep = {"job": {k: job.get(k) for k in ("id", "seed", "name", "market", "depth")},
