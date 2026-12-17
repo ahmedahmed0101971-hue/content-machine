@@ -30,6 +30,9 @@ from . import config, db, niche
 MARKETS = {
     "en-US": {"hl": "en", "gl": "US", "label": "أمريكا · إنجليزي"},
     "es-US": {"hl": "es", "gl": "US", "label": "أمريكا · إسباني (اللاتينيين)"},
+    # worldwide English: same autocomplete, but channels from the UK/Canada/Australia/India... are NOT treated as
+    # "audience outside the market" (they are the market)
+    "en-WW": {"hl": "en", "gl": "US", "label": "عالمي · إنجليزي (أمريكا + بريطانيا + كندا + أستراليا…)"},
 }
 DEPTHS = {"fast": {"clusters": 6, "per_search": 30, "expand2": 8, "label": "سريع (حوالي 4 دقايق)"},
           "deep": {"clusters": 10, "per_search": 40, "expand2": 15, "label": "عميق (حوالي 8 دقايق)"},

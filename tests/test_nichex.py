@@ -172,3 +172,13 @@ def test_money_seed_wins_and_blocked_requeues(clean_db, monkeypatch):
     j["status"] = "failed"
     nichex._save(j)
     assert nichex.retry(jid) and nichex.next_queued()["id"] == jid
+
+
+def test_worldwide_market_keeps_foreign_channels(clean_db, monkeypatch):
+    now = datetime.now(timezone.utc)
+    vids = fake_search("ielts speaking", "relevance", "any", 20)
+    chans = {v["channel_id"]: {"subs": 5000, "country": "GB", "created": (now - timedelta(days=3000)).isoformat()} for v in vids}
+    cl = {"label": "speaking", "head": "speaking", "keywords": ["ielts speaking"], "strength": 3, "seed": "ielts"}
+    assert nichex.evaluate_cluster(dict(cl, market="en-US"), vids, chans, now)["kind"] == "foreign"
+    assert nichex.evaluate_cluster(dict(cl, market="en-WW"), vids, chans, now)["kind"] == "topic"
+    assert "en-WW" in nichex.MARKETS and nichex.new_job("ielts", "en-WW")
