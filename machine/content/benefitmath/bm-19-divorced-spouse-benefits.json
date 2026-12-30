@@ -211,6 +211,260 @@
    "vo": "An example. Maria was married for 12 years and divorced 15 years ago. She never remarried. Her own benefit at full retirement age is $850. Her ex's full benefit is $2,500, so half of it is $1,250. At her full retirement age she can get $1,250 instead of $850, without her ex ever being told."
   },
   {
+   "type": "cards",
+   "chapter": "Timing your claim",
+   "label": "WHEN TO CLAIM AS A DIVORCED SPOUSE",
+   "cards": [
+    {
+     "label": "AT 62",
+     "value": "About 32.5% of ex's full benefit",
+     "color": "accent"
+    },
+    {
+     "label": "AT YOUR FULL AGE",
+     "value": "Full 50%",
+     "color": "accent2"
+    },
+    {
+     "label": "AFTER",
+     "value": "No extra for waiting",
+     "color": "alert"
+    }
+   ],
+   "vo": "When should you claim as a divorced spouse? At 62, you'd get about 32.5% of your ex's full benefit, if your full retirement age is 67. At your full retirement age, the full 50%. Waiting longer than that doesn't increase a divorced spouse benefit. But your own benefit may still grow until 70, which matters for the next strategy."
+  },
+  {
+   "type": "cards",
+   "chapter": "Survivor strategy after divorce",
+   "label": "IF YOUR EX HAS DIED",
+   "cards": [
+    {
+     "label": "SURVIVOR FIRST",
+     "value": "From 60, reduced",
+     "color": "accent"
+    },
+    {
+     "label": "OWN BENEFIT",
+     "value": "Grows to 70",
+     "color": "accent2"
+    },
+    {
+     "label": "THEN SWITCH",
+     "value": "To the larger one",
+     "color": "alert"
+    }
+   ],
+   "vo": "If your ex has died, a divorced survivor can sometimes take one benefit first and switch later. For example, take the divorced survivor benefit as early as 60, let your own retirement benefit grow until 70, and then switch if your own is larger. Or the reverse. Deemed filing doesn't apply to survivor benefits, which is what makes this possible."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "I remarried, then divorced again. Now what?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "You may choose the best record.",
+    "color": "accent"
+   },
+   "vo": "What if you remarried and that marriage also ended? Once you're unmarried again, you may be able to claim on whichever former spouse's record pays more, as long as each marriage lasted ten years. Social Security will look at all eligible records.",
+   "chapter": "Married twice"
+  },
+  {
+   "type": "cards",
+   "chapter": "What your ex can't do",
+   "label": "YOUR EX CAN'T…",
+   "cards": [
+    {
+     "label": "BLOCK IT",
+     "value": "No permission needed",
+     "color": "accent"
+    },
+    {
+     "label": "SEE IT",
+     "value": "Not notified",
+     "color": "accent2"
+    },
+    {
+     "label": "LOSE MONEY",
+     "value": "Their check doesn't change",
+     "color": "alert"
+    }
+   ],
+   "vo": "To be clear about what your ex can't do. They can't block your claim, because no permission is needed. They won't be notified. And their check, and their new spouse's check, don't change at all. The benefit comes from the rules, not from your ex's pocket."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Mistakes divorced spouses make",
+   "title": "COMMON MISTAKES",
+   "items": [
+    {
+     "text": "Not knowing this benefit exists"
+    },
+    {
+     "text": "Missing the 10-year mark by months"
+    },
+    {
+     "text": "Remarrying without checking"
+    },
+    {
+     "text": "Not asking for both numbers"
+    }
+   ],
+   "vo": "Common mistakes. Not knowing this benefit exists at all. Finalizing a divorce a few months before the ten-year mark, when waiting could have protected this benefit. Remarrying without understanding it usually ends the divorced spouse benefit. And not asking Social Security to compare your own benefit with the one on your ex's record."
+  },
+  {
+   "type": "cards",
+   "chapter": "Checklist",
+   "label": "YOUR NEXT STEP",
+   "cards": [
+    {
+     "label": "CHECK DATES",
+     "value": "Marriage and divorce",
+     "color": "accent"
+    },
+    {
+     "label": "GET ESTIMATE",
+     "value": "Your own benefit",
+     "color": "accent2"
+    },
+    {
+     "label": "CALL",
+     "value": "Ask about your ex's record",
+     "color": "alert"
+    }
+   ],
+   "vo": "Your next step: check the exact dates of your marriage and divorce, get your own estimate from my Social Security, and call Social Security to ask what you could get on your ex's record. You don't need anything from your ex to ask."
+  },
+  {
+   "type": "cards",
+   "chapter": "How Social Security finds the record",
+   "label": "NO SOCIAL SECURITY NUMBER FOR YOUR EX?",
+   "cards": [
+    {
+     "label": "FULL NAME",
+     "value": "As used during marriage",
+     "color": "accent"
+    },
+    {
+     "label": "DATE OF BIRTH",
+     "value": "Or an approximate age",
+     "color": "accent2"
+    },
+    {
+     "label": "PARENTS' NAMES",
+     "value": "Helpful",
+     "color": "alert"
+    }
+   ],
+   "vo": "Many people don't have their ex's Social Security number. That's okay. Give Social Security your ex's full name as used during the marriage, their date of birth or approximate age, and if possible the names of their parents. Your marriage certificate and divorce decree help too. Social Security can usually find the record with that."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example with numbers",
+   "label": "EXAMPLE · CAROL",
+   "cards": [
+    {
+     "label": "MARRIED",
+     "value": "14 years · divorced at 45",
+     "color": "accent"
+    },
+    {
+     "label": "HER OWN AT 67",
+     "value": "$1,050",
+     "color": "accent2"
+    },
+    {
+     "label": "HALF OF EX'S",
+     "value": "$1,400",
+     "color": "alert"
+    },
+    {
+     "label": "SHE GETS",
+     "value": "$1,400",
+     "color": "accent"
+    }
+   ],
+   "vo": "Another example. Carol was married for fourteen years and divorced at 45. She never remarried. At her full retirement age of 67, her own benefit is $1,050. Her ex's full benefit is $2,800, so half is $1,400. Carol gets her own $1,050 plus a $350 top-up, $1,400 in total. If her ex dies later, she may step up to a survivor benefit of up to 100% of what he was getting."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does my ex's new spouse lose anything?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Each benefit is separate.",
+    "color": "accent"
+   },
+   "vo": "Does your ex's new spouse lose anything when you claim? No. Each spouse's benefit is calculated separately, and neither reduces the other or your ex's own check. The family maximum doesn't apply to divorced spouses.",
+   "chapter": "New spouse"
+  },
+  {
+   "type": "cards",
+   "chapter": "Ten years: count carefully",
+   "label": "COUNT THE 10 YEARS",
+   "cards": [
+    {
+     "label": "STARTS",
+     "value": "Wedding date",
+     "color": "accent"
+    },
+    {
+     "label": "ENDS",
+     "value": "Divorce becomes final",
+     "color": "accent2"
+    },
+    {
+     "label": "SEPARATION",
+     "value": "Still counts as married",
+     "color": "alert"
+    }
+   ],
+   "vo": "Count the ten years carefully. It runs from the wedding date to the date the divorce became final, not the date you separated. Years of separation while still legally married count. If you're close to ten years and still negotiating a divorce, it may be worth knowing exactly where that date falls."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does it matter who filed for divorce?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No.",
+    "color": "accent"
+   },
+   "vo": "Does it matter who filed for divorce, or why? No. The rules only look at the length of the marriage, your age, and whether you're currently married.",
+   "chapter": "Who filed?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Married 10+ years"
+    },
+    {
+     "text": "Currently unmarried"
+    },
+    {
+     "text": "Both at least 62"
+    },
+    {
+     "text": "Up to 50%, ex not notified"
+    }
+   ],
+   "vo": "Recap. If you were married at least ten years, you're unmarried now, and you're both at least 62, you may get up to 50% of your ex's full benefit. Your ex isn't notified and loses nothing. And if your ex has died, survivor benefits can be up to 100%. Please share this. Many divorced people never hear about it."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "ssa.gov",
@@ -320,6 +574,102 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
    "kind": "derived",
    "note": "example"
+  },
+  {
+   "value": "32.5%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "14",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "45",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,050",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$2,800",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "50% of 2,800"
+  },
+  {
+   "value": "$350",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "1,400 - 1,050"
+  },
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -361,6 +711,7 @@
   "strip": 10,
   "strip_mark": 10,
   "note": "Your ex is not notified · their check doesn't change",
-  "template": "BM"
+  "template": "BM",
+  "photo": "couple"
  }
 }

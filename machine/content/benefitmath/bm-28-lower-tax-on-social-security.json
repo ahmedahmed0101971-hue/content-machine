@@ -201,6 +201,308 @@
    "chapter": "Changing withholding"
   },
   {
+   "type": "cards",
+   "chapter": "Strategy 4 in numbers",
+   "label": "EXAMPLE · ROTH CONVERSIONS AT 64–66",
+   "cards": [
+    {
+     "label": "CONVERT",
+     "value": "Part of IRA each year",
+     "color": "accent"
+    },
+    {
+     "label": "TAX NOW",
+     "value": "At a lower bracket",
+     "color": "accent2"
+    },
+    {
+     "label": "LATER",
+     "value": "Smaller IRA withdrawals",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's how strategy four can look. A couple retires at 64 and plans to claim Social Security at 67. In the years between, their income is low, so they convert part of their traditional IRA to a Roth each year, paying tax at a lower bracket. Later, their required withdrawals are smaller, and their Roth withdrawals don't count toward combined income, so less of their Social Security is taxed."
+  },
+  {
+   "type": "cards",
+   "chapter": "Required withdrawals",
+   "label": "REQUIRED MINIMUM DISTRIBUTIONS",
+   "cards": [
+    {
+     "label": "STARTS",
+     "value": "Age 73 for many",
+     "color": "accent"
+    },
+    {
+     "label": "RAISES",
+     "value": "Combined income",
+     "color": "accent2"
+    },
+    {
+     "label": "PLAN",
+     "value": "Withdraw some earlier",
+     "color": "alert"
+    }
+   ],
+   "vo": "Required minimum distributions can push combined income up later. For many people they start at 73, and they can be large if your IRA has grown. Taking some IRA money earlier, before Social Security starts, can smooth your income over the years and reduce the tax on your benefits later."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does moving to another state help?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only for state tax.",
+    "color": "accent"
+   },
+   "vo": "Does moving help? It can lower state taxes, since most states don't tax Social Security. But the federal rules are the same everywhere.",
+   "chapter": "Moving states"
+  },
+  {
+   "type": "cards",
+   "chapter": "Investments that help",
+   "label": "INVESTMENT CHOICES",
+   "cards": [
+    {
+     "label": "MUNICIPAL BONDS",
+     "value": "Still count for this test",
+     "color": "accent"
+    },
+    {
+     "label": "TAX-MANAGED FUNDS",
+     "value": "Fewer taxable gains",
+     "color": "accent2"
+    },
+    {
+     "label": "HSA MONEY",
+     "value": "Tax-free for medical",
+     "color": "alert"
+    }
+   ],
+   "vo": "A surprise for many: tax-exempt municipal bond interest still counts in combined income for this test. Tax-managed funds that produce fewer taxable gains can help. And money in a health savings account can be used tax-free for medical costs without raising combined income."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Don't make these mistakes",
+   "title": "AVOID",
+   "items": [
+    {
+     "text": "Converting too much in one year"
+    },
+    {
+     "text": "Ignoring Medicare IRMAA lines"
+    },
+    {
+     "text": "Withdrawing big sums for gifts"
+    },
+    {
+     "text": "Doing it without a plan"
+    }
+   ],
+   "vo": "Avoid these mistakes: converting too much in one year and jumping brackets, ignoring Medicare's IRMAA lines, taking a big withdrawal to give gifts, and doing any of this without a written plan. A tax professional can model several years at once."
+  },
+  {
+   "type": "cards",
+   "chapter": "Summary",
+   "label": "THE 4 WAYS",
+   "cards": [
+    {
+     "label": "1",
+     "value": "Use Roth money",
+     "color": "accent"
+    },
+    {
+     "label": "2",
+     "value": "Give with QCDs after 70½",
+     "color": "accent2"
+    },
+    {
+     "label": "3",
+     "value": "Smooth withdrawals",
+     "color": "alert"
+    },
+    {
+     "label": "4",
+     "value": "Convert before claiming",
+     "color": "accent"
+    }
+   ],
+   "vo": "To sum up the four ways: use Roth money for big expenses, give to charity with qualified charitable distributions after 70 and a half, smooth your withdrawals across years, and consider Roth conversions before you claim Social Security. Legal, simple, and powerful when combined."
+  },
+  {
+   "type": "cards",
+   "chapter": "QCD example",
+   "label": "EXAMPLE · QUALIFIED CHARITABLE DISTRIBUTION",
+   "cards": [
+    {
+     "label": "GIVES",
+     "value": "$5,000 a year to church",
+     "color": "accent"
+    },
+    {
+     "label": "FROM IRA DIRECTLY",
+     "value": "Not counted as income",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "Lower combined income",
+     "color": "alert"
+    }
+   ],
+   "vo": "A QCD example. A 72-year-old gives $5,000 a year to her church. Instead of withdrawing the money, paying tax and then writing a check, she has her IRA send $5,000 directly to the church. That $5,000 isn't in her income, so her combined income is $5,000 lower, which can reduce how much of her Social Security is taxed. It also counts toward her required withdrawal once those begin."
+  },
+  {
+   "type": "cards",
+   "chapter": "Timing capital gains",
+   "label": "SELLING INVESTMENTS",
+   "cards": [
+    {
+     "label": "GAINS",
+     "value": "Raise combined income",
+     "color": "accent"
+    },
+    {
+     "label": "SPREAD",
+     "value": "Sales across years",
+     "color": "accent2"
+    },
+    {
+     "label": "HARVEST",
+     "value": "Losses to offset",
+     "color": "alert"
+    }
+   ],
+   "vo": "Selling investments with big gains raises combined income for that year. Spreading sales across years, and using losses to offset gains, can keep income steadier. If you plan to sell a large position, look at how it affects both your Social Security tax and Medicare premiums first."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I stop working to avoid the tax?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually not.",
+    "color": "accent"
+   },
+   "vo": "Should you stop working to avoid tax on benefits? Usually not. Even if more of your benefit becomes taxable, you still keep most of your extra earnings. Don't turn down income just to avoid a tax on part of it.",
+   "chapter": "Stop working?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Year-end tax check",
+   "title": "EVERY NOVEMBER",
+   "items": [
+    {
+     "text": "Estimate this year's combined income"
+    },
+    {
+     "text": "Check room under the thresholds"
+    },
+    {
+     "text": "Adjust withdrawals or conversions"
+    },
+    {
+     "text": "Plan QCDs before Dec 31"
+    }
+   ],
+   "vo": "A simple year-end tax check every November: estimate this year's combined income, see how much room you have under the thresholds, adjust IRA withdrawals or Roth conversions, and make any charitable distributions before December 31."
+  },
+  {
+   "type": "cards",
+   "chapter": "Withholding still matters",
+   "label": "STILL OWE SOME TAX?",
+   "cards": [
+    {
+     "label": "FORM W-4V",
+     "value": "7%, 10%, 12% or 22%",
+     "color": "accent"
+    },
+    {
+     "label": "OR",
+     "value": "Quarterly estimates",
+     "color": "accent2"
+    },
+    {
+     "label": "GOAL",
+     "value": "No April surprise",
+     "color": "alert"
+    }
+   ],
+   "vo": "Even with these strategies, you may still owe some tax. Use Form W-4V to withhold 7, 10, 12 or 22 percent of your benefit, or make quarterly estimated payments. The goal is simple: no surprise bill in April."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do these strategies work for couples?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, with joint thresholds.",
+    "color": "accent"
+   },
+   "vo": "Do these work for married couples? Yes. Use the joint thresholds, $32,000 and $44,000, and plan withdrawals for the household.",
+   "chapter": "Couples"
+  },
+  {
+   "type": "cards",
+   "chapter": "A full example",
+   "label": "EXAMPLE · BEFORE AND AFTER",
+   "cards": [
+    {
+     "label": "BEFORE",
+     "value": "$20,000 IRA + $24,000 SS",
+     "color": "accent"
+    },
+    {
+     "label": "TAXABLE SS",
+     "value": "About $3,500",
+     "color": "accent2"
+    },
+    {
+     "label": "AFTER",
+     "value": "$10,000 IRA + $10,000 Roth",
+     "color": "alert"
+    },
+    {
+     "label": "TAXABLE SS",
+     "value": "$0",
+     "color": "accent"
+    }
+   ],
+   "vo": "Let's tie it together. A single retiree takes $20,000 from an IRA and gets $24,000 in Social Security. Combined income is $32,000, and about $3,500 of benefits is taxable. If instead they take $10,000 from the IRA and $10,000 from a Roth, combined income drops to $22,000, below $25,000, and none of their Social Security is taxable."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Use Roth money"
+    },
+    {
+     "text": "QCDs after 70½"
+    },
+    {
+     "text": "Smooth withdrawals"
+    },
+    {
+     "text": "Convert before claiming"
+    }
+   ],
+   "vo": "Recap. Use Roth money for big expenses. Give to charity through qualified charitable distributions after 70 and a half. Smooth your withdrawals across years. And consider Roth conversions before claiming. Combined, these can keep thousands of dollars of your benefits tax-free over a retirement."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL WORKSHEET",
    "domain": "irs.gov/pub915",
@@ -280,6 +582,126 @@
    "source": "https://www.irs.gov/publications/p915",
    "kind": "derived",
    "note": "half of 24,000"
+  },
+  {
+   "value": "64",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "66",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "73",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "72",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example age"
+  },
+  {
+   "value": "$5,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "31",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.irs.gov/forms-pubs/about-form-w-4-v",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "22",
+   "source": "https://www.irs.gov/forms-pubs/about-form-w-4-v",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$32,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$44,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$20,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$24,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$3,500",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$10,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$32,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$22,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "10,000 + 12,000"
+  },
+  {
+   "value": "$25,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

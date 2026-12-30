@@ -221,6 +221,208 @@
    "chapter": "Early claiming impact"
   },
   {
+   "type": "cards",
+   "chapter": "When the survivor has a bigger benefit",
+   "label": "EXAMPLE · YOUR OWN IS BIGGER",
+   "cards": [
+    {
+     "label": "YOUR OWN",
+     "value": "$2,200",
+     "color": "accent"
+    },
+    {
+     "label": "SURVIVOR",
+     "value": "$1,800",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "Keep your $2,200",
+     "color": "alert"
+    }
+   ],
+   "vo": "What if your own benefit is bigger than the survivor benefit? Then you simply keep your own. Example: your own benefit is $2,200 and the survivor benefit would be $1,800. You keep the $2,200. But here's the strategy: you might take the reduced survivor benefit early, at 60, while your own benefit grows, then switch to your own at 70 if it has become bigger. Ask Social Security to show both numbers at each age."
+  },
+  {
+   "type": "cards",
+   "chapter": "If your spouse died before claiming",
+   "label": "SPOUSE DIED BEFORE CLAIMING",
+   "cards": [
+    {
+     "label": "BEFORE FULL AGE",
+     "value": "Based on their full benefit",
+     "color": "accent"
+    },
+    {
+     "label": "AFTER FULL AGE",
+     "value": "Includes delayed credits earned",
+     "color": "accent2"
+    },
+    {
+     "label": "IF THEY CLAIMED EARLY",
+     "value": "Floor of 82.5%",
+     "color": "alert"
+    }
+   ],
+   "vo": "What if your spouse died before claiming? If they died before full retirement age, the survivor benefit is based on their full benefit. If they died after full retirement age but before claiming, it includes the delayed credits they had earned up to that point. And if they claimed early, the survivor benefit is based on the reduced amount, but with a floor of 82.5% of their full benefit."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Was the marriage long enough?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually 9 months, with exceptions.",
+    "color": "accent"
+   },
+   "vo": "How long must you have been married? Usually at least nine months. There are exceptions, for example if the death was accidental, or if you're the parent of the deceased's child. Divorced spouses need a marriage of at least ten years.",
+   "chapter": "Length of marriage"
+  },
+  {
+   "type": "cards",
+   "chapter": "Children of the worker",
+   "label": "CHILD SURVIVOR BENEFITS",
+   "cards": [
+    {
+     "label": "UNDER 18",
+     "value": "Or 19 in high school",
+     "color": "accent"
+    },
+    {
+     "label": "DISABLED",
+     "value": "Disabled before 22",
+     "color": "accent2"
+    },
+    {
+     "label": "AMOUNT",
+     "value": "Up to 75% each",
+     "color": "alert"
+    }
+   ],
+   "vo": "Children can be a big part of survivor benefits. Unmarried children under 18, or up to 19 if still in high school, can get up to 75% of the parent's basic benefit. Adult children disabled before 22 can also qualify. Stepchildren, adopted children and sometimes grandchildren can qualify too. There's a family maximum, usually between 150% and 180% of the worker's benefit."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Documents to gather",
+   "title": "GATHER THESE",
+   "items": [
+    {
+     "text": "Death certificate"
+    },
+    {
+     "text": "Marriage certificate or divorce papers"
+    },
+    {
+     "text": "Your and the deceased's Social Security numbers"
+    },
+    {
+     "text": "Children's birth certificates"
+    },
+    {
+     "text": "Bank information"
+    }
+   ],
+   "vo": "Documents to gather: the death certificate, your marriage certificate or divorce papers, your Social Security number and the deceased's, birth certificates for any children, and bank information for direct deposit. Social Security may ask for originals or certified copies, which they return."
+  },
+  {
+   "type": "cards",
+   "chapter": "Plan ahead while both are alive",
+   "label": "PLAN AHEAD TOGETHER",
+   "cards": [
+    {
+     "label": "HIGHER EARNER",
+     "value": "Consider waiting",
+     "color": "accent"
+    },
+    {
+     "label": "KNOW",
+     "value": "Both your numbers",
+     "color": "accent2"
+    },
+    {
+     "label": "WRITE DOWN",
+     "value": "Where documents are",
+     "color": "alert"
+    }
+   ],
+   "vo": "The best time to think about survivor benefits is while both of you are alive. The higher earner can consider waiting, because that bigger check protects the survivor. Know both of your numbers, and write down where the important documents are. It's a small, loving thing that makes a terrible time a little easier."
+  },
+  {
+   "type": "cards",
+   "chapter": "Survivor benefits and work",
+   "label": "WORKING WHILE ON SURVIVOR BENEFITS",
+   "cards": [
+    {
+     "label": "UNDER FULL AGE",
+     "value": "Earnings test applies",
+     "color": "accent"
+    },
+    {
+     "label": "2027 LIMIT",
+     "value": "$25,560",
+     "color": "accent2"
+    },
+    {
+     "label": "AFTER FULL AGE",
+     "value": "No limit",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you're a widow or widower under full retirement age and still working, the earnings test applies to survivor benefits too. In 2027 the limit is $25,560 a year, with $1 withheld for every $2 over. After full retirement age, there's no limit. Many younger survivors wait to claim until they stop working, or until full retirement age."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the survivor get the COLA too?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Survivor checks rise every year.",
+    "color": "accent"
+   },
+   "vo": "Do survivor benefits get the yearly raise? Yes. Survivor benefits rise with every cost-of-living adjustment, including the 3.6% raise for 2027.",
+   "chapter": "Yearly raise"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if my spouse never claimed and was young?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Benefits are based on their work record.",
+    "color": "accent"
+   },
+   "vo": "What if your spouse died young, before ever claiming? Survivor benefits are based on their work record, calculated as if they had reached full retirement age. Even people with fairly short careers can leave meaningful survivor benefits for a spouse and children.",
+   "chapter": "Young spouse"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I get survivor benefits and keep working?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, with the earnings test before full age.",
+    "color": "accent"
+   },
+   "vo": "Can you keep working while getting survivor benefits? Yes. Before your full retirement age the earnings test can hold back some benefits, but the money isn't lost, because your benefit is adjusted later. Many survivors in their late fifties and early sixties keep working and claim later, when the benefit is bigger.",
+   "chapter": "Working survivors"
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "ssa.gov/survivors",
@@ -342,6 +544,54 @@
    "source": "https://www.ssa.gov/benefits/survivors/",
    "kind": "derived",
    "note": "widow limit"
+  },
+  {
+   "value": "$2,200",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,800",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "22",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "150%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "180%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -383,6 +633,7 @@
   "bar_label": "SURVIVOR",
   "line": "of what your spouse was getting",
   "cta": "KNOW YOUR RIGHTS",
-  "template": "BM"
+  "template": "BM",
+  "photo": "widow"
  }
 }

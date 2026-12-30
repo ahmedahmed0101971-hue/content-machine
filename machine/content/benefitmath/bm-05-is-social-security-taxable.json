@@ -239,6 +239,163 @@
    "chapter": "What about SSI?"
   },
   {
+   "type": "cards",
+   "chapter": "Above the second threshold",
+   "label": "EXAMPLE · SINGLE · COMBINED $40,000",
+   "cards": [
+    {
+     "label": "OVER $34,000",
+     "value": "$6,000 → 85% = $5,100",
+     "color": "accent"
+    },
+    {
+     "label": "PLUS",
+     "value": "the smaller of $4,500 or half the benefits",
+     "color": "accent2"
+    },
+    {
+     "label": "ROUGHLY",
+     "value": "≈ $9,600 taxable",
+     "color": "alert"
+    }
+   ],
+   "vo": "What about above the second threshold? Say you're single with combined income of $40,000 and benefits of $24,000. Over $34,000 you're $6,000 above the line, and 85% of that is $5,100. Then you add the smaller of $4,500 or half your benefits, which is $4,500. So roughly $9,600 of your benefits is taxable income. That's still well under the 85% maximum, which would be $20,400. The IRS worksheet does this math for you, but now you know what it's doing."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Where to find your numbers",
+   "title": "WHAT YOU NEED",
+   "items": [
+    {
+     "text": "Form SSA-1099 · total benefits"
+    },
+    {
+     "text": "Your other income on Form 1040"
+    },
+    {
+     "text": "Tax-exempt interest"
+    },
+    {
+     "text": "IRS worksheet or tax software"
+    }
+   ],
+   "vo": "Where do you find the numbers? Every January, Social Security sends Form SSA-1099, showing the total benefits you received last year. You'll also find it in your my Social Security account. Your other income comes from your tax return, plus any tax-exempt interest. Tax software and the worksheet in IRS Publication 915 do the rest. You don't need to memorize the formula, but checking it once can show you whether withholding makes sense."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is the benefit taxed if it's my only income?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually no.",
+    "color": "accent"
+   },
+   "vo": "If Social Security is your only income, is it taxed? Usually not. Half of your benefit alone is rarely above the thresholds, so many people who live only on Social Security owe no federal tax on it at all, and often don't need to file a federal return.",
+   "chapter": "Only income?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Are survivor and disability benefits taxed too?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Same rules apply.",
+    "color": "accent"
+   },
+   "vo": "Are survivor benefits and SSDI taxed the same way? Yes. The same combined-income rules apply to retirement, survivor and disability benefits. For children who receive benefits, the benefits count as the child's income, not the parent's.",
+   "chapter": "Survivors and SSDI"
+  },
+  {
+   "type": "cards",
+   "chapter": "Lump-sum back pay",
+   "label": "GOT A BIG BACK PAYMENT?",
+   "cards": [
+    {
+     "label": "LUMP SUM",
+     "value": "Can belong to earlier years",
+     "color": "accent"
+    },
+    {
+     "label": "IRS OPTION",
+     "value": "Lump-sum election",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "Often lower tax",
+     "color": "alert"
+    }
+   ],
+   "vo": "Got a big back payment, for example after a disability approval? Part of it may belong to earlier years. The IRS has a lump-sum election that lets you figure the tax as if you'd received the money in those years, which often lowers the bill. It's explained in Publication 915, and tax software can handle it."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your quick action plan",
+   "title": "ACTION PLAN",
+   "items": [
+    {
+     "text": "Estimate combined income now"
+    },
+    {
+     "text": "Decide on Form W-4V withholding"
+    },
+    {
+     "text": "Keep your SSA-1099"
+    },
+    {
+     "text": "Check your state's rules"
+    }
+   ],
+   "vo": "Your action plan. Estimate your combined income for the year. Decide whether to have tax withheld with Form W-4V, or to make quarterly payments. Keep your SSA-1099 when it arrives in January. And check whether your state taxes benefits. Fifteen minutes now can save you a stressful April. In our later video, we cover four legal ways to lower this tax."
+  },
+  {
+   "type": "cards",
+   "chapter": "Married filing separately",
+   "label": "MARRIED, FILING SEPARATELY?",
+   "cards": [
+    {
+     "label": "LIVED TOGETHER",
+     "value": "Threshold is $0",
+     "color": "accent"
+    },
+    {
+     "label": "RESULT",
+     "value": "Up to 85% taxable",
+     "color": "accent2"
+    },
+    {
+     "label": "CHECK",
+     "value": "Before choosing this status",
+     "color": "alert"
+    }
+   ],
+   "vo": "A special warning for married couples who file separately and lived together during the year. Your threshold is zero, so up to 85% of your benefits can be taxable no matter how small your other income is. Talk to a tax preparer before choosing that status."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the state count the same way?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Each state has its own rules.",
+    "color": "accent"
+   },
+   "vo": "Do states use the same formula? No. States that tax benefits have their own rules, often with income limits or age exemptions. Check your state revenue website.",
+   "chapter": "State formula"
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "irs.gov/pub915",
@@ -363,6 +520,60 @@
   },
   {
    "value": "401(k)",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$40,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$6,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "40,000 - 34,000"
+  },
+  {
+   "value": "$5,100",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "85% of 6,000"
+  },
+  {
+   "value": "$4,500",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$9,600",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "5,100 + 4,500"
+  },
+  {
+   "value": "$20,400",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "85% of 24,000"
+  },
+  {
+   "value": "$24,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "1099",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1040",
    "source": "https://www.irs.gov/publications/p915",
    "kind": "derived",
    "note": ""

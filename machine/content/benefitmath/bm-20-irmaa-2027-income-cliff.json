@@ -220,6 +220,269 @@
    "vo": "For married couples filing jointly in 2027: up to $224,000, the standard $209.40 each. $224,000 to $282,000, $293.10. $282,000 to $354,000, $418.80. $354,000 to $424,000, $544.40. Then $670 below $750,000, and $711.80 above it. Each spouse on Medicare pays it."
   },
   {
+   "type": "cards",
+   "chapter": "Part D IRMAA",
+   "label": "PART D ALSO HAS IRMAA",
+   "cards": [
+    {
+     "label": "WHO",
+     "value": "Same income brackets",
+     "color": "accent"
+    },
+    {
+     "label": "HOW",
+     "value": "Extra amount added to drug premium",
+     "color": "accent2"
+    },
+    {
+     "label": "PAID",
+     "value": "To Medicare, not the plan",
+     "color": "alert"
+    }
+   ],
+   "vo": "Don't forget Part D. If your income is above the same brackets, you pay an extra amount on top of your drug plan premium. It's paid to Medicare, usually deducted from your Social Security check, not to your plan. People in Medicare Advantage plans with drug coverage pay it too."
+  },
+  {
+   "type": "cards",
+   "chapter": "A real retiree example",
+   "label": "EXAMPLE · NEW RETIREE",
+   "cards": [
+    {
+     "label": "2025",
+     "value": "Final salary · $160,000",
+     "color": "accent"
+    },
+    {
+     "label": "2027 NOTICE",
+     "value": "Higher premium",
+     "color": "accent2"
+    },
+    {
+     "label": "SSA-44",
+     "value": "Retired in 2026 → appeal",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's the classic case. A single person earned $160,000 in their final working year, 2025. In 2027, Medicare uses that income, so they get a notice with a higher Part B premium. But they retired in 2026 and now live on about $70,000 a year. They file form SSA-44 for work stoppage, with proof of retirement, and Social Security can use their new, lower estimate. Their premium can drop back to the standard amount."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What counts as income for IRMAA?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Modified AGI, including tax-exempt interest.",
+    "color": "accent"
+   },
+   "vo": "What income counts? It's your adjusted gross income from your tax return, plus tax-exempt interest. That includes wages, pensions, IRA withdrawals, taxable Social Security, capital gains and interest. Qualified Roth withdrawals don't count.",
+   "chapter": "What counts?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Married filing separately?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Different, harsher brackets.",
+    "color": "accent"
+   },
+   "vo": "If you're married but file separately and lived with your spouse during the year, IRMAA uses much harsher brackets. It's worth checking with a tax professional before choosing that filing status.",
+   "chapter": "Filing separately"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Plan two years ahead",
+   "title": "PLAN TWO YEARS AHEAD",
+   "items": [
+    {
+     "text": "Big sale coming? Check the brackets"
+    },
+    {
+     "text": "Spread Roth conversions"
+    },
+    {
+     "text": "Time capital gains"
+    },
+    {
+     "text": "Keep a buffer below the line"
+    }
+   ],
+   "vo": "Because of the two-year lookback, plan two years ahead. If a big sale or Roth conversion is coming, check the brackets first. Spread conversions across years. Time capital gains when you can. And leave a small buffer below each line, because one extra dollar can trigger the whole surcharge."
+  },
+  {
+   "type": "cards",
+   "chapter": "Big picture",
+   "label": "KEEP IT IN PERSPECTIVE",
+   "cards": [
+    {
+     "label": "IRMAA",
+     "value": "Affects higher-income retirees",
+     "color": "accent"
+    },
+    {
+     "label": "MOST PEOPLE",
+     "value": "Pay the standard $209.40",
+     "color": "accent2"
+    },
+    {
+     "label": "IF YOU PAY IT",
+     "value": "It's per year, not forever",
+     "color": "alert"
+    }
+   ],
+   "vo": "Keep it in perspective. Most retirees never pay IRMAA and pay the standard $209.40. If you do, it's recalculated every year, and a life change can lower it. Knowing the lines lets you plan instead of being surprised."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example near the line",
+   "label": "EXAMPLE · $114,000 SINGLE",
+   "cards": [
+    {
+     "label": "INCOME",
+     "value": "$114,000 → over by $2,000",
+     "color": "accent"
+    },
+    {
+     "label": "COST",
+     "value": "$1,004.40 a year",
+     "color": "accent2"
+    },
+    {
+     "label": "FIX",
+     "value": "Lower income by $2,000+",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's why the cliff matters. A single retiree has income of $114,000, just $2,000 over the line. That costs them $1,004.40 a year in extra Part B premiums, plus the Part D surcharge. If they could have shifted $2,000 of income to another year, for example by delaying an IRA withdrawal or giving through a qualified charitable distribution, they'd have saved more than the $2,000 itself in premiums. Near the line, every dollar matters."
+  },
+  {
+   "type": "cards",
+   "chapter": "The notice and what to do",
+   "label": "YOUR IRMAA NOTICE",
+   "cards": [
+    {
+     "label": "ARRIVES",
+     "value": "Late in the year",
+     "color": "accent"
+    },
+    {
+     "label": "SAYS",
+     "value": "Income used and your amount",
+     "color": "accent2"
+    },
+    {
+     "label": "CHECK",
+     "value": "Is the tax year right?",
+     "color": "alert"
+    }
+   ],
+   "vo": "Social Security usually sends an IRMAA notice late in the year for the coming year. It shows which tax year's income was used and your new amount. Check it. If the income is wrong, for example an amended return, or you had a life change, you can ask for a new decision."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do both spouses pay?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, each one on Medicare.",
+    "color": "accent"
+   },
+   "vo": "If you're married and both on Medicare, does each of you pay IRMAA? Yes. It's based on your joint income, and each spouse on Medicare pays the surcharge, so it doubles for the household.",
+   "chapter": "Both spouses"
+  },
+  {
+   "type": "cards",
+   "chapter": "Income brackets for both",
+   "label": "THE LINE FOR YOUR STATUS",
+   "cards": [
+    {
+     "label": "SINGLE",
+     "value": "$112,000",
+     "color": "accent"
+    },
+    {
+     "label": "JOINT",
+     "value": "$224,000",
+     "color": "accent2"
+    },
+    {
+     "label": "NEXT LINE · SINGLE",
+     "value": "$141,000",
+     "color": "alert"
+    },
+    {
+     "label": "NEXT LINE · JOINT",
+     "value": "$282,000",
+     "color": "accent"
+    }
+   ],
+   "vo": "Keep these lines handy. For single filers, the first line is $112,000 and the next is $141,000. For joint filers, the first line is $224,000 and the next is $282,000. Knowing your distance from the nearest line tells you how much room you have for a withdrawal, a conversion or a sale this year."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does a home sale count?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only the taxable gain.",
+    "color": "accent"
+   },
+   "vo": "Does selling your home trigger IRMAA? Only the taxable part of the gain counts. Many homeowners can exclude a large part of the gain from tax, so check with a tax professional before you assume the worst.",
+   "chapter": "Home sale"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can a financial advisor help?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, especially with conversions.",
+    "color": "accent"
+   },
+   "vo": "Can an advisor help with IRMAA? Yes, especially if you're planning Roth conversions or large sales. Ask them to show the Medicare premium effect, not just the income tax effect.",
+   "chapter": "Advisor help"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Single: above $112,000"
+    },
+    {
+     "text": "Joint: above $224,000"
+    },
+    {
+     "text": "Uses income from 2 years ago"
+    },
+    {
+     "text": "Appeal with SSA-44"
+    }
+   ],
+   "vo": "Recap. In 2027, IRMAA starts above $112,000 for single filers and $224,000 for joint filers. It uses your tax return from two years earlier. One dollar over the line triggers the full surcharge. And if your income dropped because of a life change, appeal with form SSA-44."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL BRACKETS",
    "domain": "medicare.gov",
@@ -365,6 +628,102 @@
    "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
    "kind": "literal",
    "note": ""
+  },
+  {
+   "value": "$160,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "2026",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$70,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "44",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$114,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$2,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "114,000 - 112,000"
+  },
+  {
+   "value": "$1,004.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "83.70 x 12"
+  },
+  {
+   "value": "$112,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$224,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$141,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$282,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$112,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$224,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "44",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -407,6 +766,7 @@
   "bar_label": "MORE",
   "line": "a year in Part B premiums above $112K",
   "cta": "CHECK YOUR BRACKET",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

@@ -209,6 +209,245 @@
    "chapter": "Medicare reminder"
   },
   {
+   "type": "cards",
+   "chapter": "Life expectancy reality",
+   "label": "HOW LONG DO RETIREES LIVE?",
+   "cards": [
+    {
+     "label": "AT 65",
+     "value": "Many live into their late 80s",
+     "color": "accent"
+    },
+    {
+     "label": "COUPLES",
+     "value": "Good chance one reaches 90",
+     "color": "accent2"
+    },
+    {
+     "label": "RISK",
+     "value": "Outliving savings",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's the reality about life expectancy. Many people who reach 65 live well into their late 80s, and for a married couple there's a good chance at least one of them reaches 90. The biggest financial risk in retirement isn't dying early. It's living a long time and running out of money. Waiting to 70 is one of the few ways to buy more guaranteed income that lasts as long as you do."
+  },
+  {
+   "type": "cards",
+   "chapter": "Break-even in plain words",
+   "label": "67 vs 70 · BREAK-EVEN",
+   "cards": [
+    {
+     "label": "BEFORE ≈ 82",
+     "value": "Claiming at 67 is ahead",
+     "color": "accent"
+    },
+    {
+     "label": "AFTER ≈ 83",
+     "value": "Waiting to 70 is ahead",
+     "color": "accent2"
+    },
+    {
+     "label": "BY 90",
+     "value": "Waiting is far ahead",
+     "color": "alert"
+    }
+   ],
+   "vo": "Break-even in plain words. Comparing 67 with 70, the person who claimed at 67 is ahead until around 82 or 83. After that, the person who waited is ahead, and by 90 they're far ahead, and every extra year widens the gap. So the real question is: do you expect to live past your early 80s? For many healthy people, the honest answer is yes."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I die before 70?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The money isn't lost if you're married.",
+    "color": "accent"
+   },
+   "vo": "What if you wait and die before 70? If you're single, you never collect. That's the real risk. But if you're married, your spouse's survivor benefit includes the delayed credits you earned, so the waiting still pays off for the family.",
+   "chapter": "Die before 70?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Partial waiting",
+   "label": "YOU DON'T HAVE TO PICK 70",
+   "cards": [
+    {
+     "label": "AT 68",
+     "value": "About 108%",
+     "color": "accent"
+    },
+    {
+     "label": "AT 69",
+     "value": "About 116%",
+     "color": "accent2"
+    },
+    {
+     "label": "ANY MONTH",
+     "value": "Credits add up monthly",
+     "color": "alert"
+    }
+   ],
+   "vo": "You also don't have to pick 70 exactly. Delayed credits add up month by month, about two-thirds of 1% per month. Claiming at 68 gives about 108%, at 69 about 116%. You can pick the month that matches when your savings bridge runs out."
+  },
+  {
+   "type": "checklist",
+   "chapter": "A safe waiting plan",
+   "title": "A SAFE WAITING PLAN",
+   "items": [
+    {
+     "text": "Keep an emergency fund"
+    },
+    {
+     "text": "Bridge with IRA or work income"
+    },
+    {
+     "text": "Sign up for Medicare at 65"
+    },
+    {
+     "text": "Reassess every year"
+    }
+   ],
+   "vo": "If you decide to wait, do it safely. Keep an emergency fund. Bridge the gap with IRA withdrawals, part-time work, or other savings. Sign up for Medicare at 65 anyway. And reassess every year. If your health changes or the money gets tight, you can claim any month you want."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What about claiming at 70 for taxes?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Bigger check, but plan withdrawals.",
+    "color": "accent"
+   },
+   "vo": "Does waiting help with taxes? It can. Spending IRA money in your 60s while you wait can lower required withdrawals later, which may reduce how much of your bigger Social Security check is taxed. A tax professional can model it for you.",
+   "chapter": "Taxes"
+  },
+  {
+   "type": "cards",
+   "chapter": "Three people, three answers",
+   "label": "WHO SHOULD WAIT?",
+   "cards": [
+    {
+     "label": "SARAH · SINGLE, HEALTHY",
+     "value": "Has savings → waits to 70",
+     "color": "accent"
+    },
+    {
+     "label": "JOE · MARRIED, HIGHER EARNER",
+     "value": "Waits for his wife's sake",
+     "color": "accent2"
+    },
+    {
+     "label": "PAM · HEALTH ISSUES",
+     "value": "Claims at 64",
+     "color": "alert"
+    }
+   ],
+   "vo": "Three examples. Sarah is single, healthy, with good savings and family who lived into their nineties. She waits to 70 to get the biggest income for a long life. Joe is married and the higher earner. He waits mainly because his wife may live many years on his check as a survivor. Pam has serious health issues and modest savings. For her, claiming at 64 makes more sense. None of them is wrong. Each fits their own situation."
+  },
+  {
+   "type": "cards",
+   "chapter": "Waiting vs. buying an annuity",
+   "label": "WHY SOME CALL IT THE BEST ANNUITY",
+   "cards": [
+    {
+     "label": "RISES WITH INFLATION",
+     "value": "Every year",
+     "color": "accent"
+    },
+    {
+     "label": "LASTS",
+     "value": "For life",
+     "color": "accent2"
+    },
+    {
+     "label": "BACKED BY",
+     "value": "The federal government",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why do planners call delaying Social Security the best annuity you can buy? Because each year you wait buys more lifetime income that rises with inflation every year, lasts as long as you live, protects a surviving spouse, and is backed by the federal government. Private annuities with inflation protection are expensive and hard to find. Waiting costs you only the checks you skip."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I change my mind at 68?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Claim any month. Credits stop there.",
+    "color": "accent"
+   },
+   "vo": "What if you planned to wait to 70 but change your mind at 68? No problem. You can claim any month. Your benefit includes the credits you earned up to then. You can even ask for up to six months of retroactive benefits after full retirement age, though that reduces the credits.",
+   "chapter": "Change your mind"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Decide in 4 questions",
+   "title": "SHOULD YOU WAIT? ASK…",
+   "items": [
+    {
+     "text": "Am I healthy, with long-lived parents?"
+    },
+    {
+     "text": "Can I cover the years without the check?"
+    },
+    {
+     "text": "Am I the higher earner in a marriage?"
+    },
+    {
+     "text": "Would waiting make me anxious or in debt?"
+    }
+   ],
+   "vo": "Decide with four questions. Am I healthy, and did my parents live long? Can I cover the waiting years without stress? Am I the higher earner in a marriage? And would waiting make me anxious or push me into debt? Yes to the first three and no to the last usually points to waiting."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is there any reason to wait past 70?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Credits stop at 70.",
+    "color": "accent"
+   },
+   "vo": "Is there ever a reason to wait past 70? No. Delayed credits stop at 70, so claim no later than the month you turn 70. If you forget, you can usually get up to six months of back benefits, but don't count on it.",
+   "chapter": "Past 70?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "+8% a year from full age to 70"
+    },
+    {
+     "text": "About 124% at 70"
+    },
+    {
+     "text": "Break-even around 82–83"
+    },
+    {
+     "text": "Protects a surviving spouse"
+    }
+   ],
+   "vo": "Recap. From your full retirement age to 70, your benefit grows 8% a year, to about 124% at 70. Compared with claiming at 67, the break-even is around 82 or 83. And for married couples, waiting protects the surviving spouse. Waiting is powerful, but only if you can afford it and your health supports it."
+  },
+  {
    "type": "outro",
    "kicker": "SEE YOUR AGE-70 ESTIMATE",
    "domain": "ssa.gov/myaccount",
@@ -342,6 +581,120 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
    "kind": "derived",
    "note": "3.6% of 2,000"
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "90",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "80s",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "82",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "83",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "108%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "116%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "68",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "69",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60s",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "64",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "68",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "8%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "82",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "83",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

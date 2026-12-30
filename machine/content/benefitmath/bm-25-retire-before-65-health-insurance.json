@@ -201,6 +201,294 @@
    "chapter": "At 65"
   },
   {
+   "type": "cards",
+   "chapter": "Example: retiring at 62",
+   "label": "EXAMPLE · RETIRE AT 62",
+   "cards": [
+    {
+     "label": "GAP",
+     "value": "3 years to Medicare",
+     "color": "accent"
+    },
+    {
+     "label": "COBRA",
+     "value": "Covers up to 18 months",
+     "color": "accent2"
+    },
+    {
+     "label": "THEN",
+     "value": "Marketplace until 65",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's map an example. You retire at 62. Medicare starts at 65, so you have a three-year gap. One common plan is COBRA for the first months, to keep the same doctors while you settle into retirement, then a Marketplace plan until Medicare. Another is going straight to a Marketplace plan if it's cheaper. The key is to plan all three years before your last day at work, not after."
+  },
+  {
+   "type": "cards",
+   "chapter": "Income and tax credits",
+   "label": "MARKETPLACE HELP DEPENDS ON INCOME",
+   "cards": [
+    {
+     "label": "COUNTS",
+     "value": "Modified adjusted gross income",
+     "color": "accent"
+    },
+    {
+     "label": "CONTROL IT",
+     "value": "Choose where you withdraw from",
+     "color": "accent2"
+    },
+    {
+     "label": "REPORT",
+     "value": "Changes during the year",
+     "color": "alert"
+    }
+   ],
+   "vo": "Marketplace tax credits depend on your estimated income for the year, mostly your modified adjusted gross income. In early retirement, you often control that number by choosing where your money comes from: savings and Roth money usually add little or nothing, while traditional IRA withdrawals and Social Security count. Planning withdrawals carefully can lower your premiums. And report income changes during the year so your credit stays accurate."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Social Security count as income for the Marketplace?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, including the untaxed part.",
+    "color": "accent"
+   },
+   "vo": "Does Social Security count for Marketplace income? Yes. For Marketplace purposes, all of your Social Security benefits are generally included, even the part that isn't taxed. So claiming early can reduce your tax credits.",
+   "chapter": "Social Security and ACA"
+  },
+  {
+   "type": "cards",
+   "chapter": "Medicaid in some states",
+   "label": "VERY LOW INCOME?",
+   "cards": [
+    {
+     "label": "SOME STATES",
+     "value": "Expanded Medicaid",
+     "color": "accent"
+    },
+    {
+     "label": "ASSETS",
+     "value": "Often not counted for adults under 65",
+     "color": "accent2"
+    },
+    {
+     "label": "CHECK",
+     "value": "Your state's rules",
+     "color": "alert"
+    }
+   ],
+   "vo": "If your income is very low in early retirement, you might even qualify for Medicaid in states that expanded it. For most adults under 65, expansion Medicaid looks at income, not savings. Check your state's rules before assuming you won't qualify."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Budget the gap",
+   "title": "BUDGET YOUR GAP YEARS",
+   "items": [
+    {
+     "text": "Monthly premium"
+    },
+    {
+     "text": "Deductible and out-of-pocket max"
+    },
+    {
+     "text": "Prescriptions"
+    },
+    {
+     "text": "Dental and vision"
+    }
+   ],
+   "vo": "Budget your gap years like a project. Monthly premiums. The deductible and the out-of-pocket maximum, which is your worst-case year. Prescription costs. And dental and vision, which most plans don't cover well. Multiply by the years until 65, and you'll know how much of your savings to set aside."
+  },
+  {
+   "type": "cards",
+   "chapter": "Don't forget 65",
+   "label": "AT 65 · SWITCH TO MEDICARE",
+   "cards": [
+    {
+     "label": "SIGN UP",
+     "value": "In your 7-month window",
+     "color": "accent"
+    },
+    {
+     "label": "END",
+     "value": "Marketplace or COBRA",
+     "color": "accent2"
+    },
+    {
+     "label": "WARNING",
+     "value": "COBRA doesn't delay Part B",
+     "color": "alert"
+    }
+   ],
+   "vo": "And when 65 arrives, switch to Medicare during your seven-month window. End your Marketplace plan when Medicare starts. And remember: COBRA doesn't let you delay Part B without a penalty, so sign up on time even if COBRA is still running."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is retiring before 65 a mistake?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Not if you plan for health costs.",
+    "color": "accent"
+   },
+   "vo": "Is retiring before 65 a mistake? Not at all, if you plan. Many people do it successfully. The ones who struggle are usually those who didn't budget for health insurance. Run the numbers, choose your bridge, and you'll be fine.",
+   "chapter": "Is it a mistake?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Example budget",
+   "label": "EXAMPLE · COUPLE, BOTH 62",
+   "cards": [
+    {
+     "label": "COBRA",
+     "value": "18 months, same doctors",
+     "color": "accent"
+    },
+    {
+     "label": "THEN",
+     "value": "Marketplace plan",
+     "color": "accent2"
+    },
+    {
+     "label": "AT 65",
+     "value": "Each switches to Medicare",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example. A couple retires together at 62. They use COBRA for 18 months to finish ongoing treatments with the same doctors, then move to a Marketplace plan with tax credits for the remaining year and a half. They keep their taxable income moderate by using savings first. When each turns 65, that person moves to Medicare, and the other stays on the Marketplace plan until their own birthday. Planning it in advance kept them covered every single month."
+  },
+  {
+   "type": "cards",
+   "chapter": "Spouses of different ages",
+   "label": "ONE SPOUSE TURNS 65 FIRST",
+   "cards": [
+    {
+     "label": "OLDER SPOUSE",
+     "value": "Moves to Medicare",
+     "color": "accent"
+    },
+    {
+     "label": "YOUNGER SPOUSE",
+     "value": "Needs their own plan",
+     "color": "accent2"
+    },
+    {
+     "label": "PLAN",
+     "value": "For the younger one's gap",
+     "color": "alert"
+    }
+   ],
+   "vo": "If one spouse turns 65 first, remember that Medicare is individual. There's no family coverage. The older spouse moves to Medicare, and the younger spouse needs their own coverage until they turn 65. Plan for that gap too."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Are short-term plans a good idea?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Be careful. Many don't cover much.",
+    "color": "accent"
+   },
+   "vo": "What about short-term health plans? Be careful. They can exclude pre-existing conditions and have big limits. For most early retirees, a Marketplace plan is safer.",
+   "chapter": "Short-term plans"
+  },
+  {
+   "type": "cards",
+   "chapter": "Retiree coverage questions",
+   "label": "ASK HR BEFORE YOU LEAVE",
+   "cards": [
+    {
+     "label": "ELIGIBLE?",
+     "value": "Age and years of service",
+     "color": "accent"
+    },
+    {
+     "label": "COST",
+     "value": "What you pay",
+     "color": "accent2"
+    },
+    {
+     "label": "AT 65",
+     "value": "Does it change with Medicare?",
+     "color": "alert"
+    }
+   ],
+   "vo": "If your employer offers retiree coverage, ask HR three questions before you leave. Am I eligible, based on my age and years of service? What will I pay each month? And what happens at 65, does the plan change or end when I'm eligible for Medicare? Get the answers in writing."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I keep my HSA?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, and spend it on premiums.",
+    "color": "accent"
+   },
+   "vo": "Can you use your HSA in early retirement? Yes. You can spend HSA money tax-free on qualified medical costs, and even on COBRA premiums or premiums while receiving unemployment benefits.",
+   "chapter": "HSA"
+  },
+  {
+   "type": "cards",
+   "chapter": "Your gap-year plan",
+   "label": "WRITE YOUR PLAN",
+   "cards": [
+    {
+     "label": "YEARS UNTIL 65",
+     "value": "Count them",
+     "color": "accent"
+    },
+    {
+     "label": "COST PER YEAR",
+     "value": "Premium + max out-of-pocket",
+     "color": "accent2"
+    },
+    {
+     "label": "SOURCE",
+     "value": "Which savings pays",
+     "color": "alert"
+    }
+   ],
+   "vo": "Write a simple plan on one page. How many years until 65. The cost per year, using premiums plus the out-of-pocket maximum as a worst case. And which savings account will pay for it. People who write it down rarely get surprised."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "COBRA: same plan, often costly"
+    },
+    {
+     "text": "Marketplace: income-based help"
+    },
+    {
+     "text": "Spouse or retiree plan"
+    },
+    {
+     "text": "Switch to Medicare at 65"
+    }
+   ],
+   "vo": "Recap. COBRA keeps your plan but often costs the most. Marketplace plans offer income-based help. A spouse's plan or retiree coverage can be the best deal if available. Part-time work can bring benefits too. And at 65, switch to Medicare on time."
+  },
+  {
    "type": "outro",
    "kicker": "COMPARE PLANS",
    "domain": "healthcare.gov",
@@ -237,6 +525,54 @@
    "value": "7",
    "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
    "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
    "note": ""
   }
  ],
@@ -277,6 +613,7 @@
   "line": "5 ways to cover health insurance",
   "strip": 0,
   "note": "Medicare starts at 65",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

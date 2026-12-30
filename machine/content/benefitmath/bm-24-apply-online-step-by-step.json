@@ -199,6 +199,253 @@
    "vo": "Three mistakes to avoid: picking the wrong start month, especially if you're waiting for full retirement age; leaving out a past marriage of 10 years or more, which could qualify you for more; and opening the application through a link in a text or email instead of typing ssa.gov yourself."
   },
   {
+   "type": "cards",
+   "chapter": "Before you apply: decide your month",
+   "label": "PICK YOUR START MONTH",
+   "cards": [
+    {
+     "label": "AT 62",
+     "value": "Smallest check, earliest",
+     "color": "accent"
+    },
+    {
+     "label": "FULL AGE",
+     "value": "100% · no earnings limit",
+     "color": "accent2"
+    },
+    {
+     "label": "70",
+     "value": "Biggest check",
+     "color": "alert"
+    }
+   ],
+   "vo": "Before you even open the application, decide one thing: the month you want benefits to start. This is the biggest choice on the whole form, and it's permanent once payments begin, except for the narrow 12-month withdrawal option. At 62 you get the smallest check. At your full retirement age you get 100%, and the earnings limit no longer applies. At 70 you get the biggest check. Look at your estimates for each age in your account before you start, so you're choosing with real numbers and not guessing in the middle of the form."
+  },
+  {
+   "type": "cards",
+   "chapter": "The month rule",
+   "label": "WHY THE MONTH MATTERS",
+   "cards": [
+    {
+     "label": "PAID",
+     "value": "The month after it's due",
+     "color": "accent"
+    },
+    {
+     "label": "JANUARY BENEFIT",
+     "value": "Arrives in February",
+     "color": "accent2"
+    },
+    {
+     "label": "AGE 62",
+     "value": "Must be 62 all month",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's a detail that confuses people. Social Security pays benefits the month after they're due. So a benefit for January arrives in February. And to get a benefit for a month at 62, you must be 62 for the entire month, except if your birthday is on the 1st or 2nd. So if you turn 62 on May 15th, your first possible benefit month is June, paid in July. Plan your cash flow for that gap between your last paycheck and your first deposit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Questions on the application",
+   "label": "THE APPLICATION ASKS ABOUT…",
+   "cards": [
+    {
+     "label": "WORK",
+     "value": "This year and last year",
+     "color": "accent"
+    },
+    {
+     "label": "MARRIAGES",
+     "value": "Including past ones",
+     "color": "accent2"
+    },
+    {
+     "label": "CHILDREN",
+     "value": "Under 18 or disabled",
+     "color": "alert"
+    },
+    {
+     "label": "MILITARY",
+     "value": "Service dates",
+     "color": "accent"
+    }
+   ],
+   "vo": "What does the application ask? Your work and earnings this year and last year, so they can apply the earnings test. All marriages, including past ones that lasted ten years or more, because they might entitle you to more. Any children under 18 or disabled, who might qualify for benefits too. And military service, which can add credits. Answer carefully. Your answers can unlock benefits you didn't know about."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I apply for my spouse?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Each spouse applies, but you can sit together.",
+    "color": "accent"
+   },
+   "vo": "Can you apply for your spouse? Each person files their own application, but you can sit together and do both in one afternoon. If a spouse can't manage their own affairs, a representative payee or someone with legal authority can help, and Social Security has a process for that.",
+   "chapter": "For a spouse"
+  },
+  {
+   "type": "cards",
+   "chapter": "Avoid fake help sites",
+   "label": "ONLY USE SSA.GOV",
+   "cards": [
+    {
+     "label": "FREE",
+     "value": "Applying is always free",
+     "color": "accent"
+    },
+    {
+     "label": "FAKE SITES",
+     "value": "Charge 'filing fees'",
+     "color": "accent2"
+    },
+    {
+     "label": "TYPE IT YOURSELF",
+     "value": "ssa.gov",
+     "color": "alert"
+    }
+   ],
+   "vo": "A safety warning. Applying for Social Security is always free. Some websites look official and charge filing fees, or collect your personal information. Always type ssa.gov into your browser yourself. Never apply through a link in an email, text or ad. If a site asks for a fee to apply, close it."
+  },
+  {
+   "type": "checklist",
+   "chapter": "After approval",
+   "title": "AFTER YOU'RE APPROVED",
+   "items": [
+    {
+     "text": "Read your award letter carefully"
+    },
+    {
+     "text": "Check the amount and start date"
+    },
+    {
+     "text": "Note your payment day"
+    },
+    {
+     "text": "Keep the letter safe"
+    }
+   ],
+   "vo": "After approval, read your award letter carefully. Check the monthly amount, the start month, any Medicare deductions, and your payment day. If something looks wrong, you have 60 days to ask for a reconsideration. Keep the letter in a safe place, because banks and landlords sometimes ask for proof of income."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I'm denied or something is missing?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "They'll write and tell you what's needed.",
+    "color": "accent"
+   },
+   "vo": "What if something is missing? Social Security will contact you by phone or letter and tell you what they need, like a birth certificate or proof of military service. Send it quickly. Delays usually come from missing documents, not from the online form itself.",
+   "chapter": "Missing documents"
+  },
+  {
+   "type": "cards",
+   "chapter": "Time to finish",
+   "label": "HOW LONG IT TAKES",
+   "cards": [
+    {
+     "label": "THE FORM",
+     "value": "15–30 minutes",
+     "color": "accent"
+    },
+    {
+     "label": "DECISION",
+     "value": "Often a few weeks",
+     "color": "accent2"
+    },
+    {
+     "label": "APPLY",
+     "value": "3–4 months before start",
+     "color": "alert"
+    }
+   ],
+   "vo": "So how long does all this take? The form itself, about 15 to 30 minutes. A decision often takes a few weeks, sometimes longer if documents are needed. That's why applying three or four months before your chosen start month is the sweet spot."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example timeline",
+   "label": "EXAMPLE · CLAIMING AT 67 IN OCTOBER 2027",
+   "cards": [
+    {
+     "label": "JUNE 2027",
+     "value": "Apply online",
+     "color": "accent"
+    },
+    {
+     "label": "OCTOBER",
+     "value": "First benefit month",
+     "color": "accent2"
+    },
+    {
+     "label": "NOVEMBER",
+     "value": "First payment arrives",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example timeline. You want benefits starting October 2027, when you reach your full retirement age. You apply online in June. You pick October as your start month. Your award letter arrives over the summer, and your first payment, for October, arrives in November on your birthday Wednesday. Plan your budget for that first month."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I apply for Medicare separately?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only if you're not claiming yet.",
+    "color": "accent"
+   },
+   "vo": "If you're claiming Social Security at 65 or later, you can sign up for Medicare in the same application. If you're delaying Social Security past 65, apply for Medicare separately during your seven-month window.",
+   "chapter": "Medicare"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I apply from outside the U.S.?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, with some limits.",
+    "color": "accent"
+   },
+   "vo": "Can you apply if you live outside the United States? Often yes, online or through the U.S. embassy, though rules vary by country. Payments can also be restricted to some countries.",
+   "chapter": "Living abroad"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Apply up to 4 months early"
+    },
+    {
+     "text": "Pick your start month carefully"
+    },
+    {
+     "text": "Have bank and work info ready"
+    },
+    {
+     "text": "Only use ssa.gov"
+    }
+   ],
+   "vo": "Recap. Apply up to four months before you want benefits. Choose your start month carefully, because it's mostly permanent. Have your bank and work information ready. And only use ssa.gov, typed in yourself. Applying is free."
+  },
+  {
    "type": "outro",
    "kicker": "START HERE",
    "domain": "ssa.gov/apply",
@@ -242,6 +489,84 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15th",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "100",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": "percent"
   }
  ],
  "sources": [
@@ -282,6 +607,7 @@
   "strip": 4,
   "strip_mark": 4,
   "note": "Most people finish in under 30 minutes",
-  "template": "BM"
+  "template": "BM",
+  "photo": "laptop"
  }
 }

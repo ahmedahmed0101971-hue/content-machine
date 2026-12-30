@@ -310,6 +310,49 @@
    "chapter": "Any month counts"
   },
   {
+   "type": "cards",
+   "chapter": "Inflation makes the gap bigger",
+   "label": "THE SAME 3.6% RAISE ON EACH CHECK",
+   "cards": [
+    {
+     "label": "AT 62 · $1,400",
+     "value": "+$50.40 a month",
+     "color": "accent"
+    },
+    {
+     "label": "AT 67 · $2,000",
+     "value": "+$72.00 a month",
+     "color": "accent2"
+    },
+    {
+     "label": "AT 70 · $2,480",
+     "value": "+$89.28 a month",
+     "color": "alert"
+    }
+   ],
+   "vo": "One more thing most calculators skip. Every cost-of-living raise is a percentage of your check. The 3.6% raise for 2027 adds $50.40 to a $1,400 check, $72 to a $2,000 check, and $89.28 to a $2,480 check. So the dollar gap between early and late claimers doesn't stay fixed. It grows a little every single year, for as long as you live. Over a twenty or thirty year retirement, that quiet compounding is a big part of why waiting can pay off for people who live a long time."
+  },
+  {
+   "type": "checklist",
+   "chapter": "The worst reason to claim early",
+   "title": "DON'T CLAIM EARLY JUST BECAUSE…",
+   "items": [
+    {
+     "text": "A friend or coworker did"
+    },
+    {
+     "text": "You're afraid the system will vanish"
+    },
+    {
+     "text": "You want to 'get yours' first"
+    },
+    {
+     "text": "You never checked your numbers"
+    }
+   ],
+   "vo": "And here are the worst reasons to claim early. Because a friend or coworker did. Because you heard on the news that Social Security is going broke. Because you want to get your money before someone else does. Or because you never actually looked at your numbers. None of those is about your health, your savings, or your family. Make the decision on your own situation, because you'll live with it for the rest of your life."
+  },
+  {
    "type": "outro",
    "kicker": "CHECK YOUR OWN NUMBERS",
    "domain": "ssa.gov",
@@ -497,6 +540,36 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$50.40",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "3.6% of 1,400"
+  },
+  {
+   "value": "$72.00",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,000"
+  },
+  {
+   "value": "$89.28",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,480"
+  },
+  {
+   "value": "$72",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,000"
   }
  ],
  "sources": [

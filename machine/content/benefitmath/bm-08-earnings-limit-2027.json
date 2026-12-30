@@ -241,6 +241,193 @@
    "chapter": "Report earnings"
   },
   {
+   "type": "cards",
+   "chapter": "Self-employed?",
+   "label": "SELF-EMPLOYED · HOW IT COUNTS",
+   "cards": [
+    {
+     "label": "COUNTS",
+     "value": "Net earnings, not gross sales",
+     "color": "accent"
+    },
+    {
+     "label": "MONTHLY TEST",
+     "value": "Hours and services matter",
+     "color": "accent2"
+    },
+    {
+     "label": "PROOF",
+     "value": "Your tax return",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you're self-employed, the earnings test looks at your net earnings from self-employment, not your gross sales. In your first year of retirement, Social Security also looks at how much work you actually do in the business. As a rule of thumb, more than about 45 hours a month is usually considered substantial, and less than 15 hours usually isn't. Your tax return is what Social Security uses to check the final numbers."
+  },
+  {
+   "type": "cards",
+   "chapter": "When wages count",
+   "label": "WHEN DO WAGES COUNT?",
+   "cards": [
+    {
+     "label": "WAGES",
+     "value": "When earned, not when paid",
+     "color": "accent"
+    },
+    {
+     "label": "BONUS",
+     "value": "Counts when earned",
+     "color": "accent2"
+    },
+    {
+     "label": "VACATION PAYOUT",
+     "value": "Special rules",
+     "color": "alert"
+    }
+   ],
+   "vo": "When do wages count? Wages count in the year you earn them, not necessarily the year you're paid. That matters for a year-end bonus or a final paycheck that arrives in January. Some payments, like certain vacation payouts or deferred compensation, have special rules. If you're retiring mid-year, tell Social Security exactly which money was earned before you stopped working."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "If I'm over the limit, should I stop working?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually no. You still come out ahead.",
+    "color": "accent"
+   },
+   "vo": "If you're over the limit, should you quit working? Usually not. You always keep your full paycheck, and only part of your benefit is withheld. Plus your benefit is increased later to make up for withheld months. Working longer can also replace a low year in your record.",
+   "chapter": "Stop working?"
+  },
+  {
+   "type": "cards",
+   "chapter": "A couple example",
+   "label": "EXAMPLE · ONLY ONE SPOUSE WORKS",
+   "cards": [
+    {
+     "label": "HUSBAND",
+     "value": "62 · claimed · earns $45,560",
+     "color": "accent"
+    },
+    {
+     "label": "WITHHELD",
+     "value": "$10,000 from his record",
+     "color": "accent2"
+    },
+    {
+     "label": "WIFE ON HIS RECORD",
+     "value": "Can be withheld too",
+     "color": "alert"
+    }
+   ],
+   "vo": "A couple example. A husband is 62, claimed early, and earns $45,560 at work in 2027. That's $20,000 over the limit, so $10,000 of benefits on his record is withheld. If his wife gets a spousal benefit on his record, her checks can be withheld too, because the withholding applies to all benefits on the worker's record. If she gets benefits on her own record, hers are not affected."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to report",
+   "title": "HOW TO REPORT EARNINGS",
+   "items": [
+    {
+     "text": "Call or visit Social Security"
+    },
+    {
+     "text": "Give your estimate for the year"
+    },
+    {
+     "text": "Update if it changes"
+    },
+    {
+     "text": "Send pay stubs if asked"
+    }
+   ],
+   "vo": "How do you report? Call or visit Social Security, tell them your expected earnings for the year, and update them whenever that estimate changes. Keep your pay stubs. If you're not sure, it's better to overestimate slightly. Too little withheld means an overpayment notice later; too much withheld is returned to you after the year ends."
+  },
+  {
+   "type": "cards",
+   "chapter": "Bottom line",
+   "label": "THE BOTTOM LINE",
+   "cards": [
+    {
+     "label": "UNDER FULL AGE",
+     "value": "Limits apply",
+     "color": "accent"
+    },
+    {
+     "label": "THE YEAR YOU REACH IT",
+     "value": "Higher limit",
+     "color": "accent2"
+    },
+    {
+     "label": "AFTER FULL AGE",
+     "value": "No limit at all",
+     "color": "alert"
+    }
+   ],
+   "vo": "Bottom line: if you're under full retirement age, the earnings limits apply. In the year you reach it, the limit is much higher. After that, there's no limit at all. And nothing is truly lost, because your benefit is adjusted later. Know the rule, report your earnings, and decide with eyes open."
+  },
+  {
+   "type": "cards",
+   "chapter": "Early retirement example",
+   "label": "EXAMPLE · RETIRED IN JULY AT 64",
+   "cards": [
+    {
+     "label": "JAN–JUNE WAGES",
+     "value": "$40,000 · over the yearly limit",
+     "color": "accent"
+    },
+    {
+     "label": "JULY–DECEMBER",
+     "value": "No wages",
+     "color": "accent2"
+    },
+    {
+     "label": "MONTHLY RULE",
+     "value": "Benefits for Jul–Dec",
+     "color": "alert"
+    }
+   ],
+   "vo": "One more example of the first-year rule. You retire in July 2027 at 64, after earning $40,000 from January to June, well over the yearly limit. Under the monthly rule, you can still get full benefits for July through December, because you earn nothing in those months. Tell Social Security your retirement date when you apply."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does a pension count?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Only work earnings count.",
+    "color": "accent"
+   },
+   "vo": "Does a pension or a 401k withdrawal count toward the limit? No. Only wages and net self-employment income count. You can have a large pension and still get full Social Security.",
+   "chapter": "Pensions"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Under full age: $25,560"
+    },
+    {
+     "text": "Year you reach it: $67,920"
+    },
+    {
+     "text": "After full age: no limit"
+    },
+    {
+     "text": "Withheld money comes back"
+    }
+   ],
+   "vo": "Recap. Under full retirement age, the 2027 limit is $25,560, with $1 withheld for every $2 over. In the year you reach full retirement age, $67,920, with $1 for every $3. After that, no limit at all. And withheld benefits come back to you through a higher monthly check later."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL LIMITS",
    "domain": "ssa.gov",
@@ -344,6 +531,84 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
    "kind": "derived",
    "note": "3,000 / 3"
+  },
+  {
+   "value": "45",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$45,560",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$20,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "45,560 - 25,560"
+  },
+  {
+   "value": "$10,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "half of 20,000"
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "64",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$40,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "401k",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$67,920",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -392,6 +657,7 @@
   },
   "band": "NO LIMIT AFTER FULL AGE",
   "note": "SSA 2027 fact sheet",
-  "template": "BM"
+  "template": "BM",
+  "photo": "working"
  }
 }

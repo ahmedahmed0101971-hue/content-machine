@@ -148,3 +148,20 @@ def Q(question, answer_lines, vo, chapter=None, color="accent"):
     if chapter:
         d["chapter"] = chapter
     return d
+
+
+def K(chapter, label, cards, vo):
+    """Cards scene from [(title, text), ...]; colors rotate."""
+    cols = ["accent", "accent2", "alert", "accent"]
+    return {"type": "cards", "chapter": chapter, "label": label,
+            "cards": [C(t, x, cols[i % 4], None) for i, (t, x) in enumerate(cards)], "vo": vo}
+
+
+def X(chapter, title, items, vo):
+    """Checklist scene."""
+    return {"type": "checklist", "chapter": chapter, "title": title, "items": [I(t, None) for t in items], "vo": vo}
+
+
+def photo(n: int, name: str) -> None:
+    pkg = next(p for p in VIDEOS if p["id"].startswith(f"bm-{n:02d}-"))
+    pkg["thumbnail"]["photo"] = name

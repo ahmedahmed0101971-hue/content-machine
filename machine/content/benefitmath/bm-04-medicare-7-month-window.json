@@ -247,6 +247,147 @@
    "chapter": "COBRA doesn't count"
   },
   {
+   "type": "cards",
+   "chapter": "Three examples",
+   "label": "WHEN COVERAGE STARTS · EXAMPLES",
+   "cards": [
+    {
+     "label": "SIGN UP IN APRIL",
+     "value": "June birthday → starts June 1",
+     "color": "accent"
+    },
+    {
+     "label": "SIGN UP IN JUNE",
+     "value": "Starts July 1",
+     "color": "accent2"
+    },
+    {
+     "label": "SIGN UP IN AUGUST",
+     "value": "Starts September 1",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's run three examples for someone turning 65 in June. If they sign up in April, before the birthday month, coverage starts June 1, right on time. If they sign up in June, their birthday month, coverage starts July 1. And if they wait until August, coverage starts September 1. All three avoid the penalty, but only the first one avoids a gap. If you have no other insurance, that gap could mean paying full price for a doctor visit or a hospital stay."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to sign up",
+   "title": "HOW TO SIGN UP",
+   "items": [
+    {
+     "text": "Online at ssa.gov"
+    },
+    {
+     "text": "By phone with Social Security"
+    },
+    {
+     "text": "At a local office"
+    },
+    {
+     "text": "Railroad workers: the RRB"
+    }
+   ],
+   "vo": "How do you actually sign up? The easiest way is online through Social Security's website. It takes about ten minutes, and you don't have to apply for retirement benefits at the same time. You can also call Social Security or visit a local office. If you worked for a railroad, you sign up through the Railroad Retirement Board instead. Keep the confirmation, and watch the mail for your red, white and blue Medicare card."
+  },
+  {
+   "type": "cards",
+   "chapter": "Your card and your first bill",
+   "label": "AFTER YOU SIGN UP",
+   "cards": [
+    {
+     "label": "CARD",
+     "value": "Arrives by mail",
+     "color": "accent"
+    },
+    {
+     "label": "NOT ON SOCIAL SECURITY?",
+     "value": "Part B bill comes by mail",
+     "color": "accent2"
+    },
+    {
+     "label": "ON SOCIAL SECURITY",
+     "value": "Taken from your check",
+     "color": "alert"
+    }
+   ],
+   "vo": "What happens after you sign up? Your Medicare card arrives by mail. If you're already getting Social Security, the Part B premium is taken out of your check automatically. If you're not, Medicare sends you a bill, often for a few months at once at first. Don't ignore it. If you don't pay, your Part B coverage can end, and getting it back can be hard."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I need to do anything if I get it automatically?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Check the card and decide on Part B and drugs.",
+    "color": "accent"
+   },
+   "vo": "If you're enrolled automatically, is there anything to do? Yes, two things. Check that your card arrived and the dates are right. And decide whether you need Part B now, if you're still covered by a large employer, and which drug plan or Medicare Advantage plan you want. Automatic enrollment covers A and B, but not drug coverage.",
+   "chapter": "Automatic enrollment"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Choices to make in the window",
+   "title": "DECIDE DURING YOUR WINDOW",
+   "items": [
+    {
+     "text": "Original Medicare or Advantage?"
+    },
+    {
+     "text": "Medigap? (6-month window starts with Part B)"
+    },
+    {
+     "text": "Which Part D plan?"
+    },
+    {
+     "text": "Keep your doctors?"
+    }
+   ],
+   "vo": "Your seven-month window is also when you make the big choices. Original Medicare or a Medicare Advantage plan? If Original Medicare, do you want a Medigap policy? Remember, your best Medigap window is the six months after Part B starts. Which drug plan covers your prescriptions at the lowest cost? And do your doctors accept the plan you're considering? We have separate videos on each of these."
+  },
+  {
+   "type": "cards",
+   "chapter": "Common mistakes",
+   "label": "TOP 3 MISTAKES AT 65",
+   "cards": [
+    {
+     "label": "WAITING ON SOCIAL SECURITY",
+     "value": "And forgetting Medicare",
+     "color": "accent"
+    },
+    {
+     "label": "ASSUMING COBRA COUNTS",
+     "value": "It doesn't",
+     "color": "accent2"
+    },
+    {
+     "label": "SKIPPING PART D",
+     "value": "Penalty later",
+     "color": "alert"
+    }
+   ],
+   "vo": "The three most common mistakes at 65. One: delaying Social Security and forgetting that Medicare doesn't start by itself. Two: thinking COBRA or a retiree plan lets you delay Part B. It doesn't. Three: skipping drug coverage because you don't take many prescriptions today, and then paying a permanent penalty later. Avoid these three and you're ahead of most people."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I'm on SSDI before 65?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "You may already have Medicare.",
+    "color": "accent"
+   },
+   "vo": "If you've been on SSDI for 24 months, you already have Medicare before 65. At 65 you get a new chance to enroll in parts you skipped, and a new Medigap window.",
+   "chapter": "On SSDI"
+  },
+  {
    "type": "outro",
    "kicker": "SIGN UP AT",
    "domain": "ssa.gov/medicare",
@@ -314,6 +455,18 @@
    "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
    "kind": "literal",
    "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -356,6 +509,7 @@
   "strip": 7,
   "strip_mark": 4,
   "note": "3 months before · birthday month · 3 after",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

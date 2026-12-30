@@ -248,6 +248,191 @@
    "vo": "Here's how it happens in real life. This is an example. David retired at 65 and kept his old job's plan through COBRA, thinking that counted as job coverage. It doesn't. When he signed up for Part B at 67, he had gone two full years without qualifying coverage, so he pays a 20% penalty on every Part B premium for as long as he has it."
   },
   {
+   "type": "cards",
+   "chapter": "Penalty table",
+   "label": "PENALTY · EXTRA PER MONTH AT 2027 PRICES",
+   "cards": [
+    {
+     "label": "1 YEAR LATE",
+     "value": "+10% · $20.94",
+     "color": "accent"
+    },
+    {
+     "label": "2 YEARS",
+     "value": "+20% · $41.88",
+     "color": "accent2"
+    },
+    {
+     "label": "3 YEARS",
+     "value": "+30% · $62.82",
+     "color": "alert"
+    },
+    {
+     "label": "5 YEARS",
+     "value": "+50% · $104.70",
+     "color": "accent"
+    }
+   ],
+   "vo": "Here's a quick penalty table at 2027 prices. One full year late: 10%, about $20.94 more a month. Two years: 20%, $41.88. Three years: 30%, $62.82. Five years: 50%, $104.70 more every month. And because the standard premium usually rises over time, the dollar amount of the penalty grows with it."
+  },
+  {
+   "type": "cards",
+   "chapter": "How the counting works",
+   "label": "WHAT COUNTS AS 'LATE'",
+   "cards": [
+    {
+     "label": "CLOCK STARTS",
+     "value": "End of your 7-month window",
+     "color": "accent"
+    },
+    {
+     "label": "CLOCK STOPS",
+     "value": "When Part B begins",
+     "color": "accent2"
+    },
+    {
+     "label": "ONLY FULL",
+     "value": "12-month periods count",
+     "color": "alert"
+    }
+   ],
+   "vo": "How do they count? The clock starts at the end of your initial seven-month window, and it stops when your Part B coverage begins. Only full 12-month periods count. So 23 months late is one full period, a 10% penalty, while 24 months is two. Months when you had coverage from current work don't count against you."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the penalty apply to Medicare Advantage?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. You still need Part B.",
+    "color": "accent"
+   },
+   "vo": "If you join Medicare Advantage, do you escape the penalty? No. You must have Part B to join an Advantage plan, so the Part B penalty applies no matter which path you choose.",
+   "chapter": "Advantage too?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I live abroad at 65?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No special period when you return.",
+    "color": "accent"
+   },
+   "vo": "What if you live outside the U.S. when you turn 65? Medicare generally doesn't cover care abroad, so some people skip Part B. But when they move back, there's no special enrollment period for returning, so the penalty and the wait for General Enrollment can apply. Plan this before you move.",
+   "chapter": "Living abroad"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Avoid the penalty: checklist",
+   "title": "AVOID IT · CHECKLIST",
+   "items": [
+    {
+     "text": "Mark the end of your 7-month window"
+    },
+    {
+     "text": "Only delay with current-job coverage"
+    },
+    {
+     "text": "Get CMS-L564 when the job ends"
+    },
+    {
+     "text": "Sign up within 8 months"
+    }
+   ],
+   "vo": "Your checklist to avoid the penalty forever. Mark the end of your seven-month window on your calendar. Only delay Part B if you have coverage from current work at an employer with 20 or more employees. Get form CMS-L564 when the job or coverage ends. And sign up within eight months. Four steps, and the penalty never touches you."
+  },
+  {
+   "type": "cards",
+   "chapter": "Two people who avoided it",
+   "label": "EXAMPLES · NO PENALTY",
+   "cards": [
+    {
+     "label": "MARIA · 66",
+     "value": "Works at a hospital · 3,000 staff",
+     "color": "accent"
+    },
+    {
+     "label": "DELAYS PART B",
+     "value": "Job plan pays first",
+     "color": "accent2"
+    },
+    {
+     "label": "RETIRES AT 68",
+     "value": "Signs up in month 1",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's the right way, as an example. Maria is 66 and works at a hospital with thousands of employees. Her job health plan pays first, so she delays Part B with no penalty. When she retires at 68, she asks HR for form CMS-L564 on her last week and signs up for Part B in the first month after her job ends. No penalty, no gap. Compare that with David from earlier, who relied on COBRA and pays 20% more for life. Same idea, different coverage type, very different result."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part A penalty too?",
+   "label": "PART A · ONLY IF YOU PAY A PREMIUM",
+   "cards": [
+    {
+     "label": "MOST PEOPLE",
+     "value": "Premium-free · no penalty",
+     "color": "accent"
+    },
+    {
+     "label": "IF YOU BUY PART A",
+     "value": "10% penalty possible",
+     "color": "accent2"
+    },
+    {
+     "label": "LENGTH",
+     "value": "Twice the years you waited",
+     "color": "alert"
+    }
+   ],
+   "vo": "Is there a Part A penalty? Only for people who have to buy Part A because they don't have enough work credits. For them, a 10% penalty can apply, and it lasts for twice the number of years they could have had Part A but didn't sign up. Most people get Part A premium-free and never face this."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can Medicare waive the penalty?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Sometimes, if you were misinformed.",
+    "color": "accent"
+   },
+   "vo": "Can the penalty ever be waived? In some cases, yes, for example if you were given wrong information by a federal employee, or in certain special situations. You can ask for equitable relief. Keep any written proof of what you were told.",
+   "chapter": "Waivers"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "+10% per full 12 months late"
+    },
+    {
+     "text": "Usually lasts for life"
+    },
+    {
+     "text": "Only current-job coverage protects you"
+    },
+    {
+     "text": "8 months to sign up later"
+    }
+   ],
+   "vo": "Recap. The Part B penalty is 10% for each full 12 months you go without Part B or job-based coverage, and it usually lasts for life. Only coverage from current work protects you; COBRA and retiree plans don't. And when that coverage ends, you have eight months to sign up. Share this with anyone turning 65 this year."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "medicare.gov",
@@ -381,6 +566,90 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "$20.94",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "10% of 209.40"
+  },
+  {
+   "value": "50%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$104.70",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "50% of 209.40"
+  },
+  {
+   "value": "23",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "564",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "66",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "68",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "564",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "3,000",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "10%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -427,6 +696,7 @@
   "strip": 12,
   "strip_mark": 12,
   "note": "Usually for as long as you have Part B",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

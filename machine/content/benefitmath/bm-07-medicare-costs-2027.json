@@ -245,6 +245,198 @@
    "chapter": "Drug costs"
   },
   {
+   "type": "cards",
+   "chapter": "A full-year example",
+   "label": "EXAMPLE · ONE YEAR ON ORIGINAL MEDICARE",
+   "cards": [
+    {
+     "label": "PREMIUMS",
+     "value": "$209.40 × 12 = $2,512.80",
+     "color": "accent"
+    },
+    {
+     "label": "DEDUCTIBLE",
+     "value": "$292",
+     "color": "accent2"
+    },
+    {
+     "label": "20% OF $3,000",
+     "value": "$600",
+     "color": "alert"
+    },
+    {
+     "label": "TOTAL",
+     "value": "≈ $3,404.80",
+     "color": "accent"
+    }
+   ],
+   "vo": "Let's add up a full year for someone on Original Medicare without a supplement. Twelve months of Part B premiums at $209.40 is $2,512.80. Add the $292 deductible. Then say they have $3,292 of covered doctor care during the year. After the deductible, 20% of the remaining $3,000 is $600. Total: about $3,404.80 for the year, before drug costs and any hospital deductible. That's why planning for Medicare costs matters even though Medicare is a great deal."
+  },
+  {
+   "type": "cards",
+   "chapter": "Why premiums rise each year",
+   "label": "WHY THE PREMIUM GOES UP",
+   "cards": [
+    {
+     "label": "HEALTH COSTS",
+     "value": "Rise most years",
+     "color": "accent"
+    },
+    {
+     "label": "FORMULA",
+     "value": "About 25% of Part B costs",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "A new amount each fall",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why does the premium go up most years? By law, the standard premium is set to cover about a quarter of the cost of Part B for people 65 and older. The government pays the rest. When doctor and outpatient costs rise, the premium rises too. The new amount is announced each fall, usually around the same time as the Social Security COLA."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can my premium be more than my COLA increase?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "There's a protection for many people.",
+    "color": "accent"
+   },
+   "vo": "Can the Part B increase eat your whole raise? For many people, a rule called hold harmless protects them: if your Social Security check would go down because of a Part B increase, your premium is limited so your check doesn't shrink. It doesn't apply to everyone, for example people paying IRMAA or new enrollees, but it protects most long-time retirees.",
+   "chapter": "Hold harmless"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who might qualify for help",
+   "title": "YOU MAY QUALIFY FOR HELP IF…",
+   "items": [
+    {
+     "text": "Income is limited"
+    },
+    {
+     "text": "Savings are modest"
+    },
+    {
+     "text": "You get SSI or Medicaid"
+    },
+    {
+     "text": "Your state has generous rules"
+    }
+   ],
+   "vo": "Who might get help with these costs? People with limited income and modest savings, people on SSI or Medicaid, and people in states with more generous rules. Each state sets some details of its Medicare Savings Programs, and some states don't count assets at all. If money is tight, apply. The worst answer is no."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part B costs compared",
+   "label": "STANDARD vs IRMAA · MONTHLY PART B",
+   "cards": [
+    {
+     "label": "STANDARD",
+     "value": "$209.40",
+     "color": "accent"
+    },
+    {
+     "label": "FIRST IRMAA TIER",
+     "value": "$293.10",
+     "color": "accent2"
+    },
+    {
+     "label": "TOP TIER",
+     "value": "$711.80",
+     "color": "alert"
+    }
+   ],
+   "vo": "To see the range, here are the monthly Part B amounts side by side. Most people pay the standard $209.40. The first income tier pays $293.10. And the very top tier pays $711.80 a month, more than three times the standard amount. Remember that these are per person, so a married couple both on Medicare pays twice."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your 2027 Medicare budget",
+   "title": "BUDGET THESE FOR 2027",
+   "items": [
+    {
+     "text": "Part B premium · $209.40 a month"
+    },
+    {
+     "text": "Part B deductible · $292"
+    },
+    {
+     "text": "Drug plan premium and copays"
+    },
+    {
+     "text": "Medigap or Advantage costs"
+    }
+   ],
+   "vo": "Build your 2027 Medicare budget with these lines: the Part B premium of $209.40 a month, the $292 deductible, your drug plan premium and copays, and either your Medigap premium or your Advantage plan's copays. Write them down once and your health costs stop being a mystery."
+  },
+  {
+   "type": "cards",
+   "chapter": "Medigap or Advantage costs",
+   "label": "ADD ONE OF THESE",
+   "cards": [
+    {
+     "label": "MEDIGAP",
+     "value": "Monthly premium · few bills",
+     "color": "accent"
+    },
+    {
+     "label": "ADVANTAGE",
+     "value": "Low premium · copays · yearly cap",
+     "color": "accent2"
+    },
+    {
+     "label": "PART D",
+     "value": "Separate with Medigap",
+     "color": "alert"
+    }
+   ],
+   "vo": "On top of Part B, most people add one of two things. A Medigap policy, with a monthly premium and very few bills afterward, plus a separate Part D plan. Or a Medicare Advantage plan, often with a low premium, copays when you use care, and a yearly cap on costs. Compare total yearly costs, not just premiums."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "When are 2028 amounts announced?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually in the fall.",
+    "color": "accent"
+   },
+   "vo": "When will you know next year's amounts? The new premium and deductible are usually announced in the fall, before open enrollment. We'll cover them when they're official.",
+   "chapter": "Next year's amounts"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Part B: $209.40 a month"
+    },
+    {
+     "text": "Deductible: $292"
+    },
+    {
+     "text": "Then 20% with no cap"
+    },
+    {
+     "text": "Higher incomes pay more"
+    },
+    {
+     "text": "Help exists for low incomes"
+    }
+   ],
+   "vo": "Let's recap. The 2027 Part B premium is $209.40 a month. The deductible is $292. After that you usually pay 20%, with no yearly cap in Original Medicare. Higher incomes pay more through IRMAA. And if your income is limited, Medicare Savings Programs can pay your premium. Write these numbers down for your 2027 budget."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL 2027 AMOUNTS",
    "domain": "medicare.gov",
@@ -402,6 +594,84 @@
    "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "$2,512.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "209.40 x 12"
+  },
+  {
+   "value": "$3,292",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "3,292 - 292"
+  },
+  {
+   "value": "$600",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "20% of 3,000"
+  },
+  {
+   "value": "$3,404.80",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "2,512.80 + 292 + 600"
+  },
+  {
+   "value": "25%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2028",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$292",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -451,6 +721,7 @@
   },
   "band": "+$6.50 A MONTH VS 2026",
   "note": "Standard amounts · higher incomes pay more",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

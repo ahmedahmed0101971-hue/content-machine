@@ -233,6 +233,256 @@
    "chapter": "What's free"
   },
   {
+   "type": "cards",
+   "chapter": "Long-term care costs",
+   "label": "WHAT LONG-TERM CARE CAN COST",
+   "cards": [
+    {
+     "label": "HOME AIDE",
+     "value": "Billed by the hour",
+     "color": "accent"
+    },
+    {
+     "label": "ASSISTED LIVING",
+     "value": "Monthly fee",
+     "color": "accent2"
+    },
+    {
+     "label": "NURSING HOME",
+     "value": "The highest cost",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's talk about the biggest gap a bit more. Long-term care can be very expensive. A home health aide is billed by the hour, assisted living usually costs a monthly fee, and a nursing home is the highest cost of all. Prices vary a lot by state. Many families pay out of savings at first, and some later turn to Medicaid when savings run low."
+  },
+  {
+   "type": "cards",
+   "chapter": "Ways people prepare",
+   "label": "PREPARING FOR LONG-TERM CARE",
+   "cards": [
+    {
+     "label": "LTC INSURANCE",
+     "value": "Best bought younger",
+     "color": "accent"
+    },
+    {
+     "label": "HYBRID POLICIES",
+     "value": "Life insurance + care",
+     "color": "accent2"
+    },
+    {
+     "label": "SAVINGS",
+     "value": "A dedicated fund",
+     "color": "alert"
+    },
+    {
+     "label": "MEDICAID",
+     "value": "Know your state's rules",
+     "color": "accent"
+    }
+   ],
+   "vo": "How do people prepare? Traditional long-term care insurance, usually cheapest when bought in your 50s or early 60s. Hybrid policies that combine life insurance with care benefits. A dedicated savings fund. And knowing how Medicaid works in your state, including the look-back on gifts. Even a simple family conversation about wishes is a big step."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Medicare cover home health care?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Some skilled care, not daily help.",
+    "color": "accent"
+   },
+   "vo": "Does Medicare cover care at home? It covers some part-time skilled care at home, like nursing or therapy, when you're homebound and a doctor orders it. It doesn't cover round-the-clock care or help only with daily activities like bathing.",
+   "chapter": "Home care"
+  },
+  {
+   "type": "cards",
+   "chapter": "Dental options",
+   "label": "DENTAL · YOUR OPTIONS",
+   "cards": [
+    {
+     "label": "STANDALONE PLAN",
+     "value": "Monthly premium",
+     "color": "accent"
+    },
+    {
+     "label": "DISCOUNT PLAN",
+     "value": "Lower prices, not insurance",
+     "color": "accent2"
+    },
+    {
+     "label": "ADVANTAGE EXTRA",
+     "value": "Check the limits",
+     "color": "alert"
+    }
+   ],
+   "vo": "For dental, compare three options. A standalone dental insurance plan with a monthly premium, often with waiting periods for major work. A dental discount plan, which isn't insurance but lowers prices. Or the dental benefit in an Advantage plan, where you should check the yearly dollar limit, because it can be low."
+  },
+  {
+   "type": "cards",
+   "chapter": "Foot, chiropractic and more",
+   "label": "OTHER SURPRISE GAPS",
+   "cards": [
+    {
+     "label": "ROUTINE FOOT CARE",
+     "value": "Usually not covered",
+     "color": "accent"
+    },
+    {
+     "label": "COSMETIC SURGERY",
+     "value": "Not covered",
+     "color": "accent2"
+    },
+    {
+     "label": "CHIROPRACTIC",
+     "value": "Only limited care",
+     "color": "alert"
+    }
+   ],
+   "vo": "A few smaller surprises. Routine foot care, like nail trimming, usually isn't covered unless you have a condition like diabetes that makes it medically necessary. Cosmetic surgery isn't covered. And chiropractic care is limited to certain spinal treatments. When in doubt, ask before the visit."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Check before you get care",
+   "title": "CHECK BEFORE CARE",
+   "items": [
+    {
+     "text": "Ask: is this covered by Medicare?"
+    },
+    {
+     "text": "Ask for the cost in writing"
+    },
+    {
+     "text": "Watch for an ABN notice"
+    },
+    {
+     "text": "Use Medicare's coverage tool"
+    }
+   ],
+   "vo": "Before any non-routine care, ask whether it's covered and what you'll pay. If a provider thinks Medicare won't pay, they may ask you to sign a form called an Advance Beneficiary Notice. Read it, because it means you could owe the bill. Medicare's website also has a tool to check coverage for specific services."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Which gap matters most?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Long-term care, by far.",
+    "color": "accent"
+   },
+   "vo": "Which gap matters most? For most families, long-term care, by far, because it can last years. The others matter, but they're more predictable. If you plan for one thing after this video, plan for that.",
+   "chapter": "The biggest gap"
+  },
+  {
+   "type": "cards",
+   "chapter": "Example: a dental surprise",
+   "label": "EXAMPLE · A CROWN",
+   "cards": [
+    {
+     "label": "NEED",
+     "value": "A crown",
+     "color": "accent"
+    },
+    {
+     "label": "ORIGINAL MEDICARE",
+     "value": "Pays nothing",
+     "color": "accent2"
+    },
+    {
+     "label": "PLAN",
+     "value": "Dental plan or savings",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example. You need a crown on a tooth. Original Medicare pays nothing for routine dental work, so the full cost is yours unless you have dental coverage. Many retirees set aside a dental fund or buy a dental plan before they retire, while they still have a paycheck. Check waiting periods, because many dental plans won't cover major work right away."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Medicare cover glasses after cataract surgery?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, one pair.",
+    "color": "accent"
+   },
+   "vo": "Here's a nice exception. After cataract surgery with an implanted lens, Medicare Part B helps pay for one pair of glasses or contact lenses.",
+   "chapter": "Glasses exception"
+  },
+  {
+   "type": "cards",
+   "chapter": "Hearing aid options",
+   "label": "HEARING AIDS · OPTIONS",
+   "cards": [
+    {
+     "label": "OVER-THE-COUNTER",
+     "value": "For mild to moderate loss",
+     "color": "accent"
+    },
+    {
+     "label": "ADVANTAGE PLANS",
+     "value": "Some help",
+     "color": "accent2"
+    },
+    {
+     "label": "VETERANS",
+     "value": "VA may cover",
+     "color": "alert"
+    }
+   ],
+   "vo": "For hearing aids, there are more options than before. Over-the-counter hearing aids are sold without a prescription for mild to moderate hearing loss, often at much lower prices. Some Advantage plans include a hearing benefit. And veterans may get hearing aids through the VA."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is a yearly hearing test covered?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Diagnostic tests can be.",
+    "color": "accent"
+   },
+   "vo": "Is a hearing test covered? Medicare Part B can cover diagnostic hearing exams when ordered to check a medical problem, but not routine exams just for fitting hearing aids.",
+   "chapter": "Hearing tests"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Dental, vision, hearing"
+    },
+    {
+     "text": "Long-term care"
+    },
+    {
+     "text": "Care abroad"
+    },
+    {
+     "text": "No cap in Original Medicare"
+    },
+    {
+     "text": "Most pharmacy drugs without D"
+    }
+   ],
+   "vo": "Recap. Original Medicare generally doesn't cover routine dental, vision or hearing aids, long-term custodial care, or care outside the U.S. It has no yearly cap, and without Part D it doesn't cover most pharmacy drugs. Plan for each gap before you need it."
+  },
+  {
    "type": "outro",
    "kicker": "CHECK COVERAGE",
    "domain": "medicare.gov",
@@ -263,6 +513,18 @@
    "value": "$292",
    "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
    "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "50s",
+   "source": "https://www.medicare.gov/providers-services/original-medicare/not-covered",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60s",
+   "source": "https://www.medicare.gov/providers-services/original-medicare/not-covered",
+   "kind": "derived",
    "note": ""
   }
  ],
@@ -309,6 +571,7 @@
   "line": "that surprise new retirees",
   "strip": 0,
   "note": "And how people fill them",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

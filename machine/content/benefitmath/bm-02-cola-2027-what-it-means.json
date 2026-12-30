@@ -269,6 +269,148 @@
    "chapter": "How it's calculated"
   },
   {
+   "type": "cards",
+   "chapter": "A full example",
+   "label": "EXAMPLE · $1,850 CHECK IN 2026",
+   "cards": [
+    {
+     "label": "3.6% RAISE",
+     "value": "+$66.60",
+     "color": "accent"
+    },
+    {
+     "label": "NEW GROSS",
+     "value": "$1,916.60",
+     "color": "accent2"
+    },
+    {
+     "label": "PART B INCREASE",
+     "value": "−$6.50",
+     "color": "alert"
+    },
+    {
+     "label": "NET DEPOSIT CHANGE",
+     "value": "+$60.10",
+     "color": "accent"
+    }
+   ],
+   "vo": "Let's walk through one complete example. Say your gross Social Security in 2026 was $1,850 a month. A 3.6% raise adds $66.60, so your new gross benefit is $1,916.60. If your Part B premium comes out of your check, it goes up $6.50. So your deposit goes up by about $60.10 a month. That's a little over $720 more for the whole year. Social Security always rounds benefits down to the whole dollar, so your notice may show a few cents less than a calculator does."
+  },
+  {
+   "type": "cards",
+   "chapter": "History of the COLA",
+   "label": "RECENT COST-OF-LIVING RAISES",
+   "cards": [
+    {
+     "label": "WHY IT EXISTS",
+     "value": "Keeps pace with prices",
+     "color": "accent"
+    },
+    {
+     "label": "WHEN SET",
+     "value": "Every October",
+     "color": "accent2"
+    },
+    {
+     "label": "STARTS",
+     "value": "January checks",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why does the COLA exist at all? Before 1975, benefits only went up when Congress voted to raise them. Since then, the raise has been automatic, tied to inflation, so your check keeps up with prices without anyone having to vote. The new number is announced every October and starts with January payments. Some years it's large, some years it's small, and in a few years with no inflation it was zero. The point isn't to make you richer. It's to make sure your check buys about the same amount every year."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the COLA apply if I haven't claimed yet?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Your future benefit grows too.",
+    "color": "accent"
+   },
+   "vo": "A great question: does the COLA help you if you haven't claimed yet? Yes. Once you turn 62, cost-of-living adjustments are applied to your benefit amount even if you're not collecting yet. So waiting doesn't mean missing out on these raises. They're built into whatever check you eventually start.",
+   "chapter": "Not claiming yet?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Why does my COLA notice say something different?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Rounding, deductions, or a recalculation.",
+    "color": "accent"
+   },
+   "vo": "If your COLA notice doesn't match your own math, there are usually three reasons. Benefits are rounded down to the whole dollar. Deductions like Medicare premiums or tax withholding changed. Or your benefit was recalculated because you worked last year and had a new high-earning year. If none of those fit, call Social Security and ask them to explain the notice line by line.",
+   "chapter": "Notice doesn't match?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "How the raise affects other programs",
+   "title": "A RAISE CAN AFFECT…",
+   "items": [
+    {
+     "text": "SSI or Medicaid income limits"
+    },
+    {
+     "text": "Housing assistance rent"
+    },
+    {
+     "text": "SNAP food benefits"
+    },
+    {
+     "text": "How much of your benefit is taxed"
+    }
+   ],
+   "vo": "Here's something people rarely hear. A bigger Social Security check can affect other programs that look at income. Housing assistance may recalculate your rent. SNAP food benefits can change a little. Some Medicaid and Medicare Savings Program limits look at income. And a higher benefit can push a few more dollars into the taxable range. Usually the change is small, but if you're close to a limit, report your new amount when those programs ask, so you're not surprised later."
+  },
+  {
+   "type": "cards",
+   "chapter": "Will benefits keep rising?",
+   "label": "LOOKING AHEAD",
+   "cards": [
+    {
+     "label": "EVERY YEAR",
+     "value": "A new COLA in October",
+     "color": "accent"
+    },
+    {
+     "label": "DEPENDS ON",
+     "value": "Inflation from July to September",
+     "color": "accent2"
+    },
+    {
+     "label": "PLAN WITH",
+     "value": "Today's real deposit",
+     "color": "alert"
+    }
+   ],
+   "vo": "Will benefits keep rising? There will be a new COLA announcement every October, and it will depend on inflation in July, August and September. Nobody can tell you the 2028 number today, so be careful with videos that promise a specific raise far in advance. The smart move is to budget with your real 2027 deposit, and treat any future raise as a bonus that helps you keep up with prices."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is the 2027 raise taxed?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only if your benefit is already partly taxable.",
+    "color": "accent"
+   },
+   "vo": "Is the raise itself taxed? Only if part of your Social Security is already taxable because of your other income. For many people who live mainly on Social Security, the raise adds nothing to their tax bill.",
+   "chapter": "Taxes on the raise"
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL 2027 FACT SHEET",
    "domain": "ssa.gov",
@@ -462,6 +604,54 @@
    "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
    "kind": "derived",
    "note": "2,170 - 2,095"
+  },
+  {
+   "value": "$1,850",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$66.60",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "3.6% of 1,850"
+  },
+  {
+   "value": "$1,916.60",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "1,850 + 66.60"
+  },
+  {
+   "value": "$60.10",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "66.60 - 6.50"
+  },
+  {
+   "value": "$720",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "60.10 x 12"
+  },
+  {
+   "value": "1975",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2028",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

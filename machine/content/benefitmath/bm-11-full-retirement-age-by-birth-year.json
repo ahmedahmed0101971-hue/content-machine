@@ -280,6 +280,175 @@
    "vo": "Three quick examples. Born in 1958: full retirement age is 66 and 8 months. Born in 1959: 66 and 10 months, so someone born in May 1959 reaches it in March 2026. Born in 1965: simply 67, in 2032."
   },
   {
+   "type": "cards",
+   "chapter": "Every age from 62 to 70",
+   "label": "FULL AGE 67 · % OF FULL BENEFIT",
+   "cards": [
+    {
+     "label": "62",
+     "value": "70%",
+     "color": "accent"
+    },
+    {
+     "label": "64",
+     "value": "80%",
+     "color": "accent2"
+    },
+    {
+     "label": "66",
+     "value": "93.3%",
+     "color": "alert"
+    },
+    {
+     "label": "67 / 70",
+     "value": "100% / 124%",
+     "color": "accent"
+    }
+   ],
+   "vo": "Here's the whole range for someone with a full retirement age of 67. At 62 you get about 70% of your full benefit. At 63, 75%. At 64, 80%. At 65, about 86.7%. At 66, about 93.3%. At 67, 100%. Then delayed credits add 8% a year: about 108% at 68, 116% at 69, and 124% at 70. Seeing the full ladder makes the trade-off much clearer than thinking only about 62 or 70."
+  },
+  {
+   "type": "cards",
+   "chapter": "Why it was raised",
+   "label": "WHY FULL AGE WENT UP",
+   "cards": [
+    {
+     "label": "1983",
+     "value": "Congress changed the law",
+     "color": "accent"
+    },
+    {
+     "label": "REASON",
+     "value": "People living longer",
+     "color": "accent2"
+    },
+    {
+     "label": "PHASE-IN",
+     "value": "Over two decades",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why did the full retirement age go up? In 1983, Congress changed the law because people were living longer and the program needed to stay balanced. Instead of cutting benefits for people already near retirement, they raised the age slowly over about two decades, two months at a time. That's why your exact age depends on your birth year."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Could the full retirement age go up again?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only if Congress changes the law.",
+    "color": "accent"
+   },
+   "vo": "Could the full retirement age rise again? It can only change if Congress passes a new law. Proposals come up from time to time, but as of now the schedule ends at 67 for anyone born in 1960 or later. Changes like this have historically been phased in slowly, years in advance.",
+   "chapter": "Will it change?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Full age for disability and survivors",
+   "label": "OTHER BENEFITS AT FULL AGE",
+   "cards": [
+    {
+     "label": "SSDI",
+     "value": "Becomes retirement at full age",
+     "color": "accent"
+    },
+    {
+     "label": "SURVIVORS",
+     "value": "Own full-age chart",
+     "color": "accent2"
+    },
+    {
+     "label": "SPOUSES",
+     "value": "Same full age as retirement",
+     "color": "alert"
+    }
+   ],
+   "vo": "Full retirement age also matters for other benefits. If you get SSDI, it automatically converts to a retirement benefit at your full retirement age, usually with no change in amount. Survivors have their own full-age chart, slightly different from the retirement one. And spousal benefits use the same full retirement age as your own retirement benefit."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Plan around your full age",
+   "title": "PLAN AROUND IT",
+   "items": [
+    {
+     "text": "62: earliest retirement benefit"
+    },
+    {
+     "text": "65: Medicare starts"
+    },
+    {
+     "text": "Full age: no earnings limit"
+    },
+    {
+     "text": "70: maximum benefit"
+    }
+   ],
+   "vo": "Put these four ages on one page. 62: the earliest you can claim retirement. 65: Medicare. Your full retirement age: no more earnings limit and no reduction. 70: the maximum benefit. Most good retirement plans are built around these four dates."
+  },
+  {
+   "type": "cards",
+   "chapter": "Real people, real ages",
+   "label": "WHO TURNS WHAT IN 2027",
+   "cards": [
+    {
+     "label": "BORN 1965",
+     "value": "Turns 62 · full age 67 in 2032",
+     "color": "accent"
+    },
+    {
+     "label": "BORN 1962",
+     "value": "Turns 65 · Medicare in 2027",
+     "color": "accent2"
+    },
+    {
+     "label": "BORN 1960",
+     "value": "Reaches full age 67",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's tie this to 2027. If you were born in 1965, you turn 62 this year, the earliest age to claim, and your full retirement age of 67 arrives in 2032. Born in 1962? You turn 65 in 2027, so your Medicare window opens this year, even though full retirement age is still two years away. And born in 1960? You reach your full retirement age of 67 in 2027, so the earnings limit disappears for you this year and delayed credits start building if you wait."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What to do in the year before full age",
+   "title": "THE YEAR BEFORE FULL AGE",
+   "items": [
+    {
+     "text": "Review your estimate at full age and at 70"
+    },
+    {
+     "text": "Decide: claim, or keep waiting"
+    },
+    {
+     "text": "Medicare already set up?"
+    },
+    {
+     "text": "Plan taxes for the new income"
+    }
+   ],
+   "vo": "In the year before your full retirement age, do four things. Look at your estimate at full age and at 70. Decide whether you'll claim at full age or keep waiting for credits. Make sure Medicare is already set up from 65. And plan for taxes on the new income, because Social Security plus other income can make part of your benefit taxable."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "If I'm already collecting early, does full age matter?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Withholding ends and credits can apply.",
+    "color": "accent"
+   },
+   "vo": "If you already claimed early, does reaching full retirement age matter? Yes. The earnings test stops, and if any benefits were withheld because of work, your monthly amount is recalculated upward to give you credit for those months.",
+   "chapter": "Already collecting?"
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL CHART",
    "domain": "ssa.gov",
@@ -483,6 +652,126 @@
   {
    "value": "2032",
    "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "63",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "64",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "75%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "80%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "93.3%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "108%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "116%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "68",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "69",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "8%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1965",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1962",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1960",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2032",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
    "kind": "derived",
    "note": ""
   }

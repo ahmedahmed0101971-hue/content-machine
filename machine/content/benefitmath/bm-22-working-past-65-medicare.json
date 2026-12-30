@@ -197,6 +197,291 @@
    "chapter": "Spouse's job"
   },
   {
+   "type": "cards",
+   "chapter": "Small employer",
+   "label": "FEWER THAN 20 EMPLOYEES",
+   "cards": [
+    {
+     "label": "PAYS FIRST",
+     "value": "Medicare",
+     "color": "accent"
+    },
+    {
+     "label": "SO",
+     "value": "Sign up for Part B at 65",
+     "color": "accent2"
+    },
+    {
+     "label": "ELSE",
+     "value": "Job plan may pay little",
+     "color": "alert"
+    }
+   ],
+   "vo": "If your employer has fewer than 20 employees, things are different. Medicare usually pays first and the job plan second. If you skip Part B, the job plan may only pay as if Medicare had paid, leaving you with big bills. In that case, sign up for Part B at 65."
+  },
+  {
+   "type": "cards",
+   "chapter": "Spouse coverage",
+   "label": "COVERED BY YOUR SPOUSE'S JOB",
+   "cards": [
+    {
+     "label": "SPOUSE STILL WORKING",
+     "value": "Counts",
+     "color": "accent"
+    },
+    {
+     "label": "SPOUSE RETIRED",
+     "value": "Doesn't count",
+     "color": "accent2"
+    },
+    {
+     "label": "CHECK",
+     "value": "The 20-employee rule",
+     "color": "alert"
+    }
+   ],
+   "vo": "Covered by your spouse's job? That counts too, as long as your spouse is still working there and the employer has 20 or more employees. But if your spouse retired and the coverage is a retiree plan, it no longer counts for delaying Part B."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I compare costs?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Medicare can be cheaper.",
+    "color": "accent"
+   },
+   "vo": "Should you compare costs even if you can delay? Yes. Some people find Medicare plus a supplement is cheaper than their share of the employer premium, especially for a spouse. Compare premiums, deductibles and drug costs before deciding.",
+   "chapter": "Compare costs"
+  },
+  {
+   "type": "cards",
+   "chapter": "Drug coverage while working",
+   "label": "PART D WHILE WORKING",
+   "cards": [
+    {
+     "label": "JOB DRUG COVERAGE",
+     "value": "Ask if it's 'creditable'",
+     "color": "accent"
+    },
+    {
+     "label": "IF YES",
+     "value": "You can delay Part D",
+     "color": "accent2"
+    },
+    {
+     "label": "KEEP",
+     "value": "The yearly notice",
+     "color": "alert"
+    }
+   ],
+   "vo": "What about drug coverage? Your employer must tell you each year whether its drug coverage is creditable, meaning at least as good as Medicare's. If it is, you can delay Part D without a penalty. Keep those notices."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your retirement-day checklist",
+   "title": "THE DAY YOU RETIRE",
+   "items": [
+    {
+     "text": "Ask HR for form CMS-L564"
+    },
+    {
+     "text": "File CMS-40B for Part B"
+    },
+    {
+     "text": "Choose Medigap or Advantage"
+    },
+    {
+     "text": "Pick a Part D plan"
+    }
+   ],
+   "vo": "On the day you retire, use this checklist. Ask HR for form CMS-L564. File CMS-40B to enroll in Part B. Choose between Medigap and Medicare Advantage. And pick a drug plan. Do it in the first month, not the eighth."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example timeline",
+   "label": "EXAMPLE · RETIRING AT 67 IN JUNE",
+   "cards": [
+    {
+     "label": "JUNE 30",
+     "value": "Job and coverage end",
+     "color": "accent"
+    },
+    {
+     "label": "BY MAY 1",
+     "value": "Apply for Part B starting July 1",
+     "color": "accent2"
+    },
+    {
+     "label": "DEADLINE",
+     "value": "End of February",
+     "color": "alert"
+    }
+   ],
+   "vo": "Example timeline. Your job and coverage end June 30. Apply in May for Part B to start July 1, with no gap. Your eight-month special enrollment period would run through the end of February, but there's no reason to wait that long."
+  },
+  {
+   "type": "cards",
+   "chapter": "Medicare vs job plan: who pays",
+   "label": "WHO PAYS FIRST?",
+   "cards": [
+    {
+     "label": "JOB PLAN, 20+ STAFF",
+     "value": "Pays first",
+     "color": "accent"
+    },
+    {
+     "label": "MEDICARE",
+     "value": "Pays second, if you have it",
+     "color": "accent2"
+    },
+    {
+     "label": "SMALL EMPLOYER",
+     "value": "Medicare pays first",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's make the payer rules crystal clear. At an employer with 20 or more employees, the job plan pays first, and Medicare, if you have it, pays second. That's why delaying Part B can make sense there. At a smaller employer, Medicare pays first, and the job plan only fills in. In that case, without Part B, you'd be missing the main payer. If you're not sure which applies, ask your benefits office to confirm in writing."
+  },
+  {
+   "type": "cards",
+   "chapter": "Taking Social Security while working",
+   "label": "SOCIAL SECURITY WHILE WORKING PAST 65",
+   "cards": [
+    {
+     "label": "UNDER FULL AGE",
+     "value": "Earnings test applies",
+     "color": "accent"
+    },
+    {
+     "label": "AUTOMATIC PART A",
+     "value": "When you claim",
+     "color": "accent2"
+    },
+    {
+     "label": "HSA",
+     "value": "Must stop contributions",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you start Social Security while still working, two things happen. If you're under full retirement age, the earnings test applies. And you're automatically enrolled in Part A, which means you must stop HSA contributions. Many people who want to keep funding an HSA wait to claim Social Security until they retire for this reason."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I take premium-free Part A anyway?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually yes, unless you use an HSA.",
+    "color": "accent"
+   },
+   "vo": "Should you take premium-free Part A at 65 even if you're working? Usually yes, since it costs nothing and can help pay hospital bills as secondary coverage. The main exception is if you want to keep contributing to an HSA.",
+   "chapter": "Part A anyway?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Example: the HSA timeline",
+   "label": "EXAMPLE · RETIRING AT 67, HAS AN HSA",
+   "cards": [
+    {
+     "label": "STOP HSA",
+     "value": "6 months before",
+     "color": "accent"
+    },
+    {
+     "label": "ENROLL",
+     "value": "Part A and B",
+     "color": "accent2"
+    },
+    {
+     "label": "KEEP SPENDING",
+     "value": "HSA money is still tax-free",
+     "color": "alert"
+    }
+   ],
+   "vo": "Example. You plan to retire at 67 and have an HSA. Stop contributions six months before you enroll in Medicare, because Part A can be backdated up to six months. Then enroll in Parts A and B. You can still spend the money in your HSA tax-free on medical costs, including Medicare premiums, for the rest of your life."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Common working-past-65 mistakes",
+   "title": "AVOID",
+   "items": [
+    {
+     "text": "Assuming any coverage lets you delay"
+    },
+    {
+     "text": "Missing the 8-month deadline"
+    },
+    {
+     "text": "Funding an HSA after enrolling"
+    },
+    {
+     "text": "Forgetting Part D proof"
+    }
+   ],
+   "vo": "Avoid these mistakes: assuming any coverage lets you delay Part B, missing the eight-month deadline, contributing to an HSA after Medicare starts, and not keeping proof of creditable drug coverage for Part D."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I'm self-employed at 65?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Your own plan usually doesn't count.",
+    "color": "accent"
+   },
+   "vo": "If you're self-employed with your own individual health plan, that usually isn't group coverage from current employment, so it doesn't let you delay Part B. Sign up at 65 to be safe.",
+   "chapter": "Self-employed"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does a union or government plan count?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, if it's from current work.",
+    "color": "accent"
+   },
+   "vo": "Do union plans or government employer plans count? Yes, if the coverage is based on current employment, the same rules apply. Retiree coverage from those plans does not.",
+   "chapter": "Union plans"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "20+ employees: you can usually delay B"
+    },
+    {
+     "text": "Fewer than 20: sign up"
+    },
+    {
+     "text": "8 months after job ends"
+    },
+    {
+     "text": "Stop HSA 6 months before"
+    }
+   ],
+   "vo": "Recap. At an employer with 20 or more employees, you can usually delay Part B. With fewer than 20, sign up at 65. When the job or coverage ends, you have eight months. And stop HSA contributions six months before Medicare starts."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "medicare.gov",
@@ -252,6 +537,72 @@
    "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
    "kind": "derived",
    "note": "example"
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "564",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -294,6 +645,7 @@
   "strip": 8,
   "strip_mark": 8,
   "note": "Only for coverage from current work",
-  "template": "BM"
+  "template": "BM",
+  "photo": "working"
  }
 }

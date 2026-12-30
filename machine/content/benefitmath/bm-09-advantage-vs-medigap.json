@@ -255,6 +255,139 @@
    "chapter": "Free help"
   },
   {
+   "type": "cards",
+   "chapter": "Two people, two choices",
+   "label": "EXAMPLES",
+   "cards": [
+    {
+     "label": "TOM · 66",
+     "value": "Healthy, local doctors in network",
+     "color": "accent"
+    },
+    {
+     "label": "CHOICE",
+     "value": "Advantage plan",
+     "color": "accent2"
+    },
+    {
+     "label": "ANN · 66",
+     "value": "Heart condition, travels a lot",
+     "color": "alert"
+    },
+    {
+     "label": "CHOICE",
+     "value": "Medigap + Part D",
+     "color": "accent"
+    }
+   ],
+   "vo": "Two examples, not real people. Tom is 66, healthy, rarely sees a doctor, and all his doctors are in a local Advantage plan's network. For Tom, a low-premium Advantage plan with a reasonable out-of-pocket limit can make sense, and he likes the dental benefit. Ann is also 66, but she has a heart condition, sees specialists at a major hospital, and spends winters in another state. For Ann, Original Medicare with a Medigap plan and a separate drug plan gives her freedom to see any specialist who accepts Medicare, anywhere, with predictable bills. Same age, different needs, different right answers."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Questions to ask before you choose",
+   "title": "ASK BEFORE YOU CHOOSE",
+   "items": [
+    {
+     "text": "Are my doctors and hospital in the network?"
+    },
+    {
+     "text": "Are my prescriptions covered, at what cost?"
+    },
+    {
+     "text": "What's the yearly out-of-pocket limit?"
+    },
+    {
+     "text": "Do I need prior approval for common care?"
+    },
+    {
+     "text": "What happens when I travel?"
+    }
+   ],
+   "vo": "Before you choose, ask these five questions. Are my doctors and my preferred hospital in the plan's network? Are my prescriptions on the plan's drug list, and what will they cost? What is the plan's yearly out-of-pocket limit? Do common services need prior approval? And what happens when I travel? With Medigap, most of these questions don't apply, but you'll compare premiums instead. Write the answers down for each option and the choice becomes much clearer."
+  },
+  {
+   "type": "cards",
+   "chapter": "Comparing Medigap plans",
+   "label": "POPULAR MEDIGAP PLANS",
+   "cards": [
+    {
+     "label": "PLAN G",
+     "value": "Covers almost everything but the Part B deductible",
+     "color": "accent"
+    },
+    {
+     "label": "PLAN N",
+     "value": "Lower premium · small copays",
+     "color": "accent2"
+    },
+    {
+     "label": "SAME LETTER",
+     "value": "Same benefits at every company",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you go the Medigap route, here's something that makes shopping easier. Medigap plans are standardized by letter. A Plan G from one company has the same benefits as a Plan G from any other company. The only differences are price and customer service. Plan G covers nearly all gaps except the Part B deductible. Plan N usually has a lower premium but small copays for some visits. So compare prices for the same letter, not the brochures."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do Advantage plans really cost $0?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Some have no extra premium, but you still pay Part B.",
+    "color": "accent"
+   },
+   "vo": "Are $0 premium Advantage plans really free? Some plans charge no premium beyond Part B, but you still pay your Part B premium, and you pay copays and coinsurance when you use care, up to the plan's yearly limit. Zero premium is not zero cost. Look at the out-of-pocket maximum to see your worst-case year.",
+   "chapter": "$0 plans"
+  },
+  {
+   "type": "cards",
+   "chapter": "Watch out for marketing",
+   "label": "TV ADS AND CALLS",
+   "cards": [
+    {
+     "label": "ADS",
+     "value": "Promise 'extra benefits'",
+     "color": "accent"
+    },
+    {
+     "label": "REALITY",
+     "value": "Benefits vary by ZIP code",
+     "color": "accent2"
+    },
+    {
+     "label": "SAFE SOURCES",
+     "value": "Medicare Plan Finder · SHIP",
+     "color": "alert"
+    }
+   ],
+   "vo": "A word about marketing. You'll see a lot of TV ads and get calls promising extra benefits or money back. Benefits vary by plan and ZIP code, and some ads are misleading. Use Medicare's official Plan Finder and your state's free SHIP counselors to check what's really available where you live. And never give your Medicare number to someone who calls you out of the blue."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your decision checklist",
+   "title": "YOUR DECISION",
+   "items": [
+    {
+     "text": "List your doctors and prescriptions"
+    },
+    {
+     "text": "Compare 2–3 Advantage plans"
+    },
+    {
+     "text": "Price Medigap Plan G and N"
+    },
+    {
+     "text": "Decide before Part B starts"
+    }
+   ],
+   "vo": "Your decision checklist. List your doctors and prescriptions. Compare two or three Advantage plans in your area. Get prices for Medigap Plan G and Plan N plus a drug plan. Then decide, ideally before your Part B starts, so you can use your six-month Medigap window if you want it."
+  },
+  {
    "type": "outro",
    "kicker": "COMPARE PLANS AT",
    "domain": "medicare.gov/plan-compare",
@@ -290,6 +423,12 @@
   {
    "value": "72",
    "source": "https://www.medicare.gov/health-drug-plans/medigap",
+   "kind": "derived",
+   "note": "example age"
+  },
+  {
+   "value": "66",
+   "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
    "kind": "derived",
    "note": "example age"
   }
@@ -345,6 +484,7 @@
   },
   "band": "THE 6-MONTH WINDOW",
   "note": "Medigap open enrollment starts with Part B at 65+",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

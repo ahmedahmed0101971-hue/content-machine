@@ -102,3 +102,19 @@ def test_desktop_mode_end_to_end():
     assert r.returncode == 0, r.stderr[-2000:]
     assert "OK" in r.stdout
     assert (Path(home) / "faces" / "happy").is_dir()
+
+
+@pytest.mark.parametrize("pkg", _pkgs(), ids=lambda p: p["id"][:5])
+def test_long_videos_pass_eight_minutes(pkg):
+    """Mid-roll ads need 8:00+. Estimated with the channel's voice rate, plus the pipeline's pause stretching."""
+    from machine.pipeline import stretch_timeline
+    from machine.render.video import estimate_speech
+    ch = DESK_CH["benefitmath"]
+    speech = [estimate_speech(s["vo"], ch["voice"]["rate"]) for s in pkg["scenes"]]
+    assert stretch_timeline(speech, ch["min_long_seconds"])[-1].end >= 8 * 60 + 10
+    assert build_ok(speech)
+
+
+def build_ok(speech):
+    from machine.render.video import build_timeline
+    return build_timeline(speech)[-1].end >= 7 * 60  # real speech alone already near 8 minutes

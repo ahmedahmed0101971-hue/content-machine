@@ -244,6 +244,186 @@
    "chapter": "The 2027 raise"
   },
   {
+   "type": "cards",
+   "chapter": "Who each program is really for",
+   "label": "TYPICAL PEOPLE",
+   "cards": [
+    {
+     "label": "SSDI",
+     "value": "Worked 20+ years, then got sick",
+     "color": "accent"
+    },
+    {
+     "label": "SSI",
+     "value": "Little or no work history",
+     "color": "accent2"
+    },
+    {
+     "label": "BOTH",
+     "value": "Low earner with a small SSDI",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's picture who each program is really for. SSDI usually fits someone who worked for many years, paid payroll taxes, and then developed a condition that stopped them from working, like a construction worker with a serious back injury. SSI usually fits someone with little or no work history, for example a person disabled since childhood, or an older adult who spent most of their life caring for family. And people with low lifetime earnings can end up with a small SSDI check topped up by SSI."
+  },
+  {
+   "type": "cards",
+   "chapter": "Disabled since childhood",
+   "label": "DISABLED BEFORE AGE 22?",
+   "cards": [
+    {
+     "label": "CHILDHOOD DISABILITY",
+     "value": "Benefits on a parent's record",
+     "color": "accent"
+    },
+    {
+     "label": "WHEN",
+     "value": "Parent retires, is disabled, or dies",
+     "color": "accent2"
+    },
+    {
+     "label": "BONUS",
+     "value": "Often Medicare later",
+     "color": "alert"
+    }
+   ],
+   "vo": "There's a third path many families miss. An adult who became disabled before age 22 may get childhood disability benefits on a parent's work record, once that parent starts retirement or disability benefits, or dies. This benefit is part of Social Security, not SSI, so it has no asset limit, and it often leads to Medicare. If you care for an adult child with a disability, ask about it when you claim your own benefits."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I keep a savings account on SSI?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, under $2,000, or use an ABLE account.",
+    "color": "accent"
+   },
+   "vo": "Can you save money on SSI? Yes, but countable resources must stay under $2,000 for one person. Many people use an ABLE account, a special savings account for people whose disability started before a certain age, where savings up to a large limit don't count against SSI. It's one of the most useful tools for families.",
+   "chapter": "Saving on SSI"
+  },
+  {
+   "type": "cards",
+   "chapter": "Marriage and SSI",
+   "label": "MARRIAGE CHANGES SSI",
+   "cards": [
+    {
+     "label": "COUPLE RATE",
+     "value": "$1,544 for both",
+     "color": "accent"
+    },
+    {
+     "label": "RESOURCES",
+     "value": "$3,000 for the couple",
+     "color": "accent2"
+    },
+    {
+     "label": "SPOUSE INCOME",
+     "value": "Usually counts",
+     "color": "alert"
+    }
+   ],
+   "vo": "Marriage changes SSI. Two people on SSI who marry get the couple rate, $1,544 a month together, which is less than two individual payments. The resource limit becomes $3,000 for the couple. And if only one spouse is on SSI, part of the other spouse's income usually counts. SSDI isn't affected by marriage in the same way, because it's based on your own work record."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Before you apply",
+   "title": "BEFORE YOU APPLY",
+   "items": [
+    {
+     "text": "Get your medical records together"
+    },
+    {
+     "text": "List all jobs for 15 years"
+    },
+    {
+     "text": "Know your bank balances"
+    },
+    {
+     "text": "Apply as soon as you can"
+    }
+   ],
+   "vo": "Before you apply for either program, get organized. Gather medical records and a list of every doctor and hospital. List the jobs you've had in the last fifteen years and what you did in each. Know your bank balances and any other assets, especially for SSI. And apply as soon as you can, because the application date affects when payments can start."
+  },
+  {
+   "type": "cards",
+   "chapter": "What happens at 65",
+   "label": "TURNING 65 ON SSI OR SSDI",
+   "cards": [
+    {
+     "label": "SSDI",
+     "value": "Becomes retirement at full age",
+     "color": "accent"
+    },
+    {
+     "label": "SSI",
+     "value": "Continues as SSI for 65+",
+     "color": "accent2"
+    },
+    {
+     "label": "MEDICARE + MEDICAID",
+     "value": "Can have both",
+     "color": "alert"
+    }
+   ],
+   "vo": "What happens as you get older? SSDI becomes a retirement benefit at full retirement age, usually with no change. SSI simply continues, because age 65 is one of the ways to qualify anyway. And people with low income can have both Medicare and Medicaid, called dual eligibility, which can cover most out-of-pocket costs."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can SSI be taken for debts?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Generally protected, with exceptions.",
+    "color": "accent"
+   },
+   "vo": "Can creditors take your SSI or SSDI? These benefits are generally protected from most private debt collectors. Federal debts, like back taxes or student loans, and child support can be exceptions for Social Security benefits. SSI has even stronger protection.",
+   "chapter": "Debts"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your next step",
+   "title": "YOUR NEXT STEP",
+   "items": [
+    {
+     "text": "Check your work credits"
+    },
+    {
+     "text": "List income and assets"
+    },
+    {
+     "text": "Gather medical records"
+    },
+    {
+     "text": "Apply once for both"
+    }
+   ],
+   "vo": "Your next step: check your work credits in your my Social Security account to see whether SSDI is possible. List your income and assets to see whether SSI is possible. Gather your medical records. And apply once, because Social Security checks both programs at the same time. Then follow up on every letter, and appeal if you're denied, because many people win on appeal."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Which one pays more?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually SSDI, but it depends on work history.",
+    "color": "accent"
+   },
+   "vo": "Which pays more? For most people with a solid work history, SSDI pays more than SSI, and it has no asset limit. For people with little or no work history, SSI may be the only option. People with low SSDI can get both.",
+   "chapter": "Which pays more?"
+  },
+  {
    "type": "outro",
    "kicker": "APPLY AT",
    "domain": "ssa.gov/disability",
@@ -341,6 +521,48 @@
    "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
    "kind": "literal",
    "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "22",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,544",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -394,6 +616,7 @@
   },
   "band": "YOU MAY QUALIFY FOR BOTH",
   "note": "SSA 2027 fact sheet",
-  "template": "BM"
+  "template": "BM",
+  "photo": "disability"
  }
 }

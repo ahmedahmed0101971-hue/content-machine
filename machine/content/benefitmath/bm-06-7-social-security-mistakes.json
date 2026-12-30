@@ -277,6 +277,150 @@
    "chapter": "Do this today"
   },
   {
+   "type": "cards",
+   "chapter": "Mistake 1 in numbers",
+   "label": "MISTAKE 1 · WHAT IT COSTS",
+   "cards": [
+    {
+     "label": "FULL BENEFIT",
+     "value": "$2,000 at 67",
+     "color": "accent"
+    },
+    {
+     "label": "CLAIM AT 62",
+     "value": "$1,400 · −$600 a month",
+     "color": "accent2"
+    },
+    {
+     "label": "OVER 20 YEARS",
+     "value": "≈ $144,000 less",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's put mistake one in numbers. With a $2,000 full benefit, claiming at 62 gives about $1,400. That's $600 less every month. Over twenty years of checks, that's about $144,000, before counting cost-of-living raises. Sometimes claiming early is still the right call. But it should be a choice you make with that number in front of you, not an accident."
+  },
+  {
+   "type": "cards",
+   "chapter": "Mistake 3 in real life",
+   "label": "AN EARNINGS ERROR · EXAMPLE",
+   "cards": [
+    {
+     "label": "MISSING YEAR",
+     "value": "$45,000 never recorded",
+     "color": "accent"
+    },
+    {
+     "label": "REPLACED BY",
+     "value": "A low year",
+     "color": "accent2"
+    },
+    {
+     "label": "FIX",
+     "value": "W-2 + call within the year",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's mistake three in real life. Imagine a year when you earned $45,000, but an employer reported it wrong, so your record shows almost nothing. That year might be one of your 35 best, and now a low year takes its place. Your benefit is lower for life. Errors happen more than people think, especially with job changes, name changes after marriage, or self-employment. If you spot one, gather your W-2 or tax return and contact Social Security."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I stop my benefits if I go back to work?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Before full age: withdraw within 12 months. After: suspend.",
+    "color": "accent"
+   },
+   "vo": "If you claimed early and then got a great job offer, can you stop? Within 12 months you can withdraw and repay. After full retirement age, you can voluntarily suspend to earn delayed credits. In between, the earnings test may withhold benefits for you, and you get credit back at full retirement age.",
+   "chapter": "Going back to work"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Mistakes with paperwork",
+   "title": "PAPERWORK MISTAKES",
+   "items": [
+    {
+     "text": "Ignoring mail from Social Security"
+    },
+    {
+     "text": "Not keeping copies"
+    },
+    {
+     "text": "Missing appeal deadlines"
+    },
+    {
+     "text": "Using unofficial websites"
+    }
+   ],
+   "vo": "A few paperwork mistakes cost people too. Ignoring letters from Social Security, which often have deadlines. Not keeping copies of what you send. Missing the 60-day window to appeal a decision. And using unofficial websites that charge for free services. Everything you need is free at ssa.gov."
+  },
+  {
+   "type": "cards",
+   "chapter": "The mindset that avoids all 7",
+   "label": "THINK OF IT AS…",
+   "cards": [
+    {
+     "label": "INSURANCE",
+     "value": "Against living a long time",
+     "color": "accent"
+    },
+    {
+     "label": "A JOINT ASSET",
+     "value": "If you're married",
+     "color": "accent2"
+    },
+    {
+     "label": "A DECISION",
+     "value": "Made once, with data",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's the mindset that avoids all seven mistakes. Think of Social Security as insurance against living a long time, not as a pot of money to grab. If you're married, treat it as a joint asset that also protects your spouse. And treat claiming as a one-time decision you make with real data from your own account."
+  },
+  {
+   "type": "cards",
+   "chapter": "Which mistake is most common?",
+   "label": "MOST COMMON IN OUR COMMENTS",
+   "cards": [
+    {
+     "label": "#1",
+     "value": "Claiming without checking",
+     "color": "accent"
+    },
+    {
+     "label": "#2",
+     "value": "Medicare timing",
+     "color": "accent2"
+    },
+    {
+     "label": "#3",
+     "value": "Earnings test surprises",
+     "color": "alert"
+    }
+   ],
+   "vo": "If we had to pick the most common of all, it's claiming without checking the numbers, followed closely by Medicare timing mistakes, and surprise withholding from the earnings test. Tell us in the comments which one you almost made, because your story might save someone else a lot of money."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is it too late if I'm already 70?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Not for checking your record or taxes.",
+    "color": "accent"
+   },
+   "vo": "Is it too late if you're already 70 or older? Not at all. You can still fix earnings errors, check your withholding, and make sure a spouse understands survivor benefits. Those can still be worth thousands of dollars.",
+   "chapter": "Already 70?"
+  },
+  {
    "type": "outro",
    "kicker": "YOUR FREE ACCOUNT",
    "domain": "ssa.gov/myaccount",
@@ -332,6 +476,60 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
    "kind": "derived",
    "note": "withdraw within 12 months"
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "70% of 2,000"
+  },
+  {
+   "value": "$600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "2,000 - 1,400"
+  },
+  {
+   "value": "$144,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "600 x 12 x 20"
+  },
+  {
+   "value": "$45,000",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "years in example"
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

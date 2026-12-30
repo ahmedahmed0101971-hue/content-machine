@@ -1,10 +1,10 @@
 # Benefit Math — the 30 ready videos (full scripts)
-> Chapters (00:00 …) are timed automatically from the real voice when each video is made.
+> Each video is 8+ minutes. Chapters (00:00 …) are timed automatically from the real voice.
 
 ---
 
 ## 01. Social Security at 62 vs 67 vs 70: The Real Math (2027)
-**Thumbnail:** theme A · “62 OR 70?”  
+**≈ 8:15 min** · **Thumbnail:** theme A · “62 OR 70?” · photo: thinking  
 **Tags:** social security at 62 vs 67 vs 70, when to claim social security, best age to take social security, social security break even, full retirement age, delayed retirement credits, social security 2027, claim social security early, social security explained, retirement planning
 
 **Description:**
@@ -60,12 +60,16 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **14.** — *Any month counts* And what if you don't want to wait all the way to 70? You don't have to pick only 62, 67 or 70. Every single month counts. After full retirement age, each month you wait adds about two-thirds of 1%. So claiming at 68 gives you about 108%, and at 69 about 116%. You can choose any month that fits your plan.
 
-**15.** Your estimates are free at ssa.gov. In the next video we'll cover seven Social Security mistakes that shrink your check for life, and number four catches a lot of people who keep working. Subscribe so you don't miss it.
+**15.** — *Inflation makes the gap bigger* One more thing most calculators skip. Every cost-of-living raise is a percentage of your check. The 3.6% raise for 2027 adds $50.40 to a $1,400 check, $72 to a $2,000 check, and $89.28 to a $2,480 check. So the dollar gap between early and late claimers doesn't stay fixed. It grows a little every single year, for as long as you live. Over a twenty or thirty year retirement, that quiet compounding is a big part of why waiting can pay off for people who live a long time.
+
+**16.** — *The worst reason to claim early* And here are the worst reasons to claim early. Because a friend or coworker did. Because you heard on the news that Social Security is going broke. Because you want to get your money before someone else does. Or because you never actually looked at your numbers. None of those is about your health, your savings, or your family. Make the decision on your own situation, because you'll live with it for the rest of your life.
+
+**17.** Your estimates are free at ssa.gov. In the next video we'll cover seven Social Security mistakes that shrink your check for life, and number four catches a lot of people who keep working. Subscribe so you don't miss it.
 
 ---
 
 ## 02. Social Security COLA 2027: What the 3.6% Raise Means for Your Check
-**Thumbnail:** theme B · “YOUR 2027 RAISE”  
+**≈ 8:15 min** · **Thumbnail:** theme B · “YOUR 2027 RAISE” · photo: happy  
 **Tags:** social security cola 2027, social security raise 2027, cola 2027, social security increase, ssi 2027, medicare part b 2027, social security january 2027, average social security check 2027
 
 **Description:**
@@ -117,12 +121,26 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **12.** — *How it's calculated* How is the COLA decided? It's set by a formula, not a vote. Social Security compares the average consumer price index for urban wage earners in July, August and September with the same months a year earlier. That percentage becomes the next year's COLA, announced every October.
 
-**13.** All the numbers in this video are from Social Security's 2027 fact sheet and the official Medicare notice, linked below. Next up: your exact payment dates for January through March 2027.
+**13.** — *A full example* Let's walk through one complete example. Say your gross Social Security in 2026 was $1,850 a month. A 3.6% raise adds $66.60, so your new gross benefit is $1,916.60. If your Part B premium comes out of your check, it goes up $6.50. So your deposit goes up by about $60.10 a month. That's a little over $720 more for the whole year. Social Security always rounds benefits down to the whole dollar, so your notice may show a few cents less than a calculator does.
+
+**14.** — *History of the COLA* Why does the COLA exist at all? Before 1975, benefits only went up when Congress voted to raise them. Since then, the raise has been automatic, tied to inflation, so your check keeps up with prices without anyone having to vote. The new number is announced every October and starts with January payments. Some years it's large, some years it's small, and in a few years with no inflation it was zero. The point isn't to make you richer. It's to make sure your check buys about the same amount every year.
+
+**15.** — *Not claiming yet?* A great question: does the COLA help you if you haven't claimed yet? Yes. Once you turn 62, cost-of-living adjustments are applied to your benefit amount even if you're not collecting yet. So waiting doesn't mean missing out on these raises. They're built into whatever check you eventually start.
+
+**16.** — *Notice doesn't match?* If your COLA notice doesn't match your own math, there are usually three reasons. Benefits are rounded down to the whole dollar. Deductions like Medicare premiums or tax withholding changed. Or your benefit was recalculated because you worked last year and had a new high-earning year. If none of those fit, call Social Security and ask them to explain the notice line by line.
+
+**17.** — *How the raise affects other programs* Here's something people rarely hear. A bigger Social Security check can affect other programs that look at income. Housing assistance may recalculate your rent. SNAP food benefits can change a little. Some Medicaid and Medicare Savings Program limits look at income. And a higher benefit can push a few more dollars into the taxable range. Usually the change is small, but if you're close to a limit, report your new amount when those programs ask, so you're not surprised later.
+
+**18.** — *Will benefits keep rising?* Will benefits keep rising? There will be a new COLA announcement every October, and it will depend on inflation in July, August and September. Nobody can tell you the 2028 number today, so be careful with videos that promise a specific raise far in advance. The smart move is to budget with your real 2027 deposit, and treat any future raise as a bonus that helps you keep up with prices.
+
+**19.** — *Taxes on the raise* Is the raise itself taxed? Only if part of your Social Security is already taxable because of your other income. For many people who live mainly on Social Security, the raise adds nothing to their tax bill.
+
+**20.** All the numbers in this video are from Social Security's 2027 fact sheet and the official Medicare notice, linked below. Next up: your exact payment dates for January through March 2027.
 
 ---
 
 ## 03. Social Security Payment Schedule 2027: January, February and March Dates
-**Thumbnail:** theme B · “WHEN YOU GET PAID”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “WHEN YOU GET PAID” · photo: thinking  
 **Tags:** social security payment schedule 2027, social security january 2027, ssi payment january 2027, social security payment dates, when will i get my social security check, february 2027 social security, march 2027 social security payments, ssi payment schedule 2027
 
 **Description:**
@@ -170,12 +188,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *Two in one month?* And if you ever see two SSI payments in one month, don't spend it as a bonus. It always means next month's payment came early because the 1st fell on a weekend or holiday, and the following month will have none. In 2027 that happens with the May payment on April 30, and the August payment on July 30.
 
-**12.** The full 2027 schedule is linked below. Next, if you're turning 65, the seven-month Medicare window you can't afford to miss.
+**12.** — *Find your exact day* Let's do a few examples so you can find yourself. If you were born on March 4th, you're in the 1st to 10th group, so you're paid on the second Wednesday: January 13. Born on July 15th? You're in the 11th to 20th group, the third Wednesday: January 20. Born October 28th? The fourth Wednesday: January 27. Only the day of the month matters, not the month or the year you were born.
+
+**13.** — *Why some people are paid on the 3rd* Why are some people always paid on the 3rd? Before June 1997, everyone got Social Security on the 3rd of the month. When the Wednesday schedule started, people already getting benefits kept the 3rd. That's why the pre-May-1997 group still has it. People who get both SSI and Social Security are also paid on the 3rd, and so are some people who live outside the United States. If your date doesn't match the birthday rule, one of these is probably why.
+
+**14.** — *Direct deposit timing* Another common worry: it's payment day and the money isn't there at 6 a.m. Social Security sends payments to banks for the scheduled day, but each bank posts deposits on its own timing. Some post at midnight, some later in the morning, and some credit unions even post a day early. Wait until the afternoon before you worry. If a full business day passes, then contact your bank first, and then Social Security.
+
+**15.** — *Change my date?* Can you ask to change your payment date to match your rent? Usually not. The date is set by your birthday or by when you started benefits. What you can do is set up automatic bill payments a few days after your usual date, so you never get caught short.
+
+**16.** — *Rest of 2027 at a glance* A quick look at the rest of 2027. In two months, the SSI payment moves earlier because the 1st falls on a weekend: the May payment arrives on Friday, April 30, and the August payment on Friday, July 30. Those months will look like you got two payments, and then none. The birthday groups keep their Wednesdays all year, and we'll post the next quarter's dates before April.
+
+**17.** — *Protect your payment* Finally, protect your payment. Scammers try to redirect benefits by changing bank details. Never give anyone your bank login or a sign-in code. Only change direct deposit through your my Social Security account or by calling Social Security directly. Turn on deposit alerts with your bank so you know the minute money arrives. And if a payment is missing, report it quickly. The sooner you report it, the faster it can be traced.
+
+**18.** — *If you get a paper check* If you still get a paper check, consider switching. Mail can take days, checks can be stolen or lost, and the government is moving away from paper payments. Direct deposit or a Direct Express card puts the money in your hands on the payment day. You can switch through your my Social Security account or by calling.
+
+**19.** — *Odd day?* Why might you get paid on a Tuesday or a Friday? When your normal payment day falls on a federal holiday, the payment moves to the business day before. It's the same money, just early. The next month goes back to normal.
+
+**20.** — *Recap* Quick recap. Birthday from the 1st to the 10th, second Wednesday. The 11th to the 20th, third Wednesday. The 21st to the 31st, fourth Wednesday. SSI arrives on the 1st, and early when the 1st is a weekend or holiday. Save this video, and check back each quarter for the new dates.
+
+**21.** The full 2027 schedule is linked below. Next, if you're turning 65, the seven-month Medicare window you can't afford to miss.
 
 ---
 
 ## 04. Medicare at 65: Your 7-Month Sign-Up Window (Don't Miss It)
-**Thumbnail:** theme B · “DON'T MISS THIS”  
+**≈ 8:15 min** · **Thumbnail:** theme B · “DON'T MISS THIS” · photo: doctor  
 **Tags:** medicare initial enrollment period, when to sign up for medicare, medicare at 65, medicare enrollment, medicare part b sign up, medicare late enrollment penalty, turning 65 medicare
 
 **Description:**
@@ -224,12 +260,26 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *COBRA doesn't count* Is COBRA or retiree coverage enough to delay Part B? No. That's one of the most expensive misunderstandings in Medicare. Only coverage based on current employment counts for the special enrollment period. If you're on COBRA or a retiree plan, sign up for Medicare on time.
 
-**12.** You can sign up online through Social Security. Next, the Part B penalty in detail, and how to make sure it never applies to you.
+**12.** — *Three examples* Let's run three examples for someone turning 65 in June. If they sign up in April, before the birthday month, coverage starts June 1, right on time. If they sign up in June, their birthday month, coverage starts July 1. And if they wait until August, coverage starts September 1. All three avoid the penalty, but only the first one avoids a gap. If you have no other insurance, that gap could mean paying full price for a doctor visit or a hospital stay.
+
+**13.** — *How to sign up* How do you actually sign up? The easiest way is online through Social Security's website. It takes about ten minutes, and you don't have to apply for retirement benefits at the same time. You can also call Social Security or visit a local office. If you worked for a railroad, you sign up through the Railroad Retirement Board instead. Keep the confirmation, and watch the mail for your red, white and blue Medicare card.
+
+**14.** — *Your card and your first bill* What happens after you sign up? Your Medicare card arrives by mail. If you're already getting Social Security, the Part B premium is taken out of your check automatically. If you're not, Medicare sends you a bill, often for a few months at once at first. Don't ignore it. If you don't pay, your Part B coverage can end, and getting it back can be hard.
+
+**15.** — *Automatic enrollment* If you're enrolled automatically, is there anything to do? Yes, two things. Check that your card arrived and the dates are right. And decide whether you need Part B now, if you're still covered by a large employer, and which drug plan or Medicare Advantage plan you want. Automatic enrollment covers A and B, but not drug coverage.
+
+**16.** — *Choices to make in the window* Your seven-month window is also when you make the big choices. Original Medicare or a Medicare Advantage plan? If Original Medicare, do you want a Medigap policy? Remember, your best Medigap window is the six months after Part B starts. Which drug plan covers your prescriptions at the lowest cost? And do your doctors accept the plan you're considering? We have separate videos on each of these.
+
+**17.** — *Common mistakes* The three most common mistakes at 65. One: delaying Social Security and forgetting that Medicare doesn't start by itself. Two: thinking COBRA or a retiree plan lets you delay Part B. It doesn't. Three: skipping drug coverage because you don't take many prescriptions today, and then paying a permanent penalty later. Avoid these three and you're ahead of most people.
+
+**18.** — *On SSDI* If you've been on SSDI for 24 months, you already have Medicare before 65. At 65 you get a new chance to enroll in parts you skipped, and a new Medigap window.
+
+**19.** You can sign up online through Social Security. Next, the Part B penalty in detail, and how to make sure it never applies to you.
 
 ---
 
 ## 05. Is Social Security Taxable? How Much You Could Owe (With Examples)
-**Thumbnail:** theme C · “UP TO 85% TAXED?”  
+**≈ 8:16 min** · **Thumbnail:** theme C · “UP TO 85% TAXED?” · photo: worried  
 **Tags:** is social security taxable, social security taxes, how much of my social security is taxable, combined income social security, social security tax thresholds, taxes in retirement, form w-4v
 
 **Description:**
@@ -279,12 +329,28 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *What about SSI?* And SSI? Supplemental Security Income is not taxable at all. This whole formula applies to Social Security retirement, survivor and disability benefits, not SSI.
 
-**12.** The official worksheet is in IRS Publication 915, linked below. In the next video: seven Social Security mistakes that shrink your check for life.
+**12.** — *Above the second threshold* What about above the second threshold? Say you're single with combined income of $40,000 and benefits of $24,000. Over $34,000 you're $6,000 above the line, and 85% of that is $5,100. Then you add the smaller of $4,500 or half your benefits, which is $4,500. So roughly $9,600 of your benefits is taxable income. That's still well under the 85% maximum, which would be $20,400. The IRS worksheet does this math for you, but now you know what it's doing.
+
+**13.** — *Where to find your numbers* Where do you find the numbers? Every January, Social Security sends Form SSA-1099, showing the total benefits you received last year. You'll also find it in your my Social Security account. Your other income comes from your tax return, plus any tax-exempt interest. Tax software and the worksheet in IRS Publication 915 do the rest. You don't need to memorize the formula, but checking it once can show you whether withholding makes sense.
+
+**14.** — *Only income?* If Social Security is your only income, is it taxed? Usually not. Half of your benefit alone is rarely above the thresholds, so many people who live only on Social Security owe no federal tax on it at all, and often don't need to file a federal return.
+
+**15.** — *Survivors and SSDI* Are survivor benefits and SSDI taxed the same way? Yes. The same combined-income rules apply to retirement, survivor and disability benefits. For children who receive benefits, the benefits count as the child's income, not the parent's.
+
+**16.** — *Lump-sum back pay* Got a big back payment, for example after a disability approval? Part of it may belong to earlier years. The IRS has a lump-sum election that lets you figure the tax as if you'd received the money in those years, which often lowers the bill. It's explained in Publication 915, and tax software can handle it.
+
+**17.** — *Your quick action plan* Your action plan. Estimate your combined income for the year. Decide whether to have tax withheld with Form W-4V, or to make quarterly payments. Keep your SSA-1099 when it arrives in January. And check whether your state taxes benefits. Fifteen minutes now can save you a stressful April. In our later video, we cover four legal ways to lower this tax.
+
+**18.** — *Married filing separately* A special warning for married couples who file separately and lived together during the year. Your threshold is zero, so up to 85% of your benefits can be taxable no matter how small your other income is. Talk to a tax preparer before choosing that status.
+
+**19.** — *State formula* Do states use the same formula? No. States that tax benefits have their own rules, often with income limits or age exemptions. Check your state revenue website.
+
+**20.** The official worksheet is in IRS Publication 915, linked below. In the next video: seven Social Security mistakes that shrink your check for life.
 
 ---
 
 ## 06. 7 Social Security Mistakes That Shrink Your Check for Life
-**Thumbnail:** theme B · “AVOID THESE”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “AVOID THESE” · photo: worried  
 **Tags:** social security mistakes, biggest social security mistakes, social security tips, how to maximize social security, social security earnings record, social security spousal benefits, retirement mistakes
 
 **Description:**
@@ -343,12 +409,26 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **13.** — *Do this today* If you only do one thing after this video, open your my Social Security account and look at two pages: your estimated benefits at each age, and your earnings history. Those two pages prevent most of the mistakes on this list.
 
-**14.** Your free account is at ssa.gov slash myaccount. Next video: working while collecting Social Security, and exactly how the 2027 earnings limit works.
+**14.** — *Mistake 1 in numbers* Let's put mistake one in numbers. With a $2,000 full benefit, claiming at 62 gives about $1,400. That's $600 less every month. Over twenty years of checks, that's about $144,000, before counting cost-of-living raises. Sometimes claiming early is still the right call. But it should be a choice you make with that number in front of you, not an accident.
+
+**15.** — *Mistake 3 in real life* Here's mistake three in real life. Imagine a year when you earned $45,000, but an employer reported it wrong, so your record shows almost nothing. That year might be one of your 35 best, and now a low year takes its place. Your benefit is lower for life. Errors happen more than people think, especially with job changes, name changes after marriage, or self-employment. If you spot one, gather your W-2 or tax return and contact Social Security.
+
+**16.** — *Going back to work* If you claimed early and then got a great job offer, can you stop? Within 12 months you can withdraw and repay. After full retirement age, you can voluntarily suspend to earn delayed credits. In between, the earnings test may withhold benefits for you, and you get credit back at full retirement age.
+
+**17.** — *Mistakes with paperwork* A few paperwork mistakes cost people too. Ignoring letters from Social Security, which often have deadlines. Not keeping copies of what you send. Missing the 60-day window to appeal a decision. And using unofficial websites that charge for free services. Everything you need is free at ssa.gov.
+
+**18.** — *The mindset that avoids all 7* Here's the mindset that avoids all seven mistakes. Think of Social Security as insurance against living a long time, not as a pot of money to grab. If you're married, treat it as a joint asset that also protects your spouse. And treat claiming as a one-time decision you make with real data from your own account.
+
+**19.** — *Which mistake is most common?* If we had to pick the most common of all, it's claiming without checking the numbers, followed closely by Medicare timing mistakes, and surprise withholding from the earnings test. Tell us in the comments which one you almost made, because your story might save someone else a lot of money.
+
+**20.** — *Already 70?* Is it too late if you're already 70 or older? Not at all. You can still fix earnings errors, check your withholding, and make sure a spouse understands survivor benefits. Those can still be worth thousands of dollars.
+
+**21.** Your free account is at ssa.gov slash myaccount. Next video: working while collecting Social Security, and exactly how the 2027 earnings limit works.
 
 ---
 
 ## 07. Medicare Costs 2027: Part B Premium $209.40 and the New Deductible
-**Thumbnail:** theme A · “WHAT YOU'LL PAY”  
+**≈ 8:16 min** · **Thumbnail:** theme A · “WHAT YOU'LL PAY” · photo: doctor  
 **Tags:** medicare part b premium 2027, medicare costs 2027, part b deductible 2027, irmaa 2027, medicare premiums 2027, medicare savings program, how much does medicare cost
 
 **Description:**
@@ -397,12 +477,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *Drug costs* And prescription drugs? Part D plans set their own premiums, but there's now a yearly cap on what you pay out of pocket for covered drugs, which has been a big relief for people with expensive prescriptions. Compare plans every fall, because drug lists and prices change each year.
 
-**12.** The official 2027 amounts are linked below. Next: Medicare Advantage versus Medigap, and how to tell which one fits you.
+**12.** — *A full-year example* Let's add up a full year for someone on Original Medicare without a supplement. Twelve months of Part B premiums at $209.40 is $2,512.80. Add the $292 deductible. Then say they have $3,292 of covered doctor care during the year. After the deductible, 20% of the remaining $3,000 is $600. Total: about $3,404.80 for the year, before drug costs and any hospital deductible. That's why planning for Medicare costs matters even though Medicare is a great deal.
+
+**13.** — *Why premiums rise each year* Why does the premium go up most years? By law, the standard premium is set to cover about a quarter of the cost of Part B for people 65 and older. The government pays the rest. When doctor and outpatient costs rise, the premium rises too. The new amount is announced each fall, usually around the same time as the Social Security COLA.
+
+**14.** — *Hold harmless* Can the Part B increase eat your whole raise? For many people, a rule called hold harmless protects them: if your Social Security check would go down because of a Part B increase, your premium is limited so your check doesn't shrink. It doesn't apply to everyone, for example people paying IRMAA or new enrollees, but it protects most long-time retirees.
+
+**15.** — *Who might qualify for help* Who might get help with these costs? People with limited income and modest savings, people on SSI or Medicaid, and people in states with more generous rules. Each state sets some details of its Medicare Savings Programs, and some states don't count assets at all. If money is tight, apply. The worst answer is no.
+
+**16.** — *Part B costs compared* To see the range, here are the monthly Part B amounts side by side. Most people pay the standard $209.40. The first income tier pays $293.10. And the very top tier pays $711.80 a month, more than three times the standard amount. Remember that these are per person, so a married couple both on Medicare pays twice.
+
+**17.** — *Your 2027 Medicare budget* Build your 2027 Medicare budget with these lines: the Part B premium of $209.40 a month, the $292 deductible, your drug plan premium and copays, and either your Medigap premium or your Advantage plan's copays. Write them down once and your health costs stop being a mystery.
+
+**18.** — *Medigap or Advantage costs* On top of Part B, most people add one of two things. A Medigap policy, with a monthly premium and very few bills afterward, plus a separate Part D plan. Or a Medicare Advantage plan, often with a low premium, copays when you use care, and a yearly cap on costs. Compare total yearly costs, not just premiums.
+
+**19.** — *Next year's amounts* When will you know next year's amounts? The new premium and deductible are usually announced in the fall, before open enrollment. We'll cover them when they're official.
+
+**20.** — *Recap* Let's recap. The 2027 Part B premium is $209.40 a month. The deductible is $292. After that you usually pay 20%, with no yearly cap in Original Medicare. Higher incomes pay more through IRMAA. And if your income is limited, Medicare Savings Programs can pay your premium. Write these numbers down for your 2027 budget.
+
+**21.** The official 2027 amounts are linked below. Next: Medicare Advantage versus Medigap, and how to tell which one fits you.
 
 ---
 
 ## 08. Can You Work and Collect Social Security? The 2027 Earnings Limit Explained
-**Thumbnail:** theme A · “THE 2027 LIMIT”  
+**≈ 8:16 min** · **Thumbnail:** theme A · “THE 2027 LIMIT” · photo: working  
 **Tags:** social security earnings limit 2027, working while collecting social security, social security earnings test, retirement earnings test 2027, can i work and collect social security, social security work limit
 
 **Description:**
@@ -451,12 +549,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *Report earnings* Do you have to report your earnings? Yes. Give Social Security an estimate when you apply and update it if it changes. If you don't, they'll find out from your tax records later and send you a bill for the overpayment, which is much harder on your budget than adjusting in advance.
 
-**12.** The 2027 limits are in Social Security's fact sheet, linked below. Next: Medicare Advantage versus Medigap.
+**12.** — *Self-employed?* If you're self-employed, the earnings test looks at your net earnings from self-employment, not your gross sales. In your first year of retirement, Social Security also looks at how much work you actually do in the business. As a rule of thumb, more than about 45 hours a month is usually considered substantial, and less than 15 hours usually isn't. Your tax return is what Social Security uses to check the final numbers.
+
+**13.** — *When wages count* When do wages count? Wages count in the year you earn them, not necessarily the year you're paid. That matters for a year-end bonus or a final paycheck that arrives in January. Some payments, like certain vacation payouts or deferred compensation, have special rules. If you're retiring mid-year, tell Social Security exactly which money was earned before you stopped working.
+
+**14.** — *Stop working?* If you're over the limit, should you quit working? Usually not. You always keep your full paycheck, and only part of your benefit is withheld. Plus your benefit is increased later to make up for withheld months. Working longer can also replace a low year in your record.
+
+**15.** — *A couple example* A couple example. A husband is 62, claimed early, and earns $45,560 at work in 2027. That's $20,000 over the limit, so $10,000 of benefits on his record is withheld. If his wife gets a spousal benefit on his record, her checks can be withheld too, because the withholding applies to all benefits on the worker's record. If she gets benefits on her own record, hers are not affected.
+
+**16.** — *How to report* How do you report? Call or visit Social Security, tell them your expected earnings for the year, and update them whenever that estimate changes. Keep your pay stubs. If you're not sure, it's better to overestimate slightly. Too little withheld means an overpayment notice later; too much withheld is returned to you after the year ends.
+
+**17.** — *Bottom line* Bottom line: if you're under full retirement age, the earnings limits apply. In the year you reach it, the limit is much higher. After that, there's no limit at all. And nothing is truly lost, because your benefit is adjusted later. Know the rule, report your earnings, and decide with eyes open.
+
+**18.** — *Early retirement example* One more example of the first-year rule. You retire in July 2027 at 64, after earning $40,000 from January to June, well over the yearly limit. Under the monthly rule, you can still get full benefits for July through December, because you earn nothing in those months. Tell Social Security your retirement date when you apply.
+
+**19.** — *Pensions* Does a pension or a 401k withdrawal count toward the limit? No. Only wages and net self-employment income count. You can have a large pension and still get full Social Security.
+
+**20.** — *Recap* Recap. Under full retirement age, the 2027 limit is $25,560, with $1 withheld for every $2 over. In the year you reach full retirement age, $67,920, with $1 for every $3. After that, no limit at all. And withheld benefits come back to you through a higher monthly check later.
+
+**21.** The 2027 limits are in Social Security's fact sheet, linked below. Next: Medicare Advantage versus Medigap.
 
 ---
 
 ## 09. Medicare Advantage vs Medigap: Which One Fits You? (Plain English)
-**Thumbnail:** theme A · “WHICH ONE?”  
+**≈ 8:15 min** · **Thumbnail:** theme A · “WHICH ONE?” · photo: doctor  
 **Tags:** medicare advantage vs medigap, medigap vs medicare advantage, medicare supplement vs advantage, medicare open enrollment period, medigap open enrollment, medicare plan g, medicare advantage pros and cons
 
 **Description:**
@@ -508,12 +624,24 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **12.** — *Free help* Who can help you choose without a sales pitch? Every state has a State Health Insurance Assistance Program, called SHIP, with free, unbiased counselors. They don't sell plans, and they can compare options for your doctors and prescriptions.
 
-**13.** You can compare every plan in your ZIP code at medicare.gov. Next: Social Security disability, SSDI, explained.
+**13.** — *Two people, two choices* Two examples, not real people. Tom is 66, healthy, rarely sees a doctor, and all his doctors are in a local Advantage plan's network. For Tom, a low-premium Advantage plan with a reasonable out-of-pocket limit can make sense, and he likes the dental benefit. Ann is also 66, but she has a heart condition, sees specialists at a major hospital, and spends winters in another state. For Ann, Original Medicare with a Medigap plan and a separate drug plan gives her freedom to see any specialist who accepts Medicare, anywhere, with predictable bills. Same age, different needs, different right answers.
+
+**14.** — *Questions to ask before you choose* Before you choose, ask these five questions. Are my doctors and my preferred hospital in the plan's network? Are my prescriptions on the plan's drug list, and what will they cost? What is the plan's yearly out-of-pocket limit? Do common services need prior approval? And what happens when I travel? With Medigap, most of these questions don't apply, but you'll compare premiums instead. Write the answers down for each option and the choice becomes much clearer.
+
+**15.** — *Comparing Medigap plans* If you go the Medigap route, here's something that makes shopping easier. Medigap plans are standardized by letter. A Plan G from one company has the same benefits as a Plan G from any other company. The only differences are price and customer service. Plan G covers nearly all gaps except the Part B deductible. Plan N usually has a lower premium but small copays for some visits. So compare prices for the same letter, not the brochures.
+
+**16.** — *$0 plans* Are $0 premium Advantage plans really free? Some plans charge no premium beyond Part B, but you still pay your Part B premium, and you pay copays and coinsurance when you use care, up to the plan's yearly limit. Zero premium is not zero cost. Look at the out-of-pocket maximum to see your worst-case year.
+
+**17.** — *Watch out for marketing* A word about marketing. You'll see a lot of TV ads and get calls promising extra benefits or money back. Benefits vary by plan and ZIP code, and some ads are misleading. Use Medicare's official Plan Finder and your state's free SHIP counselors to check what's really available where you live. And never give your Medicare number to someone who calls you out of the blue.
+
+**18.** — *Your decision checklist* Your decision checklist. List your doctors and prescriptions. Compare two or three Advantage plans in your area. Get prices for Medigap Plan G and Plan N plus a drug plan. Then decide, ideally before your Part B starts, so you can use your six-month Medigap window if you want it.
+
+**19.** You can compare every plan in your ZIP code at medicare.gov. Next: Social Security disability, SSDI, explained.
 
 ---
 
 ## 10. Social Security Spousal Benefits: The Complete Guide (Up to 50%)
-**Thumbnail:** theme C · “UP TO 50% FOR YOU?”  
+**≈ 8:16 min** · **Thumbnail:** theme C · “UP TO 50% FOR YOU?” · photo: couple  
 **Tags:** social security spousal benefits, spousal benefits explained, how much is spousal social security, spousal benefit at 62, deemed filing, social security for married couples, wife social security benefits
 
 **Description:**
@@ -562,12 +690,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *Government pensions* And if you have a pension from a job that didn't pay Social Security taxes, like some teachers or police? The rule that used to cut spousal and survivor benefits for those pensions was repealed by Congress in 2025, for benefits payable from January 2024 on. So that reduction no longer applies.
 
-**12.** The official rules are linked below. Next: survivor benefits, what widows and widowers must know.
+**12.** — *A complete couple example* Let's walk through a complete example. These are example numbers. Bob's full benefit is $2,600. Linda worked part-time for years and her own full benefit is $700. Half of Bob's is $1,300, which is bigger, so at her full retirement age Linda would get her own $700 plus a $600 spousal top-up, for $1,300 total. If Linda claims at 62, both parts are reduced, and she'd get noticeably less for life. If Bob waits until 70, his check grows, but Linda's spousal amount stays based on his full benefit of $2,600.
+
+**13.** — *How the early reduction works* How is the spousal benefit reduced when you claim early? It drops by 25/36 of 1% for each of the first 36 months before full retirement age, and 5/12 of 1% for each month beyond that. With a full retirement age of 67, claiming at 62 leaves you about 32.5% of the worker's full benefit instead of 50%. That's a 35% cut to the spousal benefit, and it's permanent.
+
+**14.** — *Spouse still working* Can you get spousal benefits while your spouse keeps working? Yes, as long as your spouse has filed for benefits. But if your spouse is under full retirement age and earns over the limit, the earnings test can withhold benefits on their record, including yours.
+
+**15.** — *Same-sex couples* Do these rules apply to every married couple? Yes. Since 2015, all legal marriages are recognized the same way for Social Security. Marriages performed in other countries generally count if they were valid where they took place, and some civil unions and domestic partnerships can count too, depending on state law. If you're unsure, ask Social Security to check your situation.
+
+**16.** — *Common spousal mistakes* Four common spousal mistakes. Waiting past full retirement age for a spousal-only benefit, which doesn't grow. Assuming you'll get your own benefit plus a full 50% on top. Forgetting that deemed filing means you're considered for both at once. And not checking an earlier marriage that lasted ten years or more, which might pay more than your current spouse's record.
+
+**17.** — *What to do next* Next steps: both of you get your estimates from my Social Security. Compare your own full benefit with half of your spouse's full benefit. If half of your spouse's is bigger, you'll likely get a top-up. And before you file, ask Social Security to confirm the amounts at your planned ages, so there are no surprises.
+
+**18.** — *Spouse with a big benefit of their own* What if your own benefit is already more than half of your spouse's? Then there's no spousal top-up. You simply get your own. But the survivor benefit can still matter a lot, because if your spouse dies first, you may step up to their larger check.
+
+**19.** — *Both spouses?* Can both spouses get a spousal benefit from each other? No. Only the spouse whose own benefit is less than half of the other's can get a top-up.
+
+**20.** — *Recap* Let's recap spousal benefits. Up to 50% of your spouse's full benefit at your own full retirement age. About 32.5% if you claim at 62. Nothing extra for waiting past full retirement age. And your spouse must have filed first. Share this with your partner and look at both of your numbers together.
+
+**21.** The official rules are linked below. Next: survivor benefits, what widows and widowers must know.
 
 ---
 
 ## 11. Your Full Retirement Age by Birth Year (And Why It Matters So Much)
-**Thumbnail:** theme B · “IT'S NOT 65”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “IT'S NOT 65” · photo: thinking  
 **Tags:** full retirement age, full retirement age chart, what is my full retirement age, social security retirement age, retirement age by birth year, social security age 67, claiming social security early reduction
 
 **Description:**
@@ -619,12 +765,28 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **12.** — *Three birth-year examples* Three quick examples. Born in 1958: full retirement age is 66 and 8 months. Born in 1959: 66 and 10 months, so someone born in May 1959 reaches it in March 2026. Born in 1965: simply 67, in 2032.
 
-**13.** The official chart is linked below. Next: the Medicare Part B penalty, and how it quietly adds up.
+**13.** — *Every age from 62 to 70* Here's the whole range for someone with a full retirement age of 67. At 62 you get about 70% of your full benefit. At 63, 75%. At 64, 80%. At 65, about 86.7%. At 66, about 93.3%. At 67, 100%. Then delayed credits add 8% a year: about 108% at 68, 116% at 69, and 124% at 70. Seeing the full ladder makes the trade-off much clearer than thinking only about 62 or 70.
+
+**14.** — *Why it was raised* Why did the full retirement age go up? In 1983, Congress changed the law because people were living longer and the program needed to stay balanced. Instead of cutting benefits for people already near retirement, they raised the age slowly over about two decades, two months at a time. That's why your exact age depends on your birth year.
+
+**15.** — *Will it change?* Could the full retirement age rise again? It can only change if Congress passes a new law. Proposals come up from time to time, but as of now the schedule ends at 67 for anyone born in 1960 or later. Changes like this have historically been phased in slowly, years in advance.
+
+**16.** — *Full age for disability and survivors* Full retirement age also matters for other benefits. If you get SSDI, it automatically converts to a retirement benefit at your full retirement age, usually with no change in amount. Survivors have their own full-age chart, slightly different from the retirement one. And spousal benefits use the same full retirement age as your own retirement benefit.
+
+**17.** — *Plan around your full age* Put these four ages on one page. 62: the earliest you can claim retirement. 65: Medicare. Your full retirement age: no more earnings limit and no reduction. 70: the maximum benefit. Most good retirement plans are built around these four dates.
+
+**18.** — *Real people, real ages* Let's tie this to 2027. If you were born in 1965, you turn 62 this year, the earliest age to claim, and your full retirement age of 67 arrives in 2032. Born in 1962? You turn 65 in 2027, so your Medicare window opens this year, even though full retirement age is still two years away. And born in 1960? You reach your full retirement age of 67 in 2027, so the earnings limit disappears for you this year and delayed credits start building if you wait.
+
+**19.** — *What to do in the year before full age* In the year before your full retirement age, do four things. Look at your estimate at full age and at 70. Decide whether you'll claim at full age or keep waiting for credits. Make sure Medicare is already set up from 65. And plan for taxes on the new income, because Social Security plus other income can make part of your benefit taxable.
+
+**20.** — *Already collecting?* If you already claimed early, does reaching full retirement age matter? Yes. The earnings test stops, and if any benefits were withheld because of work, your monthly amount is recalculated upward to give you credit for those months.
+
+**21.** The official chart is linked below. Next: the Medicare Part B penalty, and how it quietly adds up.
 
 ---
 
 ## 12. Medicare Part B Late Penalty: The 10% That Can Last for Life
-**Thumbnail:** theme B · “THIS NEVER ENDS”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “THIS NEVER ENDS” · photo: doctor  
 **Tags:** medicare part b late enrollment penalty, part b penalty, medicare penalty, late enrollment penalty 2027, medicare special enrollment period, delay medicare part b, medicare penalty calculator
 
 **Description:**
@@ -674,12 +836,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *Real example* Here's how it happens in real life. This is an example. David retired at 65 and kept his old job's plan through COBRA, thinking that counted as job coverage. It doesn't. When he signed up for Part B at 67, he had gone two full years without qualifying coverage, so he pays a 20% penalty on every Part B premium for as long as he has it.
 
-**12.** The official penalty rules are linked below. Next: survivor benefits, what widows and widowers must know.
+**12.** — *Penalty table* Here's a quick penalty table at 2027 prices. One full year late: 10%, about $20.94 more a month. Two years: 20%, $41.88. Three years: 30%, $62.82. Five years: 50%, $104.70 more every month. And because the standard premium usually rises over time, the dollar amount of the penalty grows with it.
+
+**13.** — *How the counting works* How do they count? The clock starts at the end of your initial seven-month window, and it stops when your Part B coverage begins. Only full 12-month periods count. So 23 months late is one full period, a 10% penalty, while 24 months is two. Months when you had coverage from current work don't count against you.
+
+**14.** — *Advantage too?* If you join Medicare Advantage, do you escape the penalty? No. You must have Part B to join an Advantage plan, so the Part B penalty applies no matter which path you choose.
+
+**15.** — *Living abroad* What if you live outside the U.S. when you turn 65? Medicare generally doesn't cover care abroad, so some people skip Part B. But when they move back, there's no special enrollment period for returning, so the penalty and the wait for General Enrollment can apply. Plan this before you move.
+
+**16.** — *Avoid the penalty: checklist* Your checklist to avoid the penalty forever. Mark the end of your seven-month window on your calendar. Only delay Part B if you have coverage from current work at an employer with 20 or more employees. Get form CMS-L564 when the job or coverage ends. And sign up within eight months. Four steps, and the penalty never touches you.
+
+**17.** — *Two people who avoided it* Here's the right way, as an example. Maria is 66 and works at a hospital with thousands of employees. Her job health plan pays first, so she delays Part B with no penalty. When she retires at 68, she asks HR for form CMS-L564 on her last week and signs up for Part B in the first month after her job ends. No penalty, no gap. Compare that with David from earlier, who relied on COBRA and pays 20% more for life. Same idea, different coverage type, very different result.
+
+**18.** — *Part A penalty too?* Is there a Part A penalty? Only for people who have to buy Part A because they don't have enough work credits. For them, a 10% penalty can apply, and it lasts for twice the number of years they could have had Part A but didn't sign up. Most people get Part A premium-free and never face this.
+
+**19.** — *Waivers* Can the penalty ever be waived? In some cases, yes, for example if you were given wrong information by a federal employee, or in certain special situations. You can ask for equitable relief. Keep any written proof of what you were told.
+
+**20.** — *Recap* Recap. The Part B penalty is 10% for each full 12 months you go without Part B or job-based coverage, and it usually lasts for life. Only coverage from current work protects you; COBRA and retiree plans don't. And when that coverage ends, you have eight months to sign up. Share this with anyone turning 65 this year.
+
+**21.** The official penalty rules are linked below. Next: survivor benefits, what widows and widowers must know.
 
 ---
 
 ## 13. Social Security Survivor Benefits: What Widows and Widowers Must Know
-**Thumbnail:** theme C · “UP TO 100% FOR YOU”  
+**≈ 8:15 min** · **Thumbnail:** theme C · “UP TO 100% FOR YOU” · photo: widow  
 **Tags:** social security survivor benefits, widow social security benefits, survivor benefits explained, social security when spouse dies, widower benefits, remarriage social security survivor
 
 **Description:**
@@ -724,12 +904,32 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Early claiming impact* Does your spouse's early claiming affect you? It can. If your spouse claimed early, the survivor benefit is usually based on that reduced amount, with a floor of 82.5% of their full benefit. That's why the higher earner waiting longer protects the survivor.
 
-**10.** The official survivor rules are linked below. Please share this with someone who might need it. Next: SSDI, Social Security disability, explained.
+**10.** — *When the survivor has a bigger benefit* What if your own benefit is bigger than the survivor benefit? Then you simply keep your own. Example: your own benefit is $2,200 and the survivor benefit would be $1,800. You keep the $2,200. But here's the strategy: you might take the reduced survivor benefit early, at 60, while your own benefit grows, then switch to your own at 70 if it has become bigger. Ask Social Security to show both numbers at each age.
+
+**11.** — *If your spouse died before claiming* What if your spouse died before claiming? If they died before full retirement age, the survivor benefit is based on their full benefit. If they died after full retirement age but before claiming, it includes the delayed credits they had earned up to that point. And if they claimed early, the survivor benefit is based on the reduced amount, but with a floor of 82.5% of their full benefit.
+
+**12.** — *Length of marriage* How long must you have been married? Usually at least nine months. There are exceptions, for example if the death was accidental, or if you're the parent of the deceased's child. Divorced spouses need a marriage of at least ten years.
+
+**13.** — *Children of the worker* Children can be a big part of survivor benefits. Unmarried children under 18, or up to 19 if still in high school, can get up to 75% of the parent's basic benefit. Adult children disabled before 22 can also qualify. Stepchildren, adopted children and sometimes grandchildren can qualify too. There's a family maximum, usually between 150% and 180% of the worker's benefit.
+
+**14.** — *Documents to gather* Documents to gather: the death certificate, your marriage certificate or divorce papers, your Social Security number and the deceased's, birth certificates for any children, and bank information for direct deposit. Social Security may ask for originals or certified copies, which they return.
+
+**15.** — *Plan ahead while both are alive* The best time to think about survivor benefits is while both of you are alive. The higher earner can consider waiting, because that bigger check protects the survivor. Know both of your numbers, and write down where the important documents are. It's a small, loving thing that makes a terrible time a little easier.
+
+**16.** — *Survivor benefits and work* If you're a widow or widower under full retirement age and still working, the earnings test applies to survivor benefits too. In 2027 the limit is $25,560 a year, with $1 withheld for every $2 over. After full retirement age, there's no limit. Many younger survivors wait to claim until they stop working, or until full retirement age.
+
+**17.** — *Yearly raise* Do survivor benefits get the yearly raise? Yes. Survivor benefits rise with every cost-of-living adjustment, including the 3.6% raise for 2027.
+
+**18.** — *Young spouse* What if your spouse died young, before ever claiming? Survivor benefits are based on their work record, calculated as if they had reached full retirement age. Even people with fairly short careers can leave meaningful survivor benefits for a spouse and children.
+
+**19.** — *Working survivors* Can you keep working while getting survivor benefits? Yes. Before your full retirement age the earnings test can hold back some benefits, but the money isn't lost, because your benefit is adjusted later. Many survivors in their late fifties and early sixties keep working and claim later, when the benefit is bigger.
+
+**20.** The official survivor rules are linked below. Please share this with someone who might need it. Next: SSDI, Social Security disability, explained.
 
 ---
 
 ## 14. SSDI Explained 2027: Who Qualifies, How Much It Pays, and the $1,770 Rule
-**Thumbnail:** theme B · “THE $1,770 RULE”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “THE $1,770 RULE” · photo: disability  
 **Tags:** ssdi 2027, social security disability, ssdi explained, how to qualify for ssdi, ssdi substantial gainful activity 2027, ssdi trial work period, ssdi waiting period, ssdi medicare
 
 **Description:**
@@ -774,12 +974,34 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *At full retirement age* What happens when you reach full retirement age, 67 for most people today? Your SSDI automatically becomes a retirement benefit, usually for the same amount. Nothing to apply for.
 
-**10.** You can apply online at ssa.gov. Next: should you wait until 70? Who wins and who loses.
+**10.** — *The five-step test* How does Social Security decide? It uses five steps. One: are you working above the substantial gainful activity level, $1,770 a month in 2027? If yes, you generally don't qualify. Two: is your condition severe enough to limit basic work activities? Three: does it meet or equal a condition in Social Security's medical listings? If so, you're approved. If not, four: can you still do the work you did before? And five: can you do any other kind of work, considering your age, education and experience?
+
+**11.** — *Age matters* Age matters a lot in step five. If you're younger than 50, you generally must show you can't do any kind of work. From 50, and even more from 55, the rules consider that it's harder to switch to a new kind of job, so people with the same condition are more likely to be approved at older ages.
+
+**12.** — *How long?* How long does it take? An initial decision often takes several months, and appeals can take much longer. That's why applying early and sending complete medical records matters so much. Respond quickly to every letter or request for information.
+
+**13.** — *The appeal levels* If you're denied, there are four levels of appeal. Reconsideration, where someone new reviews your file. A hearing before an administrative law judge, where many people are approved. Then the Appeals Council, and finally federal court. Each step has a 60-day deadline, so don't wait.
+
+**14.** — *Lawyer?* Do you need a lawyer? It's not required, but many people use a disability representative, especially at the hearing level. Their fee is limited by law, usually a percentage of back pay with a cap, and they're paid only if you win.
+
+**15.** — *Keep your benefits* Once you're approved, keep your benefits safe. Report any work or income changes. Keep seeing your doctors, since Social Security reviews cases from time to time. Answer review letters quickly. And if you want to try working, look into the free Ticket to Work program, which offers job help without risking your benefits right away.
+
+**16.** — *Example check* An example. Mark is 54 and worked thirty years as a mechanic before a severe back injury. He can't stand for long or lift. Because he's over 50, his age and work history count in step five. If approved, his SSDI would be roughly equal to the full retirement benefit he'd get at full retirement age, with no early-claiming reduction. After 24 months of SSDI, he'd get Medicare. And at 67, SSDI simply turns into his retirement benefit.
+
+**17.** — *Compassionate allowances* Some cases move much faster. Social Security has a list of serious conditions called Compassionate Allowances, like certain cancers and ALS, where decisions can come in weeks. Terminal illness cases are expedited, and some veterans with high VA disability ratings get faster processing too.
+
+**18.** — *Family benefits* Can your family get benefits on your SSDI? Yes. Children under 18, or 19 in high school, and a spouse caring for your child under 16, or a spouse 62 or older, may qualify, up to a family maximum.
+
+**19.** — *SSDI vs early retirement* Does SSDI pay less than retirement? Usually it's about the same as your full retirement benefit, without the reduction for claiming early. That's one reason applying for SSDI can be better than claiming retirement early at 62 if you truly can't work.
+
+**20.** — *Recap* Recap. In 2027, earning more than $1,770 a month usually means you don't qualify for SSDI. There's a five-month wait before checks start, and Medicare comes after 24 months of benefits. If you're denied, appeal within 60 days, because many people win on appeal. And apply as soon as you can, since back pay is limited.
+
+**21.** You can apply online at ssa.gov. Next: should you wait until 70? Who wins and who loses.
 
 ---
 
 ## 15. Should You Wait Until 70 for Social Security? Who Wins and Who Loses
-**Thumbnail:** theme A · “WAIT TO 70?”  
+**≈ 8:16 min** · **Thumbnail:** theme A · “WAIT TO 70?” · photo: thinking  
 **Tags:** social security at 70, should i wait until 70 for social security, delayed retirement credits, maximize social security, social security 8 percent, when to take social security
 
 **Description:**
@@ -825,12 +1047,36 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Medicare reminder* Waiting until 70 for Social Security? You still need to sign up for Medicare at 65, on your own. You won't be enrolled automatically if you're not yet collecting Social Security.
 
-**10.** Your estimate at 70 is in your my Social Security account. Next: SSDI versus SSI, the difference explained.
+**10.** — *Life expectancy reality* Here's the reality about life expectancy. Many people who reach 65 live well into their late 80s, and for a married couple there's a good chance at least one of them reaches 90. The biggest financial risk in retirement isn't dying early. It's living a long time and running out of money. Waiting to 70 is one of the few ways to buy more guaranteed income that lasts as long as you do.
+
+**11.** — *Break-even in plain words* Break-even in plain words. Comparing 67 with 70, the person who claimed at 67 is ahead until around 82 or 83. After that, the person who waited is ahead, and by 90 they're far ahead, and every extra year widens the gap. So the real question is: do you expect to live past your early 80s? For many healthy people, the honest answer is yes.
+
+**12.** — *Die before 70?* What if you wait and die before 70? If you're single, you never collect. That's the real risk. But if you're married, your spouse's survivor benefit includes the delayed credits you earned, so the waiting still pays off for the family.
+
+**13.** — *Partial waiting* You also don't have to pick 70 exactly. Delayed credits add up month by month, about two-thirds of 1% per month. Claiming at 68 gives about 108%, at 69 about 116%. You can pick the month that matches when your savings bridge runs out.
+
+**14.** — *A safe waiting plan* If you decide to wait, do it safely. Keep an emergency fund. Bridge the gap with IRA withdrawals, part-time work, or other savings. Sign up for Medicare at 65 anyway. And reassess every year. If your health changes or the money gets tight, you can claim any month you want.
+
+**15.** — *Taxes* Does waiting help with taxes? It can. Spending IRA money in your 60s while you wait can lower required withdrawals later, which may reduce how much of your bigger Social Security check is taxed. A tax professional can model it for you.
+
+**16.** — *Three people, three answers* Three examples. Sarah is single, healthy, with good savings and family who lived into their nineties. She waits to 70 to get the biggest income for a long life. Joe is married and the higher earner. He waits mainly because his wife may live many years on his check as a survivor. Pam has serious health issues and modest savings. For her, claiming at 64 makes more sense. None of them is wrong. Each fits their own situation.
+
+**17.** — *Waiting vs. buying an annuity* Why do planners call delaying Social Security the best annuity you can buy? Because each year you wait buys more lifetime income that rises with inflation every year, lasts as long as you live, protects a surviving spouse, and is backed by the federal government. Private annuities with inflation protection are expensive and hard to find. Waiting costs you only the checks you skip.
+
+**18.** — *Change your mind* What if you planned to wait to 70 but change your mind at 68? No problem. You can claim any month. Your benefit includes the credits you earned up to then. You can even ask for up to six months of retroactive benefits after full retirement age, though that reduces the credits.
+
+**19.** — *Decide in 4 questions* Decide with four questions. Am I healthy, and did my parents live long? Can I cover the waiting years without stress? Am I the higher earner in a marriage? And would waiting make me anxious or push me into debt? Yes to the first three and no to the last usually points to waiting.
+
+**20.** — *Past 70?* Is there ever a reason to wait past 70? No. Delayed credits stop at 70, so claim no later than the month you turn 70. If you forget, you can usually get up to six months of back benefits, but don't count on it.
+
+**21.** — *Recap* Recap. From your full retirement age to 70, your benefit grows 8% a year, to about 124% at 70. Compared with claiming at 67, the break-even is around 82 or 83. And for married couples, waiting protects the surviving spouse. Waiting is powerful, but only if you can afford it and your health supports it.
+
+**22.** Your estimate at 70 is in your my Social Security account. Next: SSDI versus SSI, the difference explained.
 
 ---
 
 ## 16. SSDI vs SSI: The Difference Explained (2027 Amounts)
-**Thumbnail:** theme A · “SSDI OR SSI?”  
+**≈ 8:16 min** · **Thumbnail:** theme A · “SSDI OR SSI?” · photo: disability  
 **Tags:** ssdi vs ssi, difference between ssdi and ssi, ssi 2027, ssdi 2027, ssi asset limit, supplemental security income, social security disability insurance
 
 **Description:**
@@ -880,12 +1126,30 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *The 2027 raise* Do both get the 2027 cost-of-living raise? Yes. Both SSDI and SSI rise 3.6% in 2027. That's how the SSI maximum went from $994 to $1,029.
 
-**12.** Both programs are explained at ssa.gov, linked below. Next: Social Security work credits, and how many you need.
+**12.** — *Who each program is really for* Let's picture who each program is really for. SSDI usually fits someone who worked for many years, paid payroll taxes, and then developed a condition that stopped them from working, like a construction worker with a serious back injury. SSI usually fits someone with little or no work history, for example a person disabled since childhood, or an older adult who spent most of their life caring for family. And people with low lifetime earnings can end up with a small SSDI check topped up by SSI.
+
+**13.** — *Disabled since childhood* There's a third path many families miss. An adult who became disabled before age 22 may get childhood disability benefits on a parent's work record, once that parent starts retirement or disability benefits, or dies. This benefit is part of Social Security, not SSI, so it has no asset limit, and it often leads to Medicare. If you care for an adult child with a disability, ask about it when you claim your own benefits.
+
+**14.** — *Saving on SSI* Can you save money on SSI? Yes, but countable resources must stay under $2,000 for one person. Many people use an ABLE account, a special savings account for people whose disability started before a certain age, where savings up to a large limit don't count against SSI. It's one of the most useful tools for families.
+
+**15.** — *Marriage and SSI* Marriage changes SSI. Two people on SSI who marry get the couple rate, $1,544 a month together, which is less than two individual payments. The resource limit becomes $3,000 for the couple. And if only one spouse is on SSI, part of the other spouse's income usually counts. SSDI isn't affected by marriage in the same way, because it's based on your own work record.
+
+**16.** — *Before you apply* Before you apply for either program, get organized. Gather medical records and a list of every doctor and hospital. List the jobs you've had in the last fifteen years and what you did in each. Know your bank balances and any other assets, especially for SSI. And apply as soon as you can, because the application date affects when payments can start.
+
+**17.** — *What happens at 65* What happens as you get older? SSDI becomes a retirement benefit at full retirement age, usually with no change. SSI simply continues, because age 65 is one of the ways to qualify anyway. And people with low income can have both Medicare and Medicaid, called dual eligibility, which can cover most out-of-pocket costs.
+
+**18.** — *Debts* Can creditors take your SSI or SSDI? These benefits are generally protected from most private debt collectors. Federal debts, like back taxes or student loans, and child support can be exceptions for Social Security benefits. SSI has even stronger protection.
+
+**19.** — *Your next step* Your next step: check your work credits in your my Social Security account to see whether SSDI is possible. List your income and assets to see whether SSI is possible. Gather your medical records. And apply once, because Social Security checks both programs at the same time. Then follow up on every letter, and appeal if you're denied, because many people win on appeal.
+
+**20.** — *Which pays more?* Which pays more? For most people with a solid work history, SSDI pays more than SSI, and it has no asset limit. For people with little or no work history, SSI may be the only option. People with low SSDI can get both.
+
+**21.** Both programs are explained at ssa.gov, linked below. Next: Social Security work credits, and how many you need.
 
 ---
 
 ## 17. Social Security Work Credits Explained: How Many You Need in 2027
-**Thumbnail:** theme B · “DO YOU HAVE 40?”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “DO YOU HAVE 40?” · photo: thinking  
 **Tags:** social security work credits, how many credits for social security, 40 credits social security, quarters of coverage 2027, social security eligibility, medicare part a 40 quarters
 
 **Description:**
@@ -933,12 +1197,34 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **10.** — *Part A from a spouse* Can you get premium-free Part A through your spouse's work record? Yes. If your spouse has 40 credits, you can usually get Part A without a premium, even if you didn't work much yourself.
 
-**11.** Check your record at ssa.gov slash myaccount. Next: Medicare 101, parts A, B, C and D in plain English.
+**11.** — *Credits for disability by age* Disability credits work differently by age. Before 24, you generally need six credits earned in the three years before you became disabled. Between 24 and 31, you need credits for about half the time between age 21 and when you became disabled. From 31 on, most people need at least 20 credits in the last ten years, plus enough total credits for their age. That 'recent work' rule is why a long gap from work can make you lose disability protection.
+
+**12.** — *Survivors need fewer* Survivor benefits can require fewer credits. A worker's children and the parent caring for them can get benefits if the worker had at least six credits in the three years before death, even if they had far fewer than 40 overall. That rule protects young families when a parent dies early.
+
+**13.** — *Military and government* Does military service earn credits? Yes. Active duty since 1957 counts like regular earnings, and some service earns extra credit. But some state and local government jobs, and federal jobs under the older system, didn't pay Social Security tax, so they earned no credits.
+
+**14.** — *Household workers and gig work* Special types of work. Nannies, caregivers and other household workers earn credits only if their wages are reported. Rideshare, delivery and other app-based work counts only if you report it and pay self-employment tax on your return. Unreported cash work earns nothing toward your future benefits, even if it feels like saving money today.
+
+**15.** — *Fix a problem with your record* To fix a problem: find the year that looks wrong, collect your W-2, pay stubs or tax return for that year, and contact Social Security. After they correct it, check your record again in a few months to make sure it updated. Fixing even one missing year can raise your benefit for life.
+
+**16.** — *Credits vs. amount, again* Remember the big picture. Forty credits open the door to retirement benefits. Your 35 best years decide the size of the check. And more work, even after 62, can still raise your benefit if it replaces a lower year.
+
+**17.** — *Example: a stay-at-home parent* An example. Jenny worked eight years before raising her children, earning 32 credits. At 50 she wonders if she can get her own Social Security. She needs 40, so eight more credits, which is just two years of earning at least $7,880 a year at 2027 levels. Even a part-time job gets her there. And every year of work also replaces a zero in her 35-year average. Even with her own benefit, she may still get a spousal top-up if half her husband's is bigger.
+
+**18.** — *Immigrants and credits* If you worked in another country, the U.S. has totalization agreements with many countries. They can let you combine work periods to qualify for benefits in one or both countries, and avoid paying Social Security tax twice. Ask Social Security which agreement applies to you.
+
+**19.** — *Credits and marriage* Do your ex-spouse's credits count toward your own 40? No, credits belong to each worker. But if the marriage lasted ten years, you might get benefits on your ex's record instead.
+
+**20.** — *Buying credits* Can you buy Social Security credits? No. Unlike Part A, which some people can buy, Social Security credits only come from work with reported earnings.
+
+**21.** — *Recap* Recap. In 2027 one credit takes $1,970 of earnings, and you can earn up to four a year. You need 40 credits for retirement benefits. And your 35 best years of earnings decide how big the check is. Check your record today, because fixing a missing year is easier now than later.
+
+**22.** Check your record at ssa.gov slash myaccount. Next: Medicare 101, parts A, B, C and D in plain English.
 
 ---
 
 ## 18. Medicare 101: Parts A, B, C and D Explained in Plain English (2027)
-**Thumbnail:** theme B · “A · B · C · D”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “A · B · C · D” · photo: doctor  
 **Tags:** medicare explained, medicare parts a b c d, medicare 101, what does medicare cover, medicare for beginners, medicare 2027, original medicare vs medicare advantage
 
 **Description:**
@@ -986,12 +1272,34 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **10.** — *Key dates each year* Four dates to know every year. October 15 to December 7 is open enrollment, when anyone on Medicare can change Advantage or drug plans. January 1 the new plan year starts. And from January 1 to March 31, people already in an Advantage plan get one more chance to switch.
 
-**11.** The official Medicare guide is linked below. Next: divorced? You may be able to get Social Security on your ex's record.
+**11.** — *A hospital stay example* Here's how the parts work together in one hospital stay. Your room, nursing care and meals while admitted are Part A. The doctors who see you in the hospital bill under Part B. And the prescriptions you take home afterward are covered by Part D. That's why people with only Part A can still get big bills after a hospital visit.
+
+**12.** — *Observation status* A detail that surprises families: you can stay in a hospital bed overnight and still not be admitted. If you're under observation, you're an outpatient, so Part B applies, and it can affect whether a later nursing facility stay is covered. If you're in the hospital, ask: am I admitted, or under observation?
+
+**13.** — *Preventive care* Now the good news. Part B covers many preventive services at no cost when your doctor accepts Medicare: a Welcome to Medicare visit in your first year, a yearly wellness visit after that, many cancer screenings, flu shots and more. Use them. They're already paid for by your premium.
+
+**14.** — *Assignment* What does it mean when a doctor accepts assignment? It means they agree to Medicare's approved amount as full payment, so you only pay your deductible and 20%. Doctors who don't accept assignment can charge a bit more. Ask before your visit.
+
+**15.** — *Your first-year checklist* Your first-year checklist. Carry your Medicare card, never your Social Security card. Book your Welcome to Medicare visit. Fill a prescription early to make sure your drug plan works. And mark October on your calendar, because every year you can review and change plans during open enrollment.
+
+**16.** — *Where to get answers* Where can you get reliable answers? Medicare.gov and its Plan Finder. The official 1-800-MEDICARE phone line, open around the clock. And your state's SHIP program, with free counselors who don't sell anything. Those three sources beat any sales call.
+
+**17.** — *A first-year example* Here's an example of how it fits together. Susan turns 65. She signs up for Parts A and B during her window. She chooses Original Medicare with a Medigap Plan G, because she wants to keep her specialists anywhere, and a Part D plan that covers her three prescriptions. Her monthly costs are the Part B premium, the Medigap premium and the drug plan premium. After the $292 Part B deductible, Plan G pays nearly everything else for covered care.
+
+**18.** — *Advantage version* Now Tom. He also signs up for Parts A and B, then joins a Medicare Advantage plan that includes drug coverage and some dental. He pays his Part B premium, a low or zero plan premium, and copays when he uses care, up to the plan's yearly limit. He must use the plan's network for most care. Both paths are valid. They just trade premium against freedom and predictability.
+
+**19.** — *Switching* Can you switch paths later? Every fall, from October 15 to December 7, you can switch between Original Medicare and Advantage, or change plans. The catch is Medigap: outside your first window, insurers in most states can use health questions.
+
+**20.** — *Medicaid?* Is Medicare the same as Medicaid? No. Medicare is mainly for people 65 and older or on SSDI, whatever their income. Medicaid is for people with limited income and assets, run with the states. Some people have both.
+
+**21.** — *Recap* Recap. Part A is hospital coverage, usually premium-free. Part B is doctors and outpatient care, $209.40 a month in 2027. Part C is Medicare Advantage, a private alternative. Part D is drug coverage. And Medigap fills gaps in Original Medicare. If you remember these five lines, you understand Medicare better than most people.
+
+**22.** The official Medicare guide is linked below. Next: divorced? You may be able to get Social Security on your ex's record.
 
 ---
 
 ## 19. Divorced? You May Get Social Security From Your Ex (The 10-Year Rule)
-**Thumbnail:** theme B · “YOUR EX'S BENEFIT”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “YOUR EX'S BENEFIT” · photo: couple  
 **Tags:** divorced spouse social security, social security ex spouse benefits, 10 year marriage rule social security, divorce social security benefits, can i get my ex husband's social security, divorced survivor benefits
 
 **Description:**
@@ -1036,12 +1344,36 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Real example* An example. Maria was married for 12 years and divorced 15 years ago. She never remarried. Her own benefit at full retirement age is $850. Her ex's full benefit is $2,500, so half of it is $1,250. At her full retirement age she can get $1,250 instead of $850, without her ex ever being told.
 
-**10.** The official rules are linked below. Next: IRMAA, the income cliff that can raise your Medicare premium.
+**10.** — *Timing your claim* When should you claim as a divorced spouse? At 62, you'd get about 32.5% of your ex's full benefit, if your full retirement age is 67. At your full retirement age, the full 50%. Waiting longer than that doesn't increase a divorced spouse benefit. But your own benefit may still grow until 70, which matters for the next strategy.
+
+**11.** — *Survivor strategy after divorce* If your ex has died, a divorced survivor can sometimes take one benefit first and switch later. For example, take the divorced survivor benefit as early as 60, let your own retirement benefit grow until 70, and then switch if your own is larger. Or the reverse. Deemed filing doesn't apply to survivor benefits, which is what makes this possible.
+
+**12.** — *Married twice* What if you remarried and that marriage also ended? Once you're unmarried again, you may be able to claim on whichever former spouse's record pays more, as long as each marriage lasted ten years. Social Security will look at all eligible records.
+
+**13.** — *What your ex can't do* To be clear about what your ex can't do. They can't block your claim, because no permission is needed. They won't be notified. And their check, and their new spouse's check, don't change at all. The benefit comes from the rules, not from your ex's pocket.
+
+**14.** — *Mistakes divorced spouses make* Common mistakes. Not knowing this benefit exists at all. Finalizing a divorce a few months before the ten-year mark, when waiting could have protected this benefit. Remarrying without understanding it usually ends the divorced spouse benefit. And not asking Social Security to compare your own benefit with the one on your ex's record.
+
+**15.** — *Checklist* Your next step: check the exact dates of your marriage and divorce, get your own estimate from my Social Security, and call Social Security to ask what you could get on your ex's record. You don't need anything from your ex to ask.
+
+**16.** — *How Social Security finds the record* Many people don't have their ex's Social Security number. That's okay. Give Social Security your ex's full name as used during the marriage, their date of birth or approximate age, and if possible the names of their parents. Your marriage certificate and divorce decree help too. Social Security can usually find the record with that.
+
+**17.** — *Example with numbers* Another example. Carol was married for fourteen years and divorced at 45. She never remarried. At her full retirement age of 67, her own benefit is $1,050. Her ex's full benefit is $2,800, so half is $1,400. Carol gets her own $1,050 plus a $350 top-up, $1,400 in total. If her ex dies later, she may step up to a survivor benefit of up to 100% of what he was getting.
+
+**18.** — *New spouse* Does your ex's new spouse lose anything when you claim? No. Each spouse's benefit is calculated separately, and neither reduces the other or your ex's own check. The family maximum doesn't apply to divorced spouses.
+
+**19.** — *Ten years: count carefully* Count the ten years carefully. It runs from the wedding date to the date the divorce became final, not the date you separated. Years of separation while still legally married count. If you're close to ten years and still negotiating a divorce, it may be worth knowing exactly where that date falls.
+
+**20.** — *Who filed?* Does it matter who filed for divorce, or why? No. The rules only look at the length of the marriage, your age, and whether you're currently married.
+
+**21.** — *Recap* Recap. If you were married at least ten years, you're unmarried now, and you're both at least 62, you may get up to 50% of your ex's full benefit. Your ex isn't notified and loses nothing. And if your ex has died, survivor benefits can be up to 100%. Please share this. Many divorced people never hear about it.
+
+**22.** The official rules are linked below. Next: IRMAA, the income cliff that can raise your Medicare premium.
 
 ---
 
 ## 20. IRMAA 2027: The $112,000 Income Cliff That Raises Your Medicare Premium
-**Thumbnail:** theme C · “$1 OVER = $1,004”  
+**≈ 8:16 min** · **Thumbnail:** theme C · “$1 OVER = $1,004” · photo: doctor  
 **Tags:** irmaa 2027, medicare irmaa, irmaa brackets 2027, irmaa appeal, ssa-44, medicare premium income, irmaa life changing event
 
 **Description:**
@@ -1086,12 +1418,38 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *All 2027 brackets* For married couples filing jointly in 2027: up to $224,000, the standard $209.40 each. $224,000 to $282,000, $293.10. $282,000 to $354,000, $418.80. $354,000 to $424,000, $544.40. Then $670 below $750,000, and $711.80 above it. Each spouse on Medicare pays it.
 
-**10.** The official 2027 brackets are linked below. Next: how your Social Security benefit is actually calculated.
+**10.** — *Part D IRMAA* Don't forget Part D. If your income is above the same brackets, you pay an extra amount on top of your drug plan premium. It's paid to Medicare, usually deducted from your Social Security check, not to your plan. People in Medicare Advantage plans with drug coverage pay it too.
+
+**11.** — *A real retiree example* Here's the classic case. A single person earned $160,000 in their final working year, 2025. In 2027, Medicare uses that income, so they get a notice with a higher Part B premium. But they retired in 2026 and now live on about $70,000 a year. They file form SSA-44 for work stoppage, with proof of retirement, and Social Security can use their new, lower estimate. Their premium can drop back to the standard amount.
+
+**12.** — *What counts?* What income counts? It's your adjusted gross income from your tax return, plus tax-exempt interest. That includes wages, pensions, IRA withdrawals, taxable Social Security, capital gains and interest. Qualified Roth withdrawals don't count.
+
+**13.** — *Filing separately* If you're married but file separately and lived with your spouse during the year, IRMAA uses much harsher brackets. It's worth checking with a tax professional before choosing that filing status.
+
+**14.** — *Plan two years ahead* Because of the two-year lookback, plan two years ahead. If a big sale or Roth conversion is coming, check the brackets first. Spread conversions across years. Time capital gains when you can. And leave a small buffer below each line, because one extra dollar can trigger the whole surcharge.
+
+**15.** — *Big picture* Keep it in perspective. Most retirees never pay IRMAA and pay the standard $209.40. If you do, it's recalculated every year, and a life change can lower it. Knowing the lines lets you plan instead of being surprised.
+
+**16.** — *Example near the line* Here's why the cliff matters. A single retiree has income of $114,000, just $2,000 over the line. That costs them $1,004.40 a year in extra Part B premiums, plus the Part D surcharge. If they could have shifted $2,000 of income to another year, for example by delaying an IRA withdrawal or giving through a qualified charitable distribution, they'd have saved more than the $2,000 itself in premiums. Near the line, every dollar matters.
+
+**17.** — *The notice and what to do* Social Security usually sends an IRMAA notice late in the year for the coming year. It shows which tax year's income was used and your new amount. Check it. If the income is wrong, for example an amended return, or you had a life change, you can ask for a new decision.
+
+**18.** — *Both spouses* If you're married and both on Medicare, does each of you pay IRMAA? Yes. It's based on your joint income, and each spouse on Medicare pays the surcharge, so it doubles for the household.
+
+**19.** — *Income brackets for both* Keep these lines handy. For single filers, the first line is $112,000 and the next is $141,000. For joint filers, the first line is $224,000 and the next is $282,000. Knowing your distance from the nearest line tells you how much room you have for a withdrawal, a conversion or a sale this year.
+
+**20.** — *Home sale* Does selling your home trigger IRMAA? Only the taxable part of the gain counts. Many homeowners can exclude a large part of the gain from tax, so check with a tax professional before you assume the worst.
+
+**21.** — *Advisor help* Can an advisor help with IRMAA? Yes, especially if you're planning Roth conversions or large sales. Ask them to show the Medicare premium effect, not just the income tax effect.
+
+**22.** — *Recap* Recap. In 2027, IRMAA starts above $112,000 for single filers and $224,000 for joint filers. It uses your tax return from two years earlier. One dollar over the line triggers the full surcharge. And if your income dropped because of a life change, appeal with form SSA-44.
+
+**23.** The official 2027 brackets are linked below. Next: how your Social Security benefit is actually calculated.
 
 ---
 
 ## 21. How Your Social Security Benefit Is Calculated (The 35-Year Formula)
-**Thumbnail:** theme C · “YOUR BEST 35 YEARS”  
+**≈ 8:16 min** · **Thumbnail:** theme C · “YOUR BEST 35 YEARS” · photo: thinking  
 **Tags:** how social security is calculated, social security formula, 35 years social security, aime pia, social security bend points, increase social security benefit, social security zeros
 
 **Description:**
@@ -1136,12 +1494,36 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Last salary?* Does Social Security use your final salary, like a pension? No. It uses your highest 35 years, so a few low years near the end usually don't hurt, as long as you have 35 good years.
 
-**10.** Your full earnings record is in your my Social Security account. Next: working past 65, and the eight-month Medicare rule.
+**10.** — *A simple worked example* Let's see it in action with a simple idea instead of exact bend points. Imagine your average indexed monthly earnings are split so that the first slice is about a thousand dollars and the rest falls in the second slice. You'd get 90% of that first slice, about nine hundred dollars, plus 32% of the rest. That sum is your full benefit at full retirement age, before any reduction for claiming early or credits for waiting.
+
+**11.** — *Your age changes the result* Then your claiming age is applied. With a full retirement age of 67, claiming at 62 gives about 70% of that full benefit, and waiting to 70 gives about 124%. So two people with the same earnings can have very different checks, just because of when they claimed.
+
+**12.** — *Why different?* Why is your estimate so different from a friend who earned about the same? It could be the number of years worked, zero years, timing of high-earning years, or the age each of you plans to claim. The formula is the same for everyone, but the inputs are personal.
+
+**13.** — *Earnings above the cap* For high earners: only wages up to the cap count, $192,300 in 2027. Above that, no Social Security tax and no extra benefit. Someone who earned at the cap for most of a career and claims at full retirement age in 2027 gets the maximum of $4,188 a month.
+
+**14.** — *How to estimate yours* How to estimate yours. The most accurate number is the estimate in your my Social Security account, which uses your real record. Social Security also offers official online calculators for what-if scenarios. Update your estimate after any big change in earnings.
+
+**15.** — *Myths* Two myths to drop. It does not use your last five years or your highest salary. And having more than 40 credits doesn't raise your benefit by itself. What counts is your 35 best years of indexed earnings.
+
+**16.** — *Two careers compared* Two people earned the same salary every year they worked. Anna worked 35 years. Ben worked 28 years. Ben's 35-year average includes seven zero years, so it's about a fifth lower than Anna's, and his benefit is lower too, though not by a full fifth, because the 90% slice protects the first part of the average. If Ben works a few more years, even at lower pay, he replaces zeros and narrows the gap. This is the single most practical lesson of the formula.
+
+**17.** — *Late-career earnings* What about earnings in your sixties? Earnings after 60 aren't indexed, so they count at face value, but they still replace a lower year if they're bigger. Social Security checks your record every year and raises your benefit automatically if a new year makes it into your top 35, even if you're already collecting.
+
+**18.** — *Does it change?* Does the formula change every year? The 90%, 32% and 15% percentages have stayed the same for decades. The bend points, the dollar lines between slices, are updated every year based on national wage growth, for people turning 62 that year.
+
+**19.** — *Why your statement says 'estimate'* Why does your statement call it an estimate? It assumes you keep earning about what you earn now until you claim. Wage indexing for future years isn't final yet. And cost-of-living adjustments starting at 62 aren't known in advance. The closer you get to claiming, the more accurate it becomes.
+
+**20.** — *Early years* Do good years early in your career still help? Yes. Indexing brings old earnings up to today's wage levels, so a strong year in your thirties can still be one of your best 35.
+
+**21.** — *Recap* Recap. Social Security takes your 35 best years of indexed earnings, runs the average through the 90, 32 and 15 percent formula, and then adjusts for the age you claim. The simplest ways to raise your number: replace zero years, fix errors, and wait if you can.
+
+**22.** Your full earnings record is in your my Social Security account. Next: working past 65, and the eight-month Medicare rule.
 
 ---
 
 ## 22. Working Past 65? The 8-Month Medicare Rule You Need to Know
-**Thumbnail:** theme B · “THE 8-MONTH RULE”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “THE 8-MONTH RULE” · photo: working  
 **Tags:** working past 65 medicare, delay medicare part b, medicare special enrollment period, 8 month rule medicare, medicare and employer insurance, hsa and medicare, cms-l564
 
 **Description:**
@@ -1186,12 +1568,40 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Spouse's job* Does coverage from your spouse's job count? Yes, as long as your spouse is still working there and the plan is based on that current job. The same 20-employee rule applies.
 
-**10.** The official rules are linked below. Next: SSI in 2027, who qualifies and how much it pays.
+**10.** — *Small employer* If your employer has fewer than 20 employees, things are different. Medicare usually pays first and the job plan second. If you skip Part B, the job plan may only pay as if Medicare had paid, leaving you with big bills. In that case, sign up for Part B at 65.
+
+**11.** — *Spouse coverage* Covered by your spouse's job? That counts too, as long as your spouse is still working there and the employer has 20 or more employees. But if your spouse retired and the coverage is a retiree plan, it no longer counts for delaying Part B.
+
+**12.** — *Compare costs* Should you compare costs even if you can delay? Yes. Some people find Medicare plus a supplement is cheaper than their share of the employer premium, especially for a spouse. Compare premiums, deductibles and drug costs before deciding.
+
+**13.** — *Drug coverage while working* What about drug coverage? Your employer must tell you each year whether its drug coverage is creditable, meaning at least as good as Medicare's. If it is, you can delay Part D without a penalty. Keep those notices.
+
+**14.** — *Your retirement-day checklist* On the day you retire, use this checklist. Ask HR for form CMS-L564. File CMS-40B to enroll in Part B. Choose between Medigap and Medicare Advantage. And pick a drug plan. Do it in the first month, not the eighth.
+
+**15.** — *Example timeline* Example timeline. Your job and coverage end June 30. Apply in May for Part B to start July 1, with no gap. Your eight-month special enrollment period would run through the end of February, but there's no reason to wait that long.
+
+**16.** — *Medicare vs job plan: who pays* Let's make the payer rules crystal clear. At an employer with 20 or more employees, the job plan pays first, and Medicare, if you have it, pays second. That's why delaying Part B can make sense there. At a smaller employer, Medicare pays first, and the job plan only fills in. In that case, without Part B, you'd be missing the main payer. If you're not sure which applies, ask your benefits office to confirm in writing.
+
+**17.** — *Taking Social Security while working* If you start Social Security while still working, two things happen. If you're under full retirement age, the earnings test applies. And you're automatically enrolled in Part A, which means you must stop HSA contributions. Many people who want to keep funding an HSA wait to claim Social Security until they retire for this reason.
+
+**18.** — *Part A anyway?* Should you take premium-free Part A at 65 even if you're working? Usually yes, since it costs nothing and can help pay hospital bills as secondary coverage. The main exception is if you want to keep contributing to an HSA.
+
+**19.** — *Example: the HSA timeline* Example. You plan to retire at 67 and have an HSA. Stop contributions six months before you enroll in Medicare, because Part A can be backdated up to six months. Then enroll in Parts A and B. You can still spend the money in your HSA tax-free on medical costs, including Medicare premiums, for the rest of your life.
+
+**20.** — *Common working-past-65 mistakes* Avoid these mistakes: assuming any coverage lets you delay Part B, missing the eight-month deadline, contributing to an HSA after Medicare starts, and not keeping proof of creditable drug coverage for Part D.
+
+**21.** — *Self-employed* If you're self-employed with your own individual health plan, that usually isn't group coverage from current employment, so it doesn't let you delay Part B. Sign up at 65 to be safe.
+
+**22.** — *Union plans* Do union plans or government employer plans count? Yes, if the coverage is based on current employment, the same rules apply. Retiree coverage from those plans does not.
+
+**23.** — *Recap* Recap. At an employer with 20 or more employees, you can usually delay Part B. With fewer than 20, sign up at 65. When the job or coverage ends, you have eight months. And stop HSA contributions six months before Medicare starts.
+
+**24.** The official rules are linked below. Next: SSI in 2027, who qualifies and how much it pays.
 
 ---
 
 ## 23. SSI 2027: Who Qualifies, How Much It Pays, and the Rules That Cut Checks
-**Thumbnail:** theme B · “UP TO $1,029”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “UP TO $1,029” · photo: disability  
 **Tags:** ssi 2027, supplemental security income, ssi payment amount 2027, ssi asset limit, ssi income rules, who qualifies for ssi, ssi overpayment
 
 **Description:**
@@ -1236,12 +1646,42 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *State supplements* Is SSI the same in every state? The federal payment is. But many states add a supplement on top, and the amount and rules vary. Check with your state or Social Security.
 
-**10.** You can start an SSI application at ssa.gov. Next: how to apply for Social Security online, step by step.
+**10.** — *Living with someone* Who you live with can change your SSI. If you live with family and pay your fair share of rent and household costs, your SSI usually isn't reduced. If someone gives you free rent, it can be counted as support and reduce your payment, by up to about one third in some cases. Paying your share, even a small agreed amount, can protect your check.
+
+**11.** — *Things that don't count as income* Some things don't count as income at all: SNAP food benefits, tax refunds, most home energy assistance, and food given to you by family or friends. Knowing what doesn't count helps you avoid worrying about things that won't affect your check.
+
+**12.** — *Owning a home* Can you own a home and get SSI? Yes. The home you live in doesn't count toward the resource limit, no matter its value. A second property usually does count.
+
+**13.** — *Overpayments* If you get an overpayment letter, don't panic. Read why. If it's wrong, you can appeal. If it isn't your fault and you can't afford to repay, you can ask for a waiver. And you can ask for a small monthly repayment plan instead of a big cut. Respond before the deadline in the letter.
+
+**14.** — *Apply for SSI* To apply, call Social Security or start online. Have your ID, proof of income, bank statements and, if you're applying because of disability, your medical records. Ask about your state supplement and Medicaid at the same time.
+
+**15.** — *SSI and other help* SSI can open other doors: Medicaid in most states, easier access to SNAP food benefits, and help paying Medicare costs if you're also on Medicare. It's worth applying even if the SSI amount itself would be small.
+
+**16.** — *Example: living with family* An example. Rosa is 68, has almost no savings, and lives with her daughter. She pays her fair share of rent and household costs from her small pension, so her SSI isn't reduced for free housing. Her pension is counted after the $20 exclusion, and SSI fills the gap up to $1,029. She also qualifies for Medicaid, which helps pay her Medicare costs. Small details, like paying her share, make a real difference to her check.
+
+**17.** — *Spending down* What if you're over the $2,000 limit? You can spend down on things you need: pay bills, fix your car, buy furniture, or prepay a funeral within the rules. What you shouldn't do is give money away to qualify. Giving away resources can cause a period of ineligibility. If you're close to the limit, ask before you spend.
+
+**18.** — *Part-time job* Will a part-time job end your SSI? Not immediately. Thanks to the earned income rules, SSI goes down gradually, and Medicaid can often continue even after SSI stops, under a special rule for people who work.
+
+**19.** — *Children on SSI* For children on SSI, part of the parents' income and resources counts. At 18, the case is reviewed under adult rules, and from then on only the young adult's own income and resources count. Many families should apply again at 18 even if they were denied as a child.
+
+**20.** — *Your SSI routine* A simple monthly routine: check your bank balance on the 1st, report wages by the 10th, keep receipts for big purchases, and open every letter from Social Security right away. This routine prevents almost every overpayment.
+
+**21.** — *SSI in the family budget* Think of SSI as one part of a bigger budget. The SSI check covers basic needs up to $1,029. SNAP helps with food. Medicaid covers health costs. And local housing programs can help with rent. Applying for all of them together, with a local benefits counselor, often makes the biggest difference.
+
+**22.** — *Next year* Will SSI go up next year? SSI rises with the same cost-of-living adjustment as Social Security, announced every October.
+
+**23.** — *Living abroad* Can you get SSI if you move abroad? Generally no. SSI usually stops if you're outside the U.S. for a full calendar month or 30 days in a row.
+
+**24.** — *Recap* Recap. SSI pays up to $1,029 a month for one person in 2027 and $1,544 for a couple. Resources must stay under $2,000, or $3,000 for a couple. Report changes by the 10th of the next month. And apply even if you think the amount would be small, because SSI can unlock Medicaid and other help.
+
+**25.** You can start an SSI application at ssa.gov. Next: how to apply for Social Security online, step by step.
 
 ---
 
 ## 24. How to Apply for Social Security Retirement Online (Step by Step)
-**Thumbnail:** theme B · “APPLY ONLINE”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “APPLY ONLINE” · photo: laptop  
 **Tags:** apply for social security online, how to apply for social security, social security application, social security retirement application, when to apply for social security
 
 **Description:**
@@ -1286,12 +1726,36 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Mistakes to avoid* Three mistakes to avoid: picking the wrong start month, especially if you're waiting for full retirement age; leaving out a past marriage of 10 years or more, which could qualify you for more; and opening the application through a link in a text or email instead of typing ssa.gov yourself.
 
-**10.** You can start at ssa.gov slash apply. Next: retiring before 65, and how to cover health insurance until Medicare.
+**10.** — *Before you apply: decide your month* Before you even open the application, decide one thing: the month you want benefits to start. This is the biggest choice on the whole form, and it's permanent once payments begin, except for the narrow 12-month withdrawal option. At 62 you get the smallest check. At your full retirement age you get 100%, and the earnings limit no longer applies. At 70 you get the biggest check. Look at your estimates for each age in your account before you start, so you're choosing with real numbers and not guessing in the middle of the form.
+
+**11.** — *The month rule* Here's a detail that confuses people. Social Security pays benefits the month after they're due. So a benefit for January arrives in February. And to get a benefit for a month at 62, you must be 62 for the entire month, except if your birthday is on the 1st or 2nd. So if you turn 62 on May 15th, your first possible benefit month is June, paid in July. Plan your cash flow for that gap between your last paycheck and your first deposit.
+
+**12.** — *Questions on the application* What does the application ask? Your work and earnings this year and last year, so they can apply the earnings test. All marriages, including past ones that lasted ten years or more, because they might entitle you to more. Any children under 18 or disabled, who might qualify for benefits too. And military service, which can add credits. Answer carefully. Your answers can unlock benefits you didn't know about.
+
+**13.** — *For a spouse* Can you apply for your spouse? Each person files their own application, but you can sit together and do both in one afternoon. If a spouse can't manage their own affairs, a representative payee or someone with legal authority can help, and Social Security has a process for that.
+
+**14.** — *Avoid fake help sites* A safety warning. Applying for Social Security is always free. Some websites look official and charge filing fees, or collect your personal information. Always type ssa.gov into your browser yourself. Never apply through a link in an email, text or ad. If a site asks for a fee to apply, close it.
+
+**15.** — *After approval* After approval, read your award letter carefully. Check the monthly amount, the start month, any Medicare deductions, and your payment day. If something looks wrong, you have 60 days to ask for a reconsideration. Keep the letter in a safe place, because banks and landlords sometimes ask for proof of income.
+
+**16.** — *Missing documents* What if something is missing? Social Security will contact you by phone or letter and tell you what they need, like a birth certificate or proof of military service. Send it quickly. Delays usually come from missing documents, not from the online form itself.
+
+**17.** — *Time to finish* So how long does all this take? The form itself, about 15 to 30 minutes. A decision often takes a few weeks, sometimes longer if documents are needed. That's why applying three or four months before your chosen start month is the sweet spot.
+
+**18.** — *Example timeline* An example timeline. You want benefits starting October 2027, when you reach your full retirement age. You apply online in June. You pick October as your start month. Your award letter arrives over the summer, and your first payment, for October, arrives in November on your birthday Wednesday. Plan your budget for that first month.
+
+**19.** — *Medicare* If you're claiming Social Security at 65 or later, you can sign up for Medicare in the same application. If you're delaying Social Security past 65, apply for Medicare separately during your seven-month window.
+
+**20.** — *Living abroad* Can you apply if you live outside the United States? Often yes, online or through the U.S. embassy, though rules vary by country. Payments can also be restricted to some countries.
+
+**21.** — *Recap* Recap. Apply up to four months before you want benefits. Choose your start month carefully, because it's mostly permanent. Have your bank and work information ready. And only use ssa.gov, typed in yourself. Applying is free.
+
+**22.** You can start at ssa.gov slash apply. Next: retiring before 65, and how to cover health insurance until Medicare.
 
 ---
 
 ## 25. Retiring Before 65? 5 Ways to Cover Health Insurance Until Medicare
-**Thumbnail:** theme B · “MIND THE GAP”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “MIND THE GAP” · photo: doctor  
 **Tags:** retire before 65 health insurance, health insurance before medicare, early retirement health insurance, cobra vs aca, marketplace insurance early retirement
 
 **Description:**
@@ -1336,12 +1800,40 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *At 65* And when you reach 65? Sign up for Medicare during your seven-month window, then end your Marketplace or COBRA plan once Medicare starts, so you don't pay for both.
 
-**10.** You can compare Marketplace plans at healthcare.gov. Next: what Medicare doesn't cover.
+**10.** — *Example: retiring at 62* Let's map an example. You retire at 62. Medicare starts at 65, so you have a three-year gap. One common plan is COBRA for the first months, to keep the same doctors while you settle into retirement, then a Marketplace plan until Medicare. Another is going straight to a Marketplace plan if it's cheaper. The key is to plan all three years before your last day at work, not after.
+
+**11.** — *Income and tax credits* Marketplace tax credits depend on your estimated income for the year, mostly your modified adjusted gross income. In early retirement, you often control that number by choosing where your money comes from: savings and Roth money usually add little or nothing, while traditional IRA withdrawals and Social Security count. Planning withdrawals carefully can lower your premiums. And report income changes during the year so your credit stays accurate.
+
+**12.** — *Social Security and ACA* Does Social Security count for Marketplace income? Yes. For Marketplace purposes, all of your Social Security benefits are generally included, even the part that isn't taxed. So claiming early can reduce your tax credits.
+
+**13.** — *Medicaid in some states* If your income is very low in early retirement, you might even qualify for Medicaid in states that expanded it. For most adults under 65, expansion Medicaid looks at income, not savings. Check your state's rules before assuming you won't qualify.
+
+**14.** — *Budget the gap* Budget your gap years like a project. Monthly premiums. The deductible and the out-of-pocket maximum, which is your worst-case year. Prescription costs. And dental and vision, which most plans don't cover well. Multiply by the years until 65, and you'll know how much of your savings to set aside.
+
+**15.** — *Don't forget 65* And when 65 arrives, switch to Medicare during your seven-month window. End your Marketplace plan when Medicare starts. And remember: COBRA doesn't let you delay Part B without a penalty, so sign up on time even if COBRA is still running.
+
+**16.** — *Is it a mistake?* Is retiring before 65 a mistake? Not at all, if you plan. Many people do it successfully. The ones who struggle are usually those who didn't budget for health insurance. Run the numbers, choose your bridge, and you'll be fine.
+
+**17.** — *Example budget* An example. A couple retires together at 62. They use COBRA for 18 months to finish ongoing treatments with the same doctors, then move to a Marketplace plan with tax credits for the remaining year and a half. They keep their taxable income moderate by using savings first. When each turns 65, that person moves to Medicare, and the other stays on the Marketplace plan until their own birthday. Planning it in advance kept them covered every single month.
+
+**18.** — *Spouses of different ages* If one spouse turns 65 first, remember that Medicare is individual. There's no family coverage. The older spouse moves to Medicare, and the younger spouse needs their own coverage until they turn 65. Plan for that gap too.
+
+**19.** — *Short-term plans* What about short-term health plans? Be careful. They can exclude pre-existing conditions and have big limits. For most early retirees, a Marketplace plan is safer.
+
+**20.** — *Retiree coverage questions* If your employer offers retiree coverage, ask HR three questions before you leave. Am I eligible, based on my age and years of service? What will I pay each month? And what happens at 65, does the plan change or end when I'm eligible for Medicare? Get the answers in writing.
+
+**21.** — *HSA* Can you use your HSA in early retirement? Yes. You can spend HSA money tax-free on qualified medical costs, and even on COBRA premiums or premiums while receiving unemployment benefits.
+
+**22.** — *Your gap-year plan* Write a simple plan on one page. How many years until 65. The cost per year, using premiums plus the out-of-pocket maximum as a worst case. And which savings account will pay for it. People who write it down rarely get surprised.
+
+**23.** — *Recap* Recap. COBRA keeps your plan but often costs the most. Marketplace plans offer income-based help. A spouse's plan or retiree coverage can be the best deal if available. Part-time work can bring benefits too. And at 65, switch to Medicare on time.
+
+**24.** You can compare Marketplace plans at healthcare.gov. Next: what Medicare doesn't cover.
 
 ---
 
 ## 26. What Medicare Doesn't Cover: 7 Gaps That Surprise Retirees
-**Thumbnail:** theme B · “NOT COVERED”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “NOT COVERED” · photo: doctor  
 **Tags:** what medicare doesn't cover, medicare gaps, does medicare cover dental, does medicare cover long term care, medicare hearing aids, medicare travel abroad, medicare coverage gaps
 
 **Description:**
@@ -1391,12 +1883,36 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **11.** — *What's free* On the bright side: many preventive services, like flu shots, many cancer screenings and a yearly wellness visit, cost nothing when your doctor accepts Medicare.
 
-**12.** You can check whether any service is covered at medicare.gov. Next: four Social Security claiming strategies for married couples.
+**12.** — *Long-term care costs* Let's talk about the biggest gap a bit more. Long-term care can be very expensive. A home health aide is billed by the hour, assisted living usually costs a monthly fee, and a nursing home is the highest cost of all. Prices vary a lot by state. Many families pay out of savings at first, and some later turn to Medicaid when savings run low.
+
+**13.** — *Ways people prepare* How do people prepare? Traditional long-term care insurance, usually cheapest when bought in your 50s or early 60s. Hybrid policies that combine life insurance with care benefits. A dedicated savings fund. And knowing how Medicaid works in your state, including the look-back on gifts. Even a simple family conversation about wishes is a big step.
+
+**14.** — *Home care* Does Medicare cover care at home? It covers some part-time skilled care at home, like nursing or therapy, when you're homebound and a doctor orders it. It doesn't cover round-the-clock care or help only with daily activities like bathing.
+
+**15.** — *Dental options* For dental, compare three options. A standalone dental insurance plan with a monthly premium, often with waiting periods for major work. A dental discount plan, which isn't insurance but lowers prices. Or the dental benefit in an Advantage plan, where you should check the yearly dollar limit, because it can be low.
+
+**16.** — *Foot, chiropractic and more* A few smaller surprises. Routine foot care, like nail trimming, usually isn't covered unless you have a condition like diabetes that makes it medically necessary. Cosmetic surgery isn't covered. And chiropractic care is limited to certain spinal treatments. When in doubt, ask before the visit.
+
+**17.** — *Check before you get care* Before any non-routine care, ask whether it's covered and what you'll pay. If a provider thinks Medicare won't pay, they may ask you to sign a form called an Advance Beneficiary Notice. Read it, because it means you could owe the bill. Medicare's website also has a tool to check coverage for specific services.
+
+**18.** — *The biggest gap* Which gap matters most? For most families, long-term care, by far, because it can last years. The others matter, but they're more predictable. If you plan for one thing after this video, plan for that.
+
+**19.** — *Example: a dental surprise* An example. You need a crown on a tooth. Original Medicare pays nothing for routine dental work, so the full cost is yours unless you have dental coverage. Many retirees set aside a dental fund or buy a dental plan before they retire, while they still have a paycheck. Check waiting periods, because many dental plans won't cover major work right away.
+
+**20.** — *Glasses exception* Here's a nice exception. After cataract surgery with an implanted lens, Medicare Part B helps pay for one pair of glasses or contact lenses.
+
+**21.** — *Hearing aid options* For hearing aids, there are more options than before. Over-the-counter hearing aids are sold without a prescription for mild to moderate hearing loss, often at much lower prices. Some Advantage plans include a hearing benefit. And veterans may get hearing aids through the VA.
+
+**22.** — *Hearing tests* Is a hearing test covered? Medicare Part B can cover diagnostic hearing exams when ordered to check a medical problem, but not routine exams just for fitting hearing aids.
+
+**23.** — *Recap* Recap. Original Medicare generally doesn't cover routine dental, vision or hearing aids, long-term custodial care, or care outside the U.S. It has no yearly cap, and without Part D it doesn't cover most pharmacy drugs. Plan for each gap before you need it.
+
+**24.** You can check whether any service is covered at medicare.gov. Next: four Social Security claiming strategies for married couples.
 
 ---
 
 ## 27. Married? 4 Social Security Claiming Strategies for Couples
-**Thumbnail:** theme A · “WHO CLAIMS FIRST?”  
+**≈ 8:16 min** · **Thumbnail:** theme A · “WHO CLAIMS FIRST?” · photo: couple  
 **Tags:** social security strategies for married couples, when should married couples claim social security, spousal benefit strategy, social security couples, maximize social security married
 
 **Description:**
@@ -1442,12 +1958,40 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Age gap couples* If there's a big age gap, and the older spouse is the higher earner, waiting can matter even more. The younger spouse may live many years as a survivor, on the older spouse's bigger check.
 
-**10.** Next: four legal ways to lower the tax on your Social Security.
+**10.** — *The numbers for strategy 1* Let's put numbers on the split strategy. She has a full benefit of $1,200 and claims at 62, getting about $840. He has a full benefit of $2,800 and waits until 70, getting about $3,472. If he dies first, she steps up to his $3,472 for the rest of her life. If she dies first, he keeps his own $3,472. Either way, the bigger check survives, and it's as big as it can be.
+
+**11.** — *Couples with similar earnings* What if you both earn about the same, say $2,000 each? Then the survivor keeps one $2,000-ish check either way, and the survivor protection from delaying is smaller. In that case the decision depends more on each person's own health, savings and plans.
+
+**12.** — *Age gap* With a big age difference, timing matters even more. If the older spouse is the higher earner, waiting protects a younger spouse who might be a survivor for decades. If the younger spouse is the higher earner, there's often more flexibility.
+
+**13.** — *Health changes the plan* Health changes the plan. If the higher earner has health problems, waiting can still make sense, because it raises the survivor's check. If both spouses have serious health issues, claiming earlier often comes out ahead. Review the plan every year as things change.
+
+**14.** — *Mistakes couples make* Common couple mistakes. Deciding separately without looking at the joint picture. The higher earner claiming at 62 just by default. Forgetting about the survivor benefit. And ignoring how the timing affects taxes and Medicare premiums. A one-hour conversation with real numbers solves most of these.
+
+**15.** — *Changing course* Can you change your mind? Within 12 months of claiming, you can withdraw and repay. After full retirement age, you can suspend to earn credits. Otherwise, the decision is mostly permanent, so take your time.
+
+**16.** — *When the lower earner should claim* Let's look at the lower earner more closely. Their own benefit can start as early as 62, and if half of the higher earner's full benefit is bigger, a spousal top-up is added once the higher earner files. Because spousal benefits don't grow after full retirement age, there's no point in the lower earner waiting past that age for a spousal benefit.
+
+**17.** — *Bridging with savings* How do couples afford waiting? Often the lower earner's check covers part of the bills, savings cover the rest, and the higher earner's check keeps growing until 70. It's a planned trade: spend some savings now to lock in the biggest possible income for the second half of retirement, and for the survivor.
+
+**18.** — *Getting advice* Should you see a planner? For couples with savings to coordinate, a fee-only planner who doesn't sell products can model your options. Ask them to include taxes, Medicare premiums and survivor income in the comparison.
+
+**19.** — *Our couple checklist* Here's the couple checklist: both of your estimates at every age, who is the higher earner, an honest look at health and family history, how much savings you can use as a bridge, and a goal for the survivor's income. Fill this in together, and the right strategy usually becomes clear.
+
+**20.** — *Perfect answer?* Is there one perfect strategy? No. There's a best fit for your health, savings and family. The goal isn't to squeeze out every dollar on paper. It's to make sure both of you, and especially the survivor, are secure.
+
+**21.** — *Previous marriages* If one of you was married before for ten years or more, there may be another record to compare. Ask Social Security to check all records when you apply.
+
+**22.** — *Second marriages* A note on second marriages. Spousal benefits on a new spouse usually require one year of marriage. Remarrying usually ends benefits on an ex-spouse's record. But remarrying after 60 keeps survivor benefits. Timing a wedding can matter more than people think.
+
+**23.** — *Recap* Recap of the four strategies. The split, where the higher earner waits and the lower earner claims earlier. Both at full retirement age. Both waiting to 70. And both claiming early when health or money requires it. In every case, remember that the larger check is the one that survives.
+
+**24.** Next: four legal ways to lower the tax on your Social Security.
 
 ---
 
 ## 28. 4 Legal Ways to Lower the Tax on Your Social Security
-**Thumbnail:** theme C · “PAY LESS TAX”  
+**≈ 8:16 min** · **Thumbnail:** theme C · “PAY LESS TAX” · photo: happy  
 **Tags:** how to reduce taxes on social security, avoid tax on social security, social security tax strategies, roth ira social security, qualified charitable distribution, combined income
 
 **Description:**
@@ -1492,12 +2036,40 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Changing withholding* If you've set up withholding with Form W-4V, can you change it? Yes. You can change or stop it at any time by filing a new form.
 
-**10.** Next: how to set up your my Social Security account in about 10 minutes.
+**10.** — *Strategy 4 in numbers* Here's how strategy four can look. A couple retires at 64 and plans to claim Social Security at 67. In the years between, their income is low, so they convert part of their traditional IRA to a Roth each year, paying tax at a lower bracket. Later, their required withdrawals are smaller, and their Roth withdrawals don't count toward combined income, so less of their Social Security is taxed.
+
+**11.** — *Required withdrawals* Required minimum distributions can push combined income up later. For many people they start at 73, and they can be large if your IRA has grown. Taking some IRA money earlier, before Social Security starts, can smooth your income over the years and reduce the tax on your benefits later.
+
+**12.** — *Moving states* Does moving help? It can lower state taxes, since most states don't tax Social Security. But the federal rules are the same everywhere.
+
+**13.** — *Investments that help* A surprise for many: tax-exempt municipal bond interest still counts in combined income for this test. Tax-managed funds that produce fewer taxable gains can help. And money in a health savings account can be used tax-free for medical costs without raising combined income.
+
+**14.** — *Don't make these mistakes* Avoid these mistakes: converting too much in one year and jumping brackets, ignoring Medicare's IRMAA lines, taking a big withdrawal to give gifts, and doing any of this without a written plan. A tax professional can model several years at once.
+
+**15.** — *Summary* To sum up the four ways: use Roth money for big expenses, give to charity with qualified charitable distributions after 70 and a half, smooth your withdrawals across years, and consider Roth conversions before you claim Social Security. Legal, simple, and powerful when combined.
+
+**16.** — *QCD example* A QCD example. A 72-year-old gives $5,000 a year to her church. Instead of withdrawing the money, paying tax and then writing a check, she has her IRA send $5,000 directly to the church. That $5,000 isn't in her income, so her combined income is $5,000 lower, which can reduce how much of her Social Security is taxed. It also counts toward her required withdrawal once those begin.
+
+**17.** — *Timing capital gains* Selling investments with big gains raises combined income for that year. Spreading sales across years, and using losses to offset gains, can keep income steadier. If you plan to sell a large position, look at how it affects both your Social Security tax and Medicare premiums first.
+
+**18.** — *Stop working?* Should you stop working to avoid tax on benefits? Usually not. Even if more of your benefit becomes taxable, you still keep most of your extra earnings. Don't turn down income just to avoid a tax on part of it.
+
+**19.** — *Year-end tax check* A simple year-end tax check every November: estimate this year's combined income, see how much room you have under the thresholds, adjust IRA withdrawals or Roth conversions, and make any charitable distributions before December 31.
+
+**20.** — *Withholding still matters* Even with these strategies, you may still owe some tax. Use Form W-4V to withhold 7, 10, 12 or 22 percent of your benefit, or make quarterly estimated payments. The goal is simple: no surprise bill in April.
+
+**21.** — *Couples* Do these work for married couples? Yes. Use the joint thresholds, $32,000 and $44,000, and plan withdrawals for the household.
+
+**22.** — *A full example* Let's tie it together. A single retiree takes $20,000 from an IRA and gets $24,000 in Social Security. Combined income is $32,000, and about $3,500 of benefits is taxable. If instead they take $10,000 from the IRA and $10,000 from a Roth, combined income drops to $22,000, below $25,000, and none of their Social Security is taxable.
+
+**23.** — *Recap* Recap. Use Roth money for big expenses. Give to charity through qualified charitable distributions after 70 and a half. Smooth your withdrawals across years. And consider Roth conversions before claiming. Combined, these can keep thousands of dollars of your benefits tax-free over a retirement.
+
+**24.** Next: how to set up your my Social Security account in about 10 minutes.
 
 ---
 
 ## 29. my Social Security Account: Set It Up in 10 Minutes (And What to Check)
-**Thumbnail:** theme B · “SET IT UP TODAY”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “SET IT UP TODAY” · photo: laptop  
 **Tags:** my social security account, create my social security account, ssa.gov my account, login.gov social security, social security statement, social security benefit estimate
 
 **Description:**
@@ -1541,12 +2113,42 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *Fraud protection* Can someone else open an account in your name? Yes, that's a real fraud risk. Creating your own account first, with strong security, makes it much harder for anyone else to do it.
 
-**10.** Create yours at ssa.gov slash myaccount. Next: Social Security scams, and five red flags to spot right away.
+**10.** — *Reading your earnings record* When you open your earnings record, you'll see two columns for each year: earnings taxed for Social Security and earnings taxed for Medicare. The Medicare number can be higher, because there's no cap on Medicare tax. Focus on the Social Security column. Look for zeros or very low numbers in years you know you worked, and compare with your old W-2s or tax returns.
+
+**11.** — *Your estimate page* Your estimate page shows a benefit for each age from 62 to 70. It assumes you keep earning about what you earn now until you claim. If you plan to stop working soon, your actual benefit may be a bit lower than the estimate. Look at it again after any big change in your work.
+
+**12.** — *Spouse's numbers* Can you see your spouse's estimate in your account? No. Each person has their own account. Sit together and have each of you sign in to compare.
+
+**13.** — *Security settings* Use a long, unique password that you don't use anywhere else, ideally saved in a password manager. Keep two-step verification on. And read any email or text alert about changes to your account. If you didn't make the change, act right away by calling Social Security.
+
+**14.** — *If your identity is stolen* If your identity is stolen: call Social Security, report it at IdentityTheft.gov, freeze your credit with the three credit bureaus, and you can ask Social Security to block electronic access to your record so no one can make changes online.
+
+**15.** — *Five-minute yearly routine* Set a five-minute routine every January. Check that last year's earnings were posted correctly. Download your SSA-1099 for taxes if you get benefits. And read your COLA notice. Five minutes a year keeps your record accurate for life.
+
+**16.** — *Step by step: creating the account* Let's go step by step. One: type ssa.gov slash myaccount into your browser. Two: choose create an account and sign up with Login.gov, using your email and a strong password. Three: verify your identity, usually by taking photos of your driver's license or state ID and a selfie, or by visiting a post office. Four: link your Social Security record by answering a few questions. If any step fails, you can usually try another verification method.
+
+**17.** — *Who can't sign up online* Some people can't finish online. If your credit is frozen, verification may fail until you temporarily lift it. If you don't have a photo ID, in-person verification may be needed. And if someone blocked electronic access to your record, contact Social Security to remove the block.
+
+**18.** — *Already on benefits* If you already get benefits, the account is even more useful. You can get benefit letters, change your address and direct deposit, download tax forms, and see your payment history without waiting on hold.
+
+**19.** — *Use it to plan* Use your account to plan: compare your estimates at 62, full age and 70, check your earnings every year, and share the numbers with your spouse or a planner. It turns every video on this channel from general advice into your own personal numbers.
+
+**20.** — *What the statement shows* Your account also shows things people overlook. An estimate of your disability benefit if you couldn't work. What your spouse and children could get as survivors. And whether you've earned enough credits for Medicare. It's a quick insurance check-up for your whole family.
+
+**21.** — *How often?* How often should you sign in? At least once a year, after your earnings for the previous year are posted, and anytime you get a letter or plan a big decision.
+
+**22.** — *Safety* Is your information safe in the account? It's protected by identity verification and two-step sign-in. Your part is a strong password and never sharing codes. That combination makes it very hard for anyone else to get in.
+
+**23.** — *Help for a parent* Helping a parent? Sit with them while they create and use their own account. Don't take over their password, because it's their identity. If a parent can no longer manage their benefits, ask Social Security about becoming a representative payee.
+
+**24.** — *Recap* Recap. Create your account at ssa.gov slash myaccount, typed in yourself. Check your estimates from 62 to 70. Review your earnings record every year. And keep two-step verification on. It's the single most useful ten minutes you can spend on your retirement.
+
+**25.** Create yours at ssa.gov slash myaccount. Next: Social Security scams, and five red flags to spot right away.
 
 ---
 
 ## 30. Social Security Scams: 5 Red Flags to Spot Right Away
-**Thumbnail:** theme B · “HANG UP IF…”  
+**≈ 8:16 min** · **Thumbnail:** theme B · “HANG UP IF…” · photo: scam  
 **Tags:** social security scam, social security scam calls, ssa scam, how to spot a scam, senior scams, report social security scam, social security impersonation
 
 **Description:**
@@ -1591,4 +2193,32 @@ Educational content only, not financial, legal, tax or medical advice. Narration
 
 **9.** — *What the real Social Security does* To be fair, the real Social Security may call you, usually if you already have business with them, like an application. But they will never threaten you, never demand immediate payment, and never ask for gift cards, crypto, or a sign-in code.
 
-**10.** That completes our first series. If you're new here, start with video one: 62 versus 67 versus 70, the real math. Subscribe to Benefit Math for clear, accurate answers every week.
+**10.** — *A scam call, step by step* Here's how a typical scam call goes. A recorded voice says your Social Security number has been suspended because of suspicious activity. It tells you to press 1. A friendly but urgent officer explains you'll be arrested unless you fix it today. Then they ask you to buy gift cards or send money to protect your account. Every step is designed to scare you into acting before you think.
+
+**11.** — *Text and email scams* Scams also come by text and email. A message says your benefits will stop unless you click a link, which goes to a fake sign-in page that steals your password. Or there's an attachment claiming to be your statement. Don't click. Type ssa.gov into your browser yourself and sign in there.
+
+**12.** — *Fake letters* Some scammers mail letters that look official. Don't call the number in a suspicious letter. Look up Social Security's official number at ssa.gov and call that instead, and ask whether the letter is real.
+
+**13.** — *Romance and 'benefits bonus' scams* Watch for other versions too. Offers of an extra benefit or bonus if you pay a fee. Online romances where the new friend asks for your account or bank details. And so-called helpers who charge for things Social Security does for free. No real benefit ever requires an upfront payment.
+
+**14.** — *Protect a parent* To protect a parent or grandparent: talk through these red flags together, agree on a simple family rule that any money request gets checked with you first, turn on bank alerts, and even put a note by the phone that says: Social Security never asks for gift cards.
+
+**15.** — *If money was lost* If money was already lost, act fast. Call your bank immediately. If you paid with gift cards, call the card company right away, as some funds can be frozen. Then report the scam at oig.ssa.gov and to the Federal Trade Commission. Quick action improves the chance of stopping the money.
+
+**16.** — *Real Social Security contacts* Here's how to reach the real Social Security, safely. Type ssa.gov into your browser yourself. Use the phone number listed on that website, not a number from a text, email or caller ID. And find your local office through the same website. If anyone pressures you to stay on the line instead of calling back, that pressure is the red flag.
+
+**17.** — *Gave your number?* What if you already gave your number to a scammer? Act now. Freeze your credit with the three credit bureaus, report it at IdentityTheft.gov, consider blocking electronic access to your Social Security record, and watch your bank and credit statements closely.
+
+**18.** — *Scam-proof habits* Five habits that stop almost every scam. Let unknown calls go to voicemail. Never click links in unexpected texts. Hang up and call back using a number you look up yourself. Talk to family before paying anyone who contacted you. And never, ever pay with gift cards.
+
+**19.** — *Scams that target Medicare* Scammers target Medicare too. Calls offering free braces, genetic tests or equipment, or claiming your Medicare card is expiring and needs your number to renew. Medicare cards don't expire that way. Protect your Medicare number like a credit card, and check your Medicare statements for services you never received.
+
+**20.** — *Check a call* Who can you call to check a suspicious Medicare call? Use 1-800-MEDICARE, or your state's Senior Medicare Patrol, which helps people spot and report Medicare fraud for free.
+
+**21.** — *Real stories* Scammers use three emotions: fear, like a threat of arrest; hope, like a promise of a bonus payment; and trust, by claiming to be from Social Security. Smart, careful people get caught every day because these calls are designed by professionals. There's no shame in it. The shame belongs to the scammer. If it happens, report it and tell your family, so it doesn't happen to them.
+
+**22.** — *Texts* Does Social Security send texts? Sometimes, if you signed up, but those messages won't ask for money, payments or sign-in codes, and won't threaten you. When in doubt, ignore the link and sign in at ssa.gov yourself.
+
+**23.** — *Recap* Recap of the five red flags. Threats of arrest or a suspended number. Payment by gift card, crypto or wire. Requests for sign-in codes or your full number. Fake badges, letters and caller ID. And pressure to act now and keep it secret. Any one of these means hang up.
+
+**24.** That completes our first series. If you're new here, start with video one: 62 versus 67 versus 70, the real math. Subscribe to Benefit Math for clear, accurate answers every week.

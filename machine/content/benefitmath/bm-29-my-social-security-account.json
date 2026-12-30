@@ -201,6 +201,322 @@
    "chapter": "Fraud protection"
   },
   {
+   "type": "cards",
+   "chapter": "Reading your earnings record",
+   "label": "HOW TO READ YOUR RECORD",
+   "cards": [
+    {
+     "label": "TAXED SS EARNINGS",
+     "value": "Counts for benefits",
+     "color": "accent"
+    },
+    {
+     "label": "MEDICARE EARNINGS",
+     "value": "Can be higher",
+     "color": "accent2"
+    },
+    {
+     "label": "ZERO YEARS",
+     "value": "Check them",
+     "color": "alert"
+    }
+   ],
+   "vo": "When you open your earnings record, you'll see two columns for each year: earnings taxed for Social Security and earnings taxed for Medicare. The Medicare number can be higher, because there's no cap on Medicare tax. Focus on the Social Security column. Look for zeros or very low numbers in years you know you worked, and compare with your old W-2s or tax returns."
+  },
+  {
+   "type": "cards",
+   "chapter": "Your estimate page",
+   "label": "YOUR ESTIMATE PAGE",
+   "cards": [
+    {
+     "label": "AGES 62 TO 70",
+     "value": "One number per age",
+     "color": "accent"
+    },
+    {
+     "label": "ASSUMES",
+     "value": "You keep earning",
+     "color": "accent2"
+    },
+    {
+     "label": "UPDATE",
+     "value": "After big changes",
+     "color": "alert"
+    }
+   ],
+   "vo": "Your estimate page shows a benefit for each age from 62 to 70. It assumes you keep earning about what you earn now until you claim. If you plan to stop working soon, your actual benefit may be a bit lower than the estimate. Look at it again after any big change in your work."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I see my spouse's numbers?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only in their own account.",
+    "color": "accent"
+   },
+   "vo": "Can you see your spouse's estimate in your account? No. Each person has their own account. Sit together and have each of you sign in to compare.",
+   "chapter": "Spouse's numbers"
+  },
+  {
+   "type": "cards",
+   "chapter": "Security settings",
+   "label": "STRONG SECURITY",
+   "cards": [
+    {
+     "label": "PASSWORD",
+     "value": "Long and unique",
+     "color": "accent"
+    },
+    {
+     "label": "TWO-STEP",
+     "value": "Keep it on",
+     "color": "accent2"
+    },
+    {
+     "label": "ALERTS",
+     "value": "Read them",
+     "color": "alert"
+    }
+   ],
+   "vo": "Use a long, unique password that you don't use anywhere else, ideally saved in a password manager. Keep two-step verification on. And read any email or text alert about changes to your account. If you didn't make the change, act right away by calling Social Security."
+  },
+  {
+   "type": "checklist",
+   "chapter": "If your identity is stolen",
+   "title": "IDENTITY STOLEN?",
+   "items": [
+    {
+     "text": "Call Social Security"
+    },
+    {
+     "text": "Report at IdentityTheft.gov"
+    },
+    {
+     "text": "Freeze your credit"
+    },
+    {
+     "text": "Block electronic access if needed"
+    }
+   ],
+   "vo": "If your identity is stolen: call Social Security, report it at IdentityTheft.gov, freeze your credit with the three credit bureaus, and you can ask Social Security to block electronic access to your record so no one can make changes online."
+  },
+  {
+   "type": "cards",
+   "chapter": "Five-minute yearly routine",
+   "label": "EVERY JANUARY",
+   "cards": [
+    {
+     "label": "CHECK",
+     "value": "Last year's earnings posted",
+     "color": "accent"
+    },
+    {
+     "label": "SAVE",
+     "value": "Your SSA-1099",
+     "color": "accent2"
+    },
+    {
+     "label": "READ",
+     "value": "Your COLA notice",
+     "color": "alert"
+    }
+   ],
+   "vo": "Set a five-minute routine every January. Check that last year's earnings were posted correctly. Download your SSA-1099 for taxes if you get benefits. And read your COLA notice. Five minutes a year keeps your record accurate for life."
+  },
+  {
+   "type": "cards",
+   "chapter": "Step by step: creating the account",
+   "label": "STEP BY STEP",
+   "cards": [
+    {
+     "label": "1",
+     "value": "Type ssa.gov/myaccount",
+     "color": "accent"
+    },
+    {
+     "label": "2",
+     "value": "Create a Login.gov account",
+     "color": "accent2"
+    },
+    {
+     "label": "3",
+     "value": "Verify with photo ID",
+     "color": "alert"
+    },
+    {
+     "label": "4",
+     "value": "Link your record",
+     "color": "accent"
+    }
+   ],
+   "vo": "Let's go step by step. One: type ssa.gov slash myaccount into your browser. Two: choose create an account and sign up with Login.gov, using your email and a strong password. Three: verify your identity, usually by taking photos of your driver's license or state ID and a selfie, or by visiting a post office. Four: link your Social Security record by answering a few questions. If any step fails, you can usually try another verification method."
+  },
+  {
+   "type": "cards",
+   "chapter": "Who can't sign up online",
+   "label": "CAN'T SIGN UP ONLINE?",
+   "cards": [
+    {
+     "label": "FROZEN CREDIT",
+     "value": "May need to lift temporarily",
+     "color": "accent"
+    },
+    {
+     "label": "NO PHOTO ID",
+     "value": "Try in person",
+     "color": "accent2"
+    },
+    {
+     "label": "BLOCKED ACCESS",
+     "value": "Contact Social Security",
+     "color": "alert"
+    }
+   ],
+   "vo": "Some people can't finish online. If your credit is frozen, verification may fail until you temporarily lift it. If you don't have a photo ID, in-person verification may be needed. And if someone blocked electronic access to your record, contact Social Security to remove the block."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I already get benefits?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The account is even more useful.",
+    "color": "accent"
+   },
+   "vo": "If you already get benefits, the account is even more useful. You can get benefit letters, change your address and direct deposit, download tax forms, and see your payment history without waiting on hold.",
+   "chapter": "Already on benefits"
+  },
+  {
+   "type": "cards",
+   "chapter": "Use it to plan",
+   "label": "PLAN WITH YOUR ACCOUNT",
+   "cards": [
+    {
+     "label": "COMPARE AGES",
+     "value": "62 vs full age vs 70",
+     "color": "accent"
+    },
+    {
+     "label": "CHECK RECORD",
+     "value": "Every year",
+     "color": "accent2"
+    },
+    {
+     "label": "SHARE",
+     "value": "With your spouse or planner",
+     "color": "alert"
+    }
+   ],
+   "vo": "Use your account to plan: compare your estimates at 62, full age and 70, check your earnings every year, and share the numbers with your spouse or a planner. It turns every video on this channel from general advice into your own personal numbers."
+  },
+  {
+   "type": "cards",
+   "chapter": "What the statement shows",
+   "label": "YOUR STATEMENT ALSO SHOWS",
+   "cards": [
+    {
+     "label": "DISABILITY",
+     "value": "Your SSDI estimate",
+     "color": "accent"
+    },
+    {
+     "label": "SURVIVORS",
+     "value": "What your family could get",
+     "color": "accent2"
+    },
+    {
+     "label": "MEDICARE",
+     "value": "Whether you qualify",
+     "color": "alert"
+    }
+   ],
+   "vo": "Your account also shows things people overlook. An estimate of your disability benefit if you couldn't work. What your spouse and children could get as survivors. And whether you've earned enough credits for Medicare. It's a quick insurance check-up for your whole family."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "How often should I sign in?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "At least once a year.",
+    "color": "accent"
+   },
+   "vo": "How often should you sign in? At least once a year, after your earnings for the previous year are posted, and anytime you get a letter or plan a big decision.",
+   "chapter": "How often?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is my information safe there?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It's protected, and you add a layer.",
+    "color": "accent"
+   },
+   "vo": "Is your information safe in the account? It's protected by identity verification and two-step sign-in. Your part is a strong password and never sharing codes. That combination makes it very hard for anyone else to get in.",
+   "chapter": "Safety"
+  },
+  {
+   "type": "cards",
+   "chapter": "Help for a parent",
+   "label": "HELPING A PARENT",
+   "cards": [
+    {
+     "label": "SIT TOGETHER",
+     "value": "They sign in themselves",
+     "color": "accent"
+    },
+    {
+     "label": "DON'T SHARE",
+     "value": "Their password with you",
+     "color": "accent2"
+    },
+    {
+     "label": "REP PAYEE",
+     "value": "If they can't manage",
+     "color": "alert"
+    }
+   ],
+   "vo": "Helping a parent? Sit with them while they create and use their own account. Don't take over their password, because it's their identity. If a parent can no longer manage their benefits, ask Social Security about becoming a representative payee."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Create it at ssa.gov/myaccount"
+    },
+    {
+     "text": "Check estimates 62 to 70"
+    },
+    {
+     "text": "Check your earnings record"
+    },
+    {
+     "text": "Keep two-step on"
+    }
+   ],
+   "vo": "Recap. Create your account at ssa.gov slash myaccount, typed in yourself. Check your estimates from 62 to 70. Review your earnings record every year. And keep two-step verification on. It's the single most useful ten minutes you can spend on your retirement."
+  },
+  {
    "type": "outro",
    "kicker": "CREATE YOURS",
    "domain": "ssa.gov/myaccount",
@@ -236,6 +552,48 @@
   {
    "value": "1099",
    "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1099",
+   "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
    "kind": "derived",
    "note": ""
   }
@@ -274,6 +632,7 @@
   "line": "to see your real numbers",
   "strip": 0,
   "note": "Free at ssa.gov/myaccount",
-  "template": "BM"
+  "template": "BM",
+  "photo": "laptop"
  }
 }

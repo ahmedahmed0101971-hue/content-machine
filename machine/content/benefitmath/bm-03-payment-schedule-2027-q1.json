@@ -299,6 +299,190 @@
    "chapter": "Two in one month?"
   },
   {
+   "type": "cards",
+   "chapter": "Find your exact day",
+   "label": "EXAMPLES",
+   "cards": [
+    {
+     "label": "BORN MARCH 4",
+     "value": "2nd Wednesday · Jan 13",
+     "color": "accent"
+    },
+    {
+     "label": "BORN JULY 15",
+     "value": "3rd Wednesday · Jan 20",
+     "color": "accent2"
+    },
+    {
+     "label": "BORN OCT 28",
+     "value": "4th Wednesday · Jan 27",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's do a few examples so you can find yourself. If you were born on March 4th, you're in the 1st to 10th group, so you're paid on the second Wednesday: January 13. Born on July 15th? You're in the 11th to 20th group, the third Wednesday: January 20. Born October 28th? The fourth Wednesday: January 27. Only the day of the month matters, not the month or the year you were born."
+  },
+  {
+   "type": "cards",
+   "chapter": "Why some people are paid on the 3rd",
+   "label": "THE 3RD OF THE MONTH",
+   "cards": [
+    {
+     "label": "BEFORE MAY 1997",
+     "value": "Paid on the 3rd",
+     "color": "accent"
+    },
+    {
+     "label": "SSI + SOCIAL SECURITY",
+     "value": "Social Security on the 3rd",
+     "color": "accent2"
+    },
+    {
+     "label": "SOME OTHERS",
+     "value": "e.g. living abroad",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why are some people always paid on the 3rd? Before June 1997, everyone got Social Security on the 3rd of the month. When the Wednesday schedule started, people already getting benefits kept the 3rd. That's why the pre-May-1997 group still has it. People who get both SSI and Social Security are also paid on the 3rd, and so are some people who live outside the United States. If your date doesn't match the birthday rule, one of these is probably why."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Direct deposit timing",
+   "title": "MONEY NOT IN YOUR ACCOUNT YET?",
+   "items": [
+    {
+     "text": "Banks post at different times"
+    },
+    {
+     "text": "Some credit unions post early"
+    },
+    {
+     "text": "Check after midday"
+    },
+    {
+     "text": "Weekend? Next business day"
+    }
+   ],
+   "vo": "Another common worry: it's payment day and the money isn't there at 6 a.m. Social Security sends payments to banks for the scheduled day, but each bank posts deposits on its own timing. Some post at midnight, some later in the morning, and some credit unions even post a day early. Wait until the afternoon before you worry. If a full business day passes, then contact your bank first, and then Social Security."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I change my payment date?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually no. It's set by the rules.",
+    "color": "accent"
+   },
+   "vo": "Can you ask to change your payment date to match your rent? Usually not. The date is set by your birthday or by when you started benefits. What you can do is set up automatic bill payments a few days after your usual date, so you never get caught short.",
+   "chapter": "Change my date?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Rest of 2027 at a glance",
+   "label": "OTHER 2027 MONTHS · WHAT TO WATCH",
+   "cards": [
+    {
+     "label": "MAY SSI",
+     "value": "Paid early on April 30",
+     "color": "accent"
+    },
+    {
+     "label": "AUGUST SSI",
+     "value": "Paid early on July 30",
+     "color": "accent2"
+    },
+    {
+     "label": "BIRTHDAY GROUPS",
+     "value": "Always on Wednesdays",
+     "color": "alert"
+    }
+   ],
+   "vo": "A quick look at the rest of 2027. In two months, the SSI payment moves earlier because the 1st falls on a weekend: the May payment arrives on Friday, April 30, and the August payment on Friday, July 30. Those months will look like you got two payments, and then none. The birthday groups keep their Wednesdays all year, and we'll post the next quarter's dates before April."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Protect your payment",
+   "title": "PROTECT YOUR PAYMENT",
+   "items": [
+    {
+     "text": "Never give out your bank login"
+    },
+    {
+     "text": "Change bank info only at ssa.gov"
+    },
+    {
+     "text": "Turn on bank alerts"
+    },
+    {
+     "text": "Report a missing payment fast"
+    }
+   ],
+   "vo": "Finally, protect your payment. Scammers try to redirect benefits by changing bank details. Never give anyone your bank login or a sign-in code. Only change direct deposit through your my Social Security account or by calling Social Security directly. Turn on deposit alerts with your bank so you know the minute money arrives. And if a payment is missing, report it quickly. The sooner you report it, the faster it can be traced."
+  },
+  {
+   "type": "cards",
+   "chapter": "If you get a paper check",
+   "label": "STILL GET A PAPER CHECK?",
+   "cards": [
+    {
+     "label": "SLOWER",
+     "value": "Mail can take days",
+     "color": "accent"
+    },
+    {
+     "label": "RISK",
+     "value": "Theft and loss",
+     "color": "accent2"
+    },
+    {
+     "label": "SWITCH",
+     "value": "Direct deposit or card",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you still get a paper check, consider switching. Mail can take days, checks can be stolen or lost, and the government is moving away from paper payments. Direct deposit or a Direct Express card puts the money in your hands on the payment day. You can switch through your my Social Security account or by calling."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Why did I get paid on a Tuesday?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Holiday rule: the day before.",
+    "color": "accent"
+   },
+   "vo": "Why might you get paid on a Tuesday or a Friday? When your normal payment day falls on a federal holiday, the payment moves to the business day before. It's the same money, just early. The next month goes back to normal.",
+   "chapter": "Odd day?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Birthday 1st–10th: 2nd Wednesday"
+    },
+    {
+     "text": "11th–20th: 3rd Wednesday"
+    },
+    {
+     "text": "21st–31st: 4th Wednesday"
+    },
+    {
+     "text": "SSI: the 1st"
+    }
+   ],
+   "vo": "Quick recap. Birthday from the 1st to the 10th, second Wednesday. The 11th to the 20th, third Wednesday. The 21st to the 31st, fourth Wednesday. SSI arrives on the 1st, and early when the 1st is a weekend or holiday. Save this video, and check back each quarter for the new dates."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL 2027 SCHEDULE",
    "domain": "ssa.gov",
@@ -395,6 +579,42 @@
    "value": "65",
    "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
    "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1997",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "13",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "28",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "literal",
    "note": ""
   }
  ],

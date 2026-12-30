@@ -123,6 +123,15 @@ def workdir(pid: str) -> Path:
     return d
 
 
+def stretch_timeline(speech: list[float], min_long: float, max_pause: float = 3.5):
+    """Long videos must pass 8:00 for mid-roll ads: add short natural pauses between scenes (at most max_pause each)."""
+    tl = build_timeline(speech)
+    if tl[-1].end >= min_long:
+        return tl
+    extra = min(max_pause, (min_long - tl[-1].end) / len(speech) + 0.05)
+    return build_timeline([x + extra for x in speech])
+
+
 def render_package(p: dict, with_voice: bool = True, progress=None) -> dict:
     s = config.load_settings()
     pkg = p["data"]
@@ -139,6 +148,11 @@ def render_package(p: dict, with_voice: bool = True, progress=None) -> dict:
         speech = [estimate_speech(sc["vo"], float(ch["voice"].get("rate", 1.0))) for sc in pkg["scenes"]]
         clips = [audio.placeholder_speech(x) for x in speech]
     tl = build_timeline(speech)
+    min_long = float(ch.get("min_long_seconds", 0) or 0)
+    if pkg["format"] == "long" and min_long:
+        tl = stretch_timeline(speech, min_long)
+        if tl[-1].end < min_long:
+            events.warn(f"«{pkg['youtube']['title'][:60]}» مدته {tl[-1].end / 60:.1f} دقيقة، أقل من {min_long / 60:.1f}")
     r = VideoRenderer(pkg, ch["theme"], tl)
     silent = wd / "video_silent.mp4"
     r.render(str(silent), progress=progress)

@@ -225,6 +225,232 @@
    "chapter": "Part A from a spouse"
   },
   {
+   "type": "cards",
+   "chapter": "Credits for disability by age",
+   "label": "DISABILITY · CREDITS NEEDED",
+   "cards": [
+    {
+     "label": "BEFORE 24",
+     "value": "6 credits in the last 3 years",
+     "color": "accent"
+    },
+    {
+     "label": "AGE 24–30",
+     "value": "Half the time since 21",
+     "color": "accent2"
+    },
+    {
+     "label": "31 AND OLDER",
+     "value": "Usually 20 in the last 10 years",
+     "color": "alert"
+    }
+   ],
+   "vo": "Disability credits work differently by age. Before 24, you generally need six credits earned in the three years before you became disabled. Between 24 and 31, you need credits for about half the time between age 21 and when you became disabled. From 31 on, most people need at least 20 credits in the last ten years, plus enough total credits for their age. That 'recent work' rule is why a long gap from work can make you lose disability protection."
+  },
+  {
+   "type": "cards",
+   "chapter": "Survivors need fewer",
+   "label": "SURVIVOR BENEFITS · CREDITS",
+   "cards": [
+    {
+     "label": "FOR SURVIVORS",
+     "value": "Fewer credits needed",
+     "color": "accent"
+    },
+    {
+     "label": "SPECIAL RULE",
+     "value": "6 credits in last 3 years",
+     "color": "accent2"
+    },
+    {
+     "label": "PROTECTS",
+     "value": "Young families",
+     "color": "alert"
+    }
+   ],
+   "vo": "Survivor benefits can require fewer credits. A worker's children and the parent caring for them can get benefits if the worker had at least six credits in the three years before death, even if they had far fewer than 40 overall. That rule protects young families when a parent dies early."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do military service and government jobs count?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Military: yes. Some government jobs: no.",
+    "color": "accent"
+   },
+   "vo": "Does military service earn credits? Yes. Active duty since 1957 counts like regular earnings, and some service earns extra credit. But some state and local government jobs, and federal jobs under the older system, didn't pay Social Security tax, so they earned no credits.",
+   "chapter": "Military and government"
+  },
+  {
+   "type": "cards",
+   "chapter": "Household workers and gig work",
+   "label": "SPECIAL TYPES OF WORK",
+   "cards": [
+    {
+     "label": "HOUSEHOLD WORKERS",
+     "value": "Count if employer reports",
+     "color": "accent"
+    },
+    {
+     "label": "GIG / APP WORK",
+     "value": "Count if you file SE tax",
+     "color": "accent2"
+    },
+    {
+     "label": "CASH JOBS",
+     "value": "Only if reported",
+     "color": "alert"
+    }
+   ],
+   "vo": "Special types of work. Nannies, caregivers and other household workers earn credits only if their wages are reported. Rideshare, delivery and other app-based work counts only if you report it and pay self-employment tax on your return. Unreported cash work earns nothing toward your future benefits, even if it feels like saving money today."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Fix a problem with your record",
+   "title": "FIX YOUR RECORD",
+   "items": [
+    {
+     "text": "Find the year that looks wrong"
+    },
+    {
+     "text": "Collect W-2, pay stubs or tax return"
+    },
+    {
+     "text": "Call or visit Social Security"
+    },
+    {
+     "text": "Check it updated"
+    }
+   ],
+   "vo": "To fix a problem: find the year that looks wrong, collect your W-2, pay stubs or tax return for that year, and contact Social Security. After they correct it, check your record again in a few months to make sure it updated. Fixing even one missing year can raise your benefit for life."
+  },
+  {
+   "type": "cards",
+   "chapter": "Credits vs. amount, again",
+   "label": "REMEMBER",
+   "cards": [
+    {
+     "label": "40 CREDITS",
+     "value": "The door to benefits",
+     "color": "accent"
+    },
+    {
+     "label": "35 BEST YEARS",
+     "value": "The size of the check",
+     "color": "accent2"
+    },
+    {
+     "label": "MORE WORK",
+     "value": "Can still raise it",
+     "color": "alert"
+    }
+   ],
+   "vo": "Remember the big picture. Forty credits open the door to retirement benefits. Your 35 best years decide the size of the check. And more work, even after 62, can still raise your benefit if it replaces a lower year."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example: a stay-at-home parent",
+   "label": "EXAMPLE · BACK TO WORK AT 50",
+   "cards": [
+    {
+     "label": "WORKED",
+     "value": "8 years before kids",
+     "color": "accent"
+    },
+    {
+     "label": "CREDITS",
+     "value": "32",
+     "color": "accent2"
+    },
+    {
+     "label": "NEEDS",
+     "value": "8 more · 2 years of work",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example. Jenny worked eight years before raising her children, earning 32 credits. At 50 she wonders if she can get her own Social Security. She needs 40, so eight more credits, which is just two years of earning at least $7,880 a year at 2027 levels. Even a part-time job gets her there. And every year of work also replaces a zero in her 35-year average. Even with her own benefit, she may still get a spousal top-up if half her husband's is bigger."
+  },
+  {
+   "type": "cards",
+   "chapter": "Immigrants and credits",
+   "label": "WORKED IN ANOTHER COUNTRY?",
+   "cards": [
+    {
+     "label": "AGREEMENTS",
+     "value": "Totalization with many countries",
+     "color": "accent"
+    },
+    {
+     "label": "COMBINE",
+     "value": "Credits from both",
+     "color": "accent2"
+    },
+    {
+     "label": "ASK",
+     "value": "Social Security",
+     "color": "alert"
+    }
+   ],
+   "vo": "If you worked in another country, the U.S. has totalization agreements with many countries. They can let you combine work periods to qualify for benefits in one or both countries, and avoid paying Social Security tax twice. Ask Social Security which agreement applies to you."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do credits from a past marriage help me?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No, but the record might.",
+    "color": "accent"
+   },
+   "vo": "Do your ex-spouse's credits count toward your own 40? No, credits belong to each worker. But if the marriage lasted ten years, you might get benefits on your ex's record instead.",
+   "chapter": "Credits and marriage"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I buy credits?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Credits come only from work.",
+    "color": "accent"
+   },
+   "vo": "Can you buy Social Security credits? No. Unlike Part A, which some people can buy, Social Security credits only come from work with reported earnings.",
+   "chapter": "Buying credits"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "One credit: $1,970 in 2027"
+    },
+    {
+     "text": "Max 4 credits a year"
+    },
+    {
+     "text": "40 credits for retirement"
+    },
+    {
+     "text": "35 best years set the amount"
+    }
+   ],
+   "vo": "Recap. In 2027 one credit takes $1,970 of earnings, and you can earn up to four a year. You need 40 credits for retirement benefits. And your 35 best years of earnings decide how big the check is. Check your record today, because fixing a missing year is easier now than later."
+  },
+  {
    "type": "outro",
    "kicker": "CHECK YOUR RECORD",
    "domain": "ssa.gov/myaccount",
@@ -328,6 +554,108 @@
    "source": "https://www.ssa.gov/oact/cola/Benefits.html",
    "kind": "derived",
    "note": "example"
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "21",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1957",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "8 years x 4"
+  },
+  {
+   "value": "50",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example age"
+  },
+  {
+   "value": "$7,880",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "4 x 1,970"
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,970",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

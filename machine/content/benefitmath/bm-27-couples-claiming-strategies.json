@@ -213,6 +213,287 @@
    "vo": "If there's a big age gap, and the older spouse is the higher earner, waiting can matter even more. The younger spouse may live many years as a survivor, on the older spouse's bigger check."
   },
   {
+   "type": "cards",
+   "chapter": "The numbers for strategy 1",
+   "label": "EXAMPLE · SPLIT STRATEGY",
+   "cards": [
+    {
+     "label": "HER FULL BENEFIT",
+     "value": "$1,200 → $840 at 62",
+     "color": "accent"
+    },
+    {
+     "label": "HIS FULL BENEFIT",
+     "value": "$2,800 → $3,472 at 70",
+     "color": "accent2"
+    },
+    {
+     "label": "SURVIVOR GETS",
+     "value": "$3,472 for life",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's put numbers on the split strategy. She has a full benefit of $1,200 and claims at 62, getting about $840. He has a full benefit of $2,800 and waits until 70, getting about $3,472. If he dies first, she steps up to his $3,472 for the rest of her life. If she dies first, he keeps his own $3,472. Either way, the bigger check survives, and it's as big as it can be."
+  },
+  {
+   "type": "cards",
+   "chapter": "Couples with similar earnings",
+   "label": "SIMILAR EARNERS",
+   "cards": [
+    {
+     "label": "BOTH",
+     "value": "About $2,000",
+     "color": "accent"
+    },
+    {
+     "label": "SURVIVOR",
+     "value": "Keeps one check",
+     "color": "accent2"
+    },
+    {
+     "label": "WAITING",
+     "value": "Helps the survivor less",
+     "color": "alert"
+    }
+   ],
+   "vo": "What if you both earn about the same, say $2,000 each? Then the survivor keeps one $2,000-ish check either way, and the survivor protection from delaying is smaller. In that case the decision depends more on each person's own health, savings and plans."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if we have a big age difference?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The older higher earner waiting helps most.",
+    "color": "accent"
+   },
+   "vo": "With a big age difference, timing matters even more. If the older spouse is the higher earner, waiting protects a younger spouse who might be a survivor for decades. If the younger spouse is the higher earner, there's often more flexibility.",
+   "chapter": "Age gap"
+  },
+  {
+   "type": "cards",
+   "chapter": "Health changes the plan",
+   "label": "HEALTH CHANGES EVERYTHING",
+   "cards": [
+    {
+     "label": "HIGHER EARNER UNWELL",
+     "value": "Waiting still helps the survivor",
+     "color": "accent"
+    },
+    {
+     "label": "BOTH UNWELL",
+     "value": "Earlier often wins",
+     "color": "accent2"
+    },
+    {
+     "label": "REVIEW",
+     "value": "Every year",
+     "color": "alert"
+    }
+   ],
+   "vo": "Health changes the plan. If the higher earner has health problems, waiting can still make sense, because it raises the survivor's check. If both spouses have serious health issues, claiming earlier often comes out ahead. Review the plan every year as things change."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Mistakes couples make",
+   "title": "COUPLE MISTAKES",
+   "items": [
+    {
+     "text": "Each deciding separately"
+    },
+    {
+     "text": "Higher earner claiming at 62 by default"
+    },
+    {
+     "text": "Forgetting the survivor"
+    },
+    {
+     "text": "Ignoring taxes and Medicare"
+    }
+   ],
+   "vo": "Common couple mistakes. Deciding separately without looking at the joint picture. The higher earner claiming at 62 just by default. Forgetting about the survivor benefit. And ignoring how the timing affects taxes and Medicare premiums. A one-hour conversation with real numbers solves most of these."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can we change our minds?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Within 12 months, with repayment.",
+    "color": "accent"
+   },
+   "vo": "Can you change your mind? Within 12 months of claiming, you can withdraw and repay. After full retirement age, you can suspend to earn credits. Otherwise, the decision is mostly permanent, so take your time.",
+   "chapter": "Changing course"
+  },
+  {
+   "type": "cards",
+   "chapter": "When the lower earner should claim",
+   "label": "THE LOWER EARNER",
+   "cards": [
+    {
+     "label": "OWN BENEFIT",
+     "value": "Can start early",
+     "color": "accent"
+    },
+    {
+     "label": "SPOUSAL TOP-UP",
+     "value": "Starts when higher earner files",
+     "color": "accent2"
+    },
+    {
+     "label": "NO GAIN",
+     "value": "Waiting past full age",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's look at the lower earner more closely. Their own benefit can start as early as 62, and if half of the higher earner's full benefit is bigger, a spousal top-up is added once the higher earner files. Because spousal benefits don't grow after full retirement age, there's no point in the lower earner waiting past that age for a spousal benefit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Bridging with savings",
+   "label": "HOW COUPLES BRIDGE TO 70",
+   "cards": [
+    {
+     "label": "LOWER EARNER'S CHECK",
+     "value": "Covers part of the bills",
+     "color": "accent"
+    },
+    {
+     "label": "SAVINGS",
+     "value": "Cover the rest",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "Biggest survivor benefit",
+     "color": "alert"
+    }
+   ],
+   "vo": "How do couples afford waiting? Often the lower earner's check covers part of the bills, savings cover the rest, and the higher earner's check keeps growing until 70. It's a planned trade: spend some savings now to lock in the biggest possible income for the second half of retirement, and for the survivor."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should we see a financial planner?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "A fee-only planner can help.",
+    "color": "accent"
+   },
+   "vo": "Should you see a planner? For couples with savings to coordinate, a fee-only planner who doesn't sell products can model your options. Ask them to include taxes, Medicare premiums and survivor income in the comparison.",
+   "chapter": "Getting advice"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Our couple checklist",
+   "title": "COUPLE CHECKLIST",
+   "items": [
+    {
+     "text": "Both estimates at every age"
+    },
+    {
+     "text": "Who is the higher earner?"
+    },
+    {
+     "text": "Health and family history"
+    },
+    {
+     "text": "Savings to bridge"
+    },
+    {
+     "text": "Survivor income goal"
+    }
+   ],
+   "vo": "Here's the couple checklist: both of your estimates at every age, who is the higher earner, an honest look at health and family history, how much savings you can use as a bridge, and a goal for the survivor's income. Fill this in together, and the right strategy usually becomes clear."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is there a perfect answer?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. There's a best fit.",
+    "color": "accent"
+   },
+   "vo": "Is there one perfect strategy? No. There's a best fit for your health, savings and family. The goal isn't to squeeze out every dollar on paper. It's to make sure both of you, and especially the survivor, are secure.",
+   "chapter": "Perfect answer?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if we're divorced and remarried?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "More records to compare.",
+    "color": "accent"
+   },
+   "vo": "If one of you was married before for ten years or more, there may be another record to compare. Ask Social Security to check all records when you apply.",
+   "chapter": "Previous marriages"
+  },
+  {
+   "type": "cards",
+   "chapter": "Second marriages",
+   "label": "SECOND MARRIAGES",
+   "cards": [
+    {
+     "label": "NEW SPOUSE",
+     "value": "1 year for spousal benefits",
+     "color": "accent"
+    },
+    {
+     "label": "EX-SPOUSE RECORD",
+     "value": "Ends when you remarry",
+     "color": "accent2"
+    },
+    {
+     "label": "SURVIVOR",
+     "value": "Remarry after 60 OK",
+     "color": "alert"
+    }
+   ],
+   "vo": "A note on second marriages. Spousal benefits on a new spouse usually require one year of marriage. Remarrying usually ends benefits on an ex-spouse's record. But remarrying after 60 keeps survivor benefits. Timing a wedding can matter more than people think."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Higher earner waits"
+    },
+    {
+     "text": "Both at full age"
+    },
+    {
+     "text": "Both wait to 70"
+    },
+    {
+     "text": "Both early if needed"
+    }
+   ],
+   "vo": "Recap of the four strategies. The split, where the higher earner waits and the lower earner claims earlier. Both at full retirement age. Both waiting to 70. And both claiming early when health or money requires it. In every case, remember that the larger check is the one that survives."
+  },
+  {
    "type": "outro",
    "kicker": "GET BOTH ESTIMATES",
    "domain": "ssa.gov/myaccount",
@@ -280,6 +561,60 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
    "kind": "derived",
    "note": "example"
+  },
+  {
+   "value": "$1,200",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$840",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "70% of 1,200"
+  },
+  {
+   "value": "$2,800",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$3,472",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "124% of 2,800"
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -331,6 +666,7 @@
   },
   "band": "THE BIGGER CHECK SURVIVES",
   "note": "4 strategies · who each one fits",
-  "template": "BM"
+  "template": "BM",
+  "photo": "couple"
  }
 }

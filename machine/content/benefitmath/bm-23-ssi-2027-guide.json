@@ -213,6 +213,329 @@
    "chapter": "State supplements"
   },
   {
+   "type": "cards",
+   "chapter": "Living with someone",
+   "label": "WHO YOU LIVE WITH MATTERS",
+   "cards": [
+    {
+     "label": "PAY YOUR SHARE",
+     "value": "Usually no reduction",
+     "color": "accent"
+    },
+    {
+     "label": "FREE RENT",
+     "value": "Can reduce SSI",
+     "color": "accent2"
+    },
+    {
+     "label": "LIVING ALONE",
+     "value": "Full rate",
+     "color": "alert"
+    }
+   ],
+   "vo": "Who you live with can change your SSI. If you live with family and pay your fair share of rent and household costs, your SSI usually isn't reduced. If someone gives you free rent, it can be counted as support and reduce your payment, by up to about one third in some cases. Paying your share, even a small agreed amount, can protect your check."
+  },
+  {
+   "type": "cards",
+   "chapter": "Things that don't count as income",
+   "label": "NOT COUNTED AS INCOME",
+   "cards": [
+    {
+     "label": "SNAP",
+     "value": "Food stamps",
+     "color": "accent"
+    },
+    {
+     "label": "TAX REFUNDS",
+     "value": "Not counted",
+     "color": "accent2"
+    },
+    {
+     "label": "SMALL GIFTS",
+     "value": "Some are excluded",
+     "color": "alert"
+    },
+    {
+     "label": "FOOD FROM FAMILY",
+     "value": "Since 2024",
+     "color": "accent"
+    }
+   ],
+   "vo": "Some things don't count as income at all: SNAP food benefits, tax refunds, most home energy assistance, and food given to you by family or friends. Knowing what doesn't count helps you avoid worrying about things that won't affect your check."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I own a house on SSI?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. The home you live in doesn't count.",
+    "color": "accent"
+   },
+   "vo": "Can you own a home and get SSI? Yes. The home you live in doesn't count toward the resource limit, no matter its value. A second property usually does count.",
+   "chapter": "Owning a home"
+  },
+  {
+   "type": "cards",
+   "chapter": "Overpayments",
+   "label": "GOT AN OVERPAYMENT LETTER?",
+   "cards": [
+    {
+     "label": "READ IT",
+     "value": "Check the amount and reason",
+     "color": "accent"
+    },
+    {
+     "label": "APPEAL",
+     "value": "If it's wrong",
+     "color": "accent2"
+    },
+    {
+     "label": "WAIVER",
+     "value": "If it's not your fault",
+     "color": "alert"
+    },
+    {
+     "label": "PLAN",
+     "value": "Small monthly repayment",
+     "color": "accent"
+    }
+   ],
+   "vo": "If you get an overpayment letter, don't panic. Read why. If it's wrong, you can appeal. If it isn't your fault and you can't afford to repay, you can ask for a waiver. And you can ask for a small monthly repayment plan instead of a big cut. Respond before the deadline in the letter."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Apply for SSI",
+   "title": "HOW TO APPLY",
+   "items": [
+    {
+     "text": "Call Social Security or start online"
+    },
+    {
+     "text": "Bring ID, proof of income and bank statements"
+    },
+    {
+     "text": "Medical records if disabled"
+    },
+    {
+     "text": "Ask about your state supplement"
+    }
+   ],
+   "vo": "To apply, call Social Security or start online. Have your ID, proof of income, bank statements and, if you're applying because of disability, your medical records. Ask about your state supplement and Medicaid at the same time."
+  },
+  {
+   "type": "cards",
+   "chapter": "SSI and other help",
+   "label": "SSI CAN OPEN OTHER DOORS",
+   "cards": [
+    {
+     "label": "MEDICAID",
+     "value": "In most states",
+     "color": "accent"
+    },
+    {
+     "label": "SNAP",
+     "value": "Often easier",
+     "color": "accent2"
+    },
+    {
+     "label": "MEDICARE SAVINGS",
+     "value": "Help with Part B",
+     "color": "alert"
+    }
+   ],
+   "vo": "SSI can open other doors: Medicaid in most states, easier access to SNAP food benefits, and help paying Medicare costs if you're also on Medicare. It's worth applying even if the SSI amount itself would be small."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example: living with family",
+   "label": "EXAMPLE · ROSA",
+   "cards": [
+    {
+     "label": "ROSA · 68",
+     "value": "Lives with her daughter",
+     "color": "accent"
+    },
+    {
+     "label": "PAYS",
+     "value": "Her share of rent and food",
+     "color": "accent2"
+    },
+    {
+     "label": "SSI",
+     "value": "Full $1,029",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example. Rosa is 68, has almost no savings, and lives with her daughter. She pays her fair share of rent and household costs from her small pension, so her SSI isn't reduced for free housing. Her pension is counted after the $20 exclusion, and SSI fills the gap up to $1,029. She also qualifies for Medicaid, which helps pay her Medicare costs. Small details, like paying her share, make a real difference to her check."
+  },
+  {
+   "type": "cards",
+   "chapter": "Spending down",
+   "label": "OVER $2,000?",
+   "cards": [
+    {
+     "label": "ALLOWED",
+     "value": "Pay bills, buy needed items",
+     "color": "accent"
+    },
+    {
+     "label": "NOT ALLOWED",
+     "value": "Giving money away to qualify",
+     "color": "accent2"
+    },
+    {
+     "label": "PENALTY",
+     "value": "Gifts can cause a wait",
+     "color": "alert"
+    }
+   ],
+   "vo": "What if you're over the $2,000 limit? You can spend down on things you need: pay bills, fix your car, buy furniture, or prepay a funeral within the rules. What you shouldn't do is give money away to qualify. Giving away resources can cause a period of ineligibility. If you're close to the limit, ask before you spend."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Will a part-time job end my SSI?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Not right away. It's reduced gradually.",
+    "color": "accent"
+   },
+   "vo": "Will a part-time job end your SSI? Not immediately. Thanks to the earned income rules, SSI goes down gradually, and Medicaid can often continue even after SSI stops, under a special rule for people who work.",
+   "chapter": "Part-time job"
+  },
+  {
+   "type": "cards",
+   "chapter": "Children on SSI",
+   "label": "CHILDREN · SSI",
+   "cards": [
+    {
+     "label": "PARENTS' INCOME",
+     "value": "Partly counted",
+     "color": "accent"
+    },
+    {
+     "label": "AT 18",
+     "value": "Redetermined as an adult",
+     "color": "accent2"
+    },
+    {
+     "label": "ADULT RULES",
+     "value": "Own income only",
+     "color": "alert"
+    }
+   ],
+   "vo": "For children on SSI, part of the parents' income and resources counts. At 18, the case is reviewed under adult rules, and from then on only the young adult's own income and resources count. Many families should apply again at 18 even if they were denied as a child."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your SSI routine",
+   "title": "MONTHLY SSI ROUTINE",
+   "items": [
+    {
+     "text": "Check your bank balance on the 1st"
+    },
+    {
+     "text": "Report wages by the 10th"
+    },
+    {
+     "text": "Keep receipts for big purchases"
+    },
+    {
+     "text": "Open every letter"
+    }
+   ],
+   "vo": "A simple monthly routine: check your bank balance on the 1st, report wages by the 10th, keep receipts for big purchases, and open every letter from Social Security right away. This routine prevents almost every overpayment."
+  },
+  {
+   "type": "cards",
+   "chapter": "SSI in the family budget",
+   "label": "EXAMPLE BUDGET",
+   "cards": [
+    {
+     "label": "SSI",
+     "value": "$1,029",
+     "color": "accent"
+    },
+    {
+     "label": "SNAP",
+     "value": "Food help",
+     "color": "accent2"
+    },
+    {
+     "label": "MEDICAID",
+     "value": "Health costs",
+     "color": "alert"
+    },
+    {
+     "label": "HOUSING HELP",
+     "value": "If available",
+     "color": "accent"
+    }
+   ],
+   "vo": "Think of SSI as one part of a bigger budget. The SSI check covers basic needs up to $1,029. SNAP helps with food. Medicaid covers health costs. And local housing programs can help with rent. Applying for all of them together, with a local benefits counselor, often makes the biggest difference."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Will SSI go up in 2028?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It rises with the COLA.",
+    "color": "accent"
+   },
+   "vo": "Will SSI go up next year? SSI rises with the same cost-of-living adjustment as Social Security, announced every October.",
+   "chapter": "Next year"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I get SSI if I live abroad?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Generally no.",
+    "color": "accent"
+   },
+   "vo": "Can you get SSI if you move abroad? Generally no. SSI usually stops if you're outside the U.S. for a full calendar month or 30 days in a row.",
+   "chapter": "Living abroad"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Up to $1,029 a month"
+    },
+    {
+     "text": "Couple: $1,544"
+    },
+    {
+     "text": "Resources under $2,000 / $3,000"
+    },
+    {
+     "text": "Report changes by the 10th"
+    }
+   ],
+   "vo": "Recap. SSI pays up to $1,029 a month for one person in 2027 and $1,544 for a couple. Resources must stay under $2,000, or $3,000 for a couple. Report changes by the 10th of the next month. And apply even if you think the amount would be small, because SSI can unlock Medicaid and other help."
+  },
+  {
    "type": "outro",
    "kicker": "APPLY AT",
    "domain": "ssa.gov/ssi",
@@ -340,6 +663,90 @@
    "source": "https://www.ssa.gov/ssi/",
    "kind": "derived",
    "note": "1,085 - 85"
+  },
+  {
+   "value": "2024",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "68",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$20",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2028",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,544",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -381,6 +788,7 @@
   "line": "a month for one person in 2027",
   "strip": 0,
   "note": "Couple: $1,544 · SSA 2027 fact sheet",
-  "template": "BM"
+  "template": "BM",
+  "photo": "disability"
  }
 }

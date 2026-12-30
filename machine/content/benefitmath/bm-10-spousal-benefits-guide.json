@@ -233,6 +233,198 @@
    "chapter": "Government pensions"
   },
   {
+   "type": "cards",
+   "chapter": "A complete couple example",
+   "label": "EXAMPLE · BOB AND LINDA",
+   "cards": [
+    {
+     "label": "BOB'S FULL BENEFIT",
+     "value": "$2,600",
+     "color": "accent"
+    },
+    {
+     "label": "LINDA'S OWN",
+     "value": "$700",
+     "color": "accent2"
+    },
+    {
+     "label": "HALF OF BOB'S",
+     "value": "$1,300",
+     "color": "alert"
+    },
+    {
+     "label": "LINDA AT FULL AGE",
+     "value": "$1,300 total",
+     "color": "accent"
+    }
+   ],
+   "vo": "Let's walk through a complete example. These are example numbers. Bob's full benefit is $2,600. Linda worked part-time for years and her own full benefit is $700. Half of Bob's is $1,300, which is bigger, so at her full retirement age Linda would get her own $700 plus a $600 spousal top-up, for $1,300 total. If Linda claims at 62, both parts are reduced, and she'd get noticeably less for life. If Bob waits until 70, his check grows, but Linda's spousal amount stays based on his full benefit of $2,600."
+  },
+  {
+   "type": "cards",
+   "chapter": "How the early reduction works",
+   "label": "SPOUSAL AT 62 · FULL AGE 67",
+   "cards": [
+    {
+     "label": "FULL SPOUSAL",
+     "value": "50% of worker's full benefit",
+     "color": "accent"
+    },
+    {
+     "label": "AT 62",
+     "value": "About 32.5%",
+     "color": "accent2"
+    },
+    {
+     "label": "REDUCTION",
+     "value": "25/36 of 1% a month, then 5/12",
+     "color": "alert"
+    }
+   ],
+   "vo": "How is the spousal benefit reduced when you claim early? It drops by 25/36 of 1% for each of the first 36 months before full retirement age, and 5/12 of 1% for each month beyond that. With a full retirement age of 67, claiming at 62 leaves you about 32.5% of the worker's full benefit instead of 50%. That's a 35% cut to the spousal benefit, and it's permanent."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I get a spousal benefit if my spouse is still working?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, if they've filed.",
+    "color": "accent"
+   },
+   "vo": "Can you get spousal benefits while your spouse keeps working? Yes, as long as your spouse has filed for benefits. But if your spouse is under full retirement age and earns over the limit, the earnings test can withhold benefits on their record, including yours.",
+   "chapter": "Spouse still working"
+  },
+  {
+   "type": "cards",
+   "chapter": "Same-sex couples",
+   "label": "ALL MARRIED COUPLES",
+   "cards": [
+    {
+     "label": "RULES",
+     "value": "Same for every married couple",
+     "color": "accent"
+    },
+    {
+     "label": "MARRIED ABROAD?",
+     "value": "Valid marriages count",
+     "color": "accent2"
+    },
+    {
+     "label": "CIVIL UNIONS",
+     "value": "Sometimes count",
+     "color": "alert"
+    }
+   ],
+   "vo": "Do these rules apply to every married couple? Yes. Since 2015, all legal marriages are recognized the same way for Social Security. Marriages performed in other countries generally count if they were valid where they took place, and some civil unions and domestic partnerships can count too, depending on state law. If you're unsure, ask Social Security to check your situation."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Common spousal mistakes",
+   "title": "AVOID THESE",
+   "items": [
+    {
+     "text": "Waiting past full age for a spousal-only benefit"
+    },
+    {
+     "text": "Assuming you get both checks in full"
+    },
+    {
+     "text": "Forgetting deemed filing"
+    },
+    {
+     "text": "Not checking a 10-year past marriage"
+    }
+   ],
+   "vo": "Four common spousal mistakes. Waiting past full retirement age for a spousal-only benefit, which doesn't grow. Assuming you'll get your own benefit plus a full 50% on top. Forgetting that deemed filing means you're considered for both at once. And not checking an earlier marriage that lasted ten years or more, which might pay more than your current spouse's record."
+  },
+  {
+   "type": "cards",
+   "chapter": "What to do next",
+   "label": "NEXT STEPS",
+   "cards": [
+    {
+     "label": "BOTH OF YOU",
+     "value": "Get your estimates",
+     "color": "accent"
+    },
+    {
+     "label": "COMPARE",
+     "value": "Own vs half of spouse's",
+     "color": "accent2"
+    },
+    {
+     "label": "ASK",
+     "value": "Social Security to confirm",
+     "color": "alert"
+    }
+   ],
+   "vo": "Next steps: both of you get your estimates from my Social Security. Compare your own full benefit with half of your spouse's full benefit. If half of your spouse's is bigger, you'll likely get a top-up. And before you file, ask Social Security to confirm the amounts at your planned ages, so there are no surprises."
+  },
+  {
+   "type": "cards",
+   "chapter": "Spouse with a big benefit of their own",
+   "label": "WHEN YOUR OWN IS BIGGER",
+   "cards": [
+    {
+     "label": "YOUR OWN",
+     "value": "More than half of spouse's",
+     "color": "accent"
+    },
+    {
+     "label": "SPOUSAL",
+     "value": "Nothing extra",
+     "color": "accent2"
+    },
+    {
+     "label": "STILL",
+     "value": "Survivor benefit may matter",
+     "color": "alert"
+    }
+   ],
+   "vo": "What if your own benefit is already more than half of your spouse's? Then there's no spousal top-up. You simply get your own. But the survivor benefit can still matter a lot, because if your spouse dies first, you may step up to their larger check."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can both spouses get spousal benefits?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Only the lower one can.",
+    "color": "accent"
+   },
+   "vo": "Can both spouses get a spousal benefit from each other? No. Only the spouse whose own benefit is less than half of the other's can get a top-up.",
+   "chapter": "Both spouses?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Up to 50% at your full age"
+    },
+    {
+     "text": "About 32.5% at 62"
+    },
+    {
+     "text": "No credits past full age"
+    },
+    {
+     "text": "Spouse must file first"
+    }
+   ],
+   "vo": "Let's recap spousal benefits. Up to 50% of your spouse's full benefit at your own full retirement age. About 32.5% if you claim at 62. Nothing extra for waiting past full retirement age. And your spouse must have filed first. Share this with your partner and look at both of your numbers together."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL RULES",
    "domain": "ssa.gov",
@@ -336,6 +528,78 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "$2,600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$700",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,300",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "50% of 2,600"
+  },
+  {
+   "value": "$600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "1,300 - 700"
+  },
+  {
+   "value": "36",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2015",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "25",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "25/36 of 1%"
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32.5%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -378,6 +642,7 @@
   "bar_label": "SPOUSAL",
   "line": "of your spouse's full benefit",
   "cta": "SEE WHO QUALIFIES",
-  "template": "BM"
+  "template": "BM",
+  "photo": "couple"
  }
 }

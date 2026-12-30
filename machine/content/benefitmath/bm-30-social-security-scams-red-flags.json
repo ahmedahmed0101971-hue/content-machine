@@ -203,6 +203,297 @@
    "vo": "To be fair, the real Social Security may call you, usually if you already have business with them, like an application. But they will never threaten you, never demand immediate payment, and never ask for gift cards, crypto, or a sign-in code."
   },
   {
+   "type": "cards",
+   "chapter": "A scam call, step by step",
+   "label": "HOW A SCAM CALL GOES",
+   "cards": [
+    {
+     "label": "1",
+     "value": "'Your number is suspended'",
+     "color": "accent"
+    },
+    {
+     "label": "2",
+     "value": "'Press 1 to speak to an officer'",
+     "color": "accent2"
+    },
+    {
+     "label": "3",
+     "value": "'Buy gift cards to fix it'",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's how a typical scam call goes. A recorded voice says your Social Security number has been suspended because of suspicious activity. It tells you to press 1. A friendly but urgent officer explains you'll be arrested unless you fix it today. Then they ask you to buy gift cards or send money to protect your account. Every step is designed to scare you into acting before you think."
+  },
+  {
+   "type": "cards",
+   "chapter": "Text and email scams",
+   "label": "TEXTS AND EMAILS",
+   "cards": [
+    {
+     "label": "LINKS",
+     "value": "To fake login pages",
+     "color": "accent"
+    },
+    {
+     "label": "ATTACHMENTS",
+     "value": "Fake 'statements'",
+     "color": "accent2"
+    },
+    {
+     "label": "CHECK",
+     "value": "Go to ssa.gov yourself",
+     "color": "alert"
+    }
+   ],
+   "vo": "Scams also come by text and email. A message says your benefits will stop unless you click a link, which goes to a fake sign-in page that steals your password. Or there's an attachment claiming to be your statement. Don't click. Type ssa.gov into your browser yourself and sign in there."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What about letters that look official?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Check before you call any number on them.",
+    "color": "accent"
+   },
+   "vo": "Some scammers mail letters that look official. Don't call the number in a suspicious letter. Look up Social Security's official number at ssa.gov and call that instead, and ask whether the letter is real.",
+   "chapter": "Fake letters"
+  },
+  {
+   "type": "cards",
+   "chapter": "Romance and 'benefits bonus' scams",
+   "label": "OTHER COMMON SCAMS",
+   "cards": [
+    {
+     "label": "'EXTRA BENEFIT'",
+     "value": "Pay a fee to get more",
+     "color": "accent"
+    },
+    {
+     "label": "ROMANCE",
+     "value": "Asks for your account info",
+     "color": "accent2"
+    },
+    {
+     "label": "FAKE HELPERS",
+     "value": "Charge for free services",
+     "color": "alert"
+    }
+   ],
+   "vo": "Watch for other versions too. Offers of an extra benefit or bonus if you pay a fee. Online romances where the new friend asks for your account or bank details. And so-called helpers who charge for things Social Security does for free. No real benefit ever requires an upfront payment."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Protect a parent",
+   "title": "PROTECT A PARENT",
+   "items": [
+    {
+     "text": "Talk about these red flags"
+    },
+    {
+     "text": "Agree on a family 'check with me' rule"
+    },
+    {
+     "text": "Turn on bank alerts"
+    },
+    {
+     "text": "Put up a note by the phone"
+    }
+   ],
+   "vo": "To protect a parent or grandparent: talk through these red flags together, agree on a simple family rule that any money request gets checked with you first, turn on bank alerts, and even put a note by the phone that says: Social Security never asks for gift cards."
+  },
+  {
+   "type": "cards",
+   "chapter": "If money was lost",
+   "label": "IF MONEY WAS LOST",
+   "cards": [
+    {
+     "label": "BANK",
+     "value": "Call immediately",
+     "color": "accent"
+    },
+    {
+     "label": "GIFT CARD",
+     "value": "Call the card company",
+     "color": "accent2"
+    },
+    {
+     "label": "REPORT",
+     "value": "oig.ssa.gov and the FTC",
+     "color": "alert"
+    }
+   ],
+   "vo": "If money was already lost, act fast. Call your bank immediately. If you paid with gift cards, call the card company right away, as some funds can be frozen. Then report the scam at oig.ssa.gov and to the Federal Trade Commission. Quick action improves the chance of stopping the money."
+  },
+  {
+   "type": "cards",
+   "chapter": "Real Social Security contacts",
+   "label": "HOW TO CONTACT THE REAL SOCIAL SECURITY",
+   "cards": [
+    {
+     "label": "WEBSITE",
+     "value": "ssa.gov · typed yourself",
+     "color": "accent"
+    },
+    {
+     "label": "PHONE",
+     "value": "Number listed on ssa.gov",
+     "color": "accent2"
+    },
+    {
+     "label": "OFFICE",
+     "value": "Find it on ssa.gov",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's how to reach the real Social Security, safely. Type ssa.gov into your browser yourself. Use the phone number listed on that website, not a number from a text, email or caller ID. And find your local office through the same website. If anyone pressures you to stay on the line instead of calling back, that pressure is the red flag."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I gave my Social Security number?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Act now: freeze credit and report.",
+    "color": "accent"
+   },
+   "vo": "What if you already gave your number to a scammer? Act now. Freeze your credit with the three credit bureaus, report it at IdentityTheft.gov, consider blocking electronic access to your Social Security record, and watch your bank and credit statements closely.",
+   "chapter": "Gave your number?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Scam-proof habits",
+   "title": "5 SCAM-PROOF HABITS",
+   "items": [
+    {
+     "text": "Let unknown calls go to voicemail"
+    },
+    {
+     "text": "Never click links in texts"
+    },
+    {
+     "text": "Hang up and call back yourself"
+    },
+    {
+     "text": "Talk to family before paying"
+    },
+    {
+     "text": "Never pay with gift cards"
+    }
+   ],
+   "vo": "Five habits that stop almost every scam. Let unknown calls go to voicemail. Never click links in unexpected texts. Hang up and call back using a number you look up yourself. Talk to family before paying anyone who contacted you. And never, ever pay with gift cards."
+  },
+  {
+   "type": "cards",
+   "chapter": "Scams that target Medicare",
+   "label": "MEDICARE SCAMS TOO",
+   "cards": [
+    {
+     "label": "FREE EQUIPMENT",
+     "value": "'Free' braces or tests",
+     "color": "accent"
+    },
+    {
+     "label": "NEW CARD",
+     "value": "'Your card is expiring'",
+     "color": "accent2"
+    },
+    {
+     "label": "PROTECT",
+     "value": "Your Medicare number",
+     "color": "alert"
+    }
+   ],
+   "vo": "Scammers target Medicare too. Calls offering free braces, genetic tests or equipment, or claiming your Medicare card is expiring and needs your number to renew. Medicare cards don't expire that way. Protect your Medicare number like a credit card, and check your Medicare statements for services you never received."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Who can I call to check?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "1-800-MEDICARE or your local SMP.",
+    "color": "accent"
+   },
+   "vo": "Who can you call to check a suspicious Medicare call? Use 1-800-MEDICARE, or your state's Senior Medicare Patrol, which helps people spot and report Medicare fraud for free.",
+   "chapter": "Check a call"
+  },
+  {
+   "type": "cards",
+   "chapter": "Real stories",
+   "label": "HOW PEOPLE GET CAUGHT",
+   "cards": [
+    {
+     "label": "FEAR",
+     "value": "'You'll be arrested today'",
+     "color": "accent"
+    },
+    {
+     "label": "HOPE",
+     "value": "'You qualify for a bonus'",
+     "color": "accent2"
+    },
+    {
+     "label": "TRUST",
+     "value": "'I'm from Social Security'",
+     "color": "alert"
+    }
+   ],
+   "vo": "Scammers use three emotions: fear, like a threat of arrest; hope, like a promise of a bonus payment; and trust, by claiming to be from Social Security. Smart, careful people get caught every day because these calls are designed by professionals. There's no shame in it. The shame belongs to the scammer. If it happens, report it and tell your family, so it doesn't happen to them."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Social Security ever text me?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Rarely, and never asking for money.",
+    "color": "accent"
+   },
+   "vo": "Does Social Security send texts? Sometimes, if you signed up, but those messages won't ask for money, payments or sign-in codes, and won't threaten you. When in doubt, ignore the link and sign in at ssa.gov yourself.",
+   "chapter": "Texts"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Threats = scam"
+    },
+    {
+     "text": "Gift cards or crypto = scam"
+    },
+    {
+     "text": "Asking for codes = scam"
+    },
+    {
+     "text": "Fake proof is easy"
+    },
+    {
+     "text": "Pressure and secrecy = scam"
+    }
+   ],
+   "vo": "Recap of the five red flags. Threats of arrest or a suspended number. Payment by gift card, crypto or wire. Requests for sign-in codes or your full number. Fake badges, letters and caller ID. And pressure to act now and keep it secret. Any one of these means hang up."
+  },
+  {
    "type": "outro",
    "kicker": "REPORT SCAMS",
    "domain": "oig.ssa.gov",
@@ -232,6 +523,12 @@
   {
    "value": "70",
    "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1-800",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
    "kind": "derived",
    "note": ""
   }
@@ -271,6 +568,7 @@
   "line": "that give a scammer away",
   "strip": 0,
   "note": "Real Social Security never asks for gift cards",
-  "template": "BM"
+  "template": "BM",
+  "photo": "scam"
  }
 }

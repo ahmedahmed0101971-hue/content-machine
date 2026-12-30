@@ -238,6 +238,235 @@
    "vo": "Four dates to know every year. October 15 to December 7 is open enrollment, when anyone on Medicare can change Advantage or drug plans. January 1 the new plan year starts. And from January 1 to March 31, people already in an Advantage plan get one more chance to switch."
   },
   {
+   "type": "cards",
+   "chapter": "A hospital stay example",
+   "label": "WHO PAYS FOR A HOSPITAL STAY?",
+   "cards": [
+    {
+     "label": "ROOM, NURSING, MEALS",
+     "value": "Part A",
+     "color": "accent"
+    },
+    {
+     "label": "DOCTOR VISITS IN HOSPITAL",
+     "value": "Part B",
+     "color": "accent2"
+    },
+    {
+     "label": "PRESCRIPTIONS AFTER",
+     "value": "Part D",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's how the parts work together in one hospital stay. Your room, nursing care and meals while admitted are Part A. The doctors who see you in the hospital bill under Part B. And the prescriptions you take home afterward are covered by Part D. That's why people with only Part A can still get big bills after a hospital visit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Observation status",
+   "label": "ADMITTED OR 'OBSERVATION'?",
+   "cards": [
+    {
+     "label": "ADMITTED",
+     "value": "Inpatient · Part A",
+     "color": "accent"
+    },
+    {
+     "label": "OBSERVATION",
+     "value": "Outpatient · Part B",
+     "color": "accent2"
+    },
+    {
+     "label": "ASK",
+     "value": "Which one am I?",
+     "color": "alert"
+    }
+   ],
+   "vo": "A detail that surprises families: you can stay in a hospital bed overnight and still not be admitted. If you're under observation, you're an outpatient, so Part B applies, and it can affect whether a later nursing facility stay is covered. If you're in the hospital, ask: am I admitted, or under observation?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Preventive care",
+   "label": "FREE PREVENTIVE CARE",
+   "cards": [
+    {
+     "label": "WELCOME TO MEDICARE",
+     "value": "Visit in your first year",
+     "color": "accent"
+    },
+    {
+     "label": "YEARLY WELLNESS",
+     "value": "Every year",
+     "color": "accent2"
+    },
+    {
+     "label": "SCREENINGS",
+     "value": "Many at no cost",
+     "color": "alert"
+    }
+   ],
+   "vo": "Now the good news. Part B covers many preventive services at no cost when your doctor accepts Medicare: a Welcome to Medicare visit in your first year, a yearly wellness visit after that, many cancer screenings, flu shots and more. Use them. They're already paid for by your premium."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What does 'accepts assignment' mean?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The doctor takes Medicare's price.",
+    "color": "accent"
+   },
+   "vo": "What does it mean when a doctor accepts assignment? It means they agree to Medicare's approved amount as full payment, so you only pay your deductible and 20%. Doctors who don't accept assignment can charge a bit more. Ask before your visit.",
+   "chapter": "Assignment"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your first-year checklist",
+   "title": "FIRST YEAR ON MEDICARE",
+   "items": [
+    {
+     "text": "Carry your card, not your Social Security card"
+    },
+    {
+     "text": "Book the Welcome to Medicare visit"
+    },
+    {
+     "text": "Check your drug plan works"
+    },
+    {
+     "text": "Review plans each October"
+    }
+   ],
+   "vo": "Your first-year checklist. Carry your Medicare card, never your Social Security card. Book your Welcome to Medicare visit. Fill a prescription early to make sure your drug plan works. And mark October on your calendar, because every year you can review and change plans during open enrollment."
+  },
+  {
+   "type": "cards",
+   "chapter": "Where to get answers",
+   "label": "FREE, RELIABLE HELP",
+   "cards": [
+    {
+     "label": "MEDICARE.GOV",
+     "value": "Plan Finder",
+     "color": "accent"
+    },
+    {
+     "label": "1-800-MEDICARE",
+     "value": "24/7 phone line",
+     "color": "accent2"
+    },
+    {
+     "label": "SHIP",
+     "value": "Free local counselors",
+     "color": "alert"
+    }
+   ],
+   "vo": "Where can you get reliable answers? Medicare.gov and its Plan Finder. The official 1-800-MEDICARE phone line, open around the clock. And your state's SHIP program, with free counselors who don't sell anything. Those three sources beat any sales call."
+  },
+  {
+   "type": "cards",
+   "chapter": "A first-year example",
+   "label": "EXAMPLE · SUSAN'S FIRST YEAR",
+   "cards": [
+    {
+     "label": "PARTS A + B",
+     "value": "At 65",
+     "color": "accent"
+    },
+    {
+     "label": "MEDIGAP PLAN G",
+     "value": "Fills the gaps",
+     "color": "accent2"
+    },
+    {
+     "label": "PART D",
+     "value": "Covers her 3 prescriptions",
+     "color": "alert"
+    }
+   ],
+   "vo": "Here's an example of how it fits together. Susan turns 65. She signs up for Parts A and B during her window. She chooses Original Medicare with a Medigap Plan G, because she wants to keep her specialists anywhere, and a Part D plan that covers her three prescriptions. Her monthly costs are the Part B premium, the Medigap premium and the drug plan premium. After the $292 Part B deductible, Plan G pays nearly everything else for covered care."
+  },
+  {
+   "type": "cards",
+   "chapter": "Advantage version",
+   "label": "EXAMPLE · TOM'S FIRST YEAR",
+   "cards": [
+    {
+     "label": "PARTS A + B",
+     "value": "At 65",
+     "color": "accent"
+    },
+    {
+     "label": "ADVANTAGE PLAN",
+     "value": "Includes drugs and dental",
+     "color": "accent2"
+    },
+    {
+     "label": "COSTS",
+     "value": "Copays up to a yearly cap",
+     "color": "alert"
+    }
+   ],
+   "vo": "Now Tom. He also signs up for Parts A and B, then joins a Medicare Advantage plan that includes drug coverage and some dental. He pays his Part B premium, a low or zero plan premium, and copays when he uses care, up to the plan's yearly limit. He must use the plan's network for most care. Both paths are valid. They just trade premium against freedom and predictability."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I switch later?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Every fall, yes. Medigap is the tricky part.",
+    "color": "accent"
+   },
+   "vo": "Can you switch paths later? Every fall, from October 15 to December 7, you can switch between Original Medicare and Advantage, or change plans. The catch is Medigap: outside your first window, insurers in most states can use health questions.",
+   "chapter": "Switching"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is Medicare the same as Medicaid?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Different programs.",
+    "color": "accent"
+   },
+   "vo": "Is Medicare the same as Medicaid? No. Medicare is mainly for people 65 and older or on SSDI, whatever their income. Medicaid is for people with limited income and assets, run with the states. Some people have both.",
+   "chapter": "Medicaid?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "A: hospital"
+    },
+    {
+     "text": "B: doctors · $209.40 a month"
+    },
+    {
+     "text": "C: Advantage plans"
+    },
+    {
+     "text": "D: drugs"
+    },
+    {
+     "text": "Medigap fills gaps"
+    }
+   ],
+   "vo": "Recap. Part A is hospital coverage, usually premium-free. Part B is doctors and outpatient care, $209.40 a month in 2027. Part C is Medicare Advantage, a private alternative. Part D is drug coverage. And Medigap fills gaps in Original Medicare. If you remember these five lines, you understand Medicare better than most people."
+  },
+  {
    "type": "outro",
    "kicker": "OFFICIAL GUIDE",
    "domain": "medicare.gov",
@@ -305,6 +534,54 @@
    "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "1-800",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$292",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
   }
  ],
  "sources": [
@@ -350,6 +627,7 @@
   "line": "explained in plain English",
   "strip": 0,
   "note": "2027 amounts from Medicare's official notice",
-  "template": "BM"
+  "template": "BM",
+  "photo": "doctor"
  }
 }

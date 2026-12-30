@@ -79,21 +79,38 @@ def _chip(d, x, y, txt, bg, fg, size=34, maxw=700):
     return y + h
 
 
-def _face(mood: str, w: int, h: int, seed: str) -> Image.Image | None:
-    folder = config.FACES_DIR / (mood or "thinking")
+IMG_EXT = (".jpg", ".jpeg", ".png", ".webp")
+
+
+def _photos(name: str) -> list:
+    """Pictures for `name`: files in faces/<name>/ and files named faces/<name>*.jpg (e.g. thinking-1.jpg)."""
+    if not name:
+        return []
+    root = config.FACES_DIR
+    found = []
     try:
-        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
+        if (root / name).is_dir():
+            found += [p for p in (root / name).iterdir() if p.suffix.lower() in IMG_EXT]
+        found += [p for p in root.iterdir() if p.is_file() and p.suffix.lower() in IMG_EXT
+                  and (p.stem.lower() == name or p.stem.lower().startswith(name + "-") or p.stem.lower().startswith(name + "_"))]
     except OSError:
-        return None
-    if not files:
-        return None
-    pick = files[random.Random(seed).randrange(len(files))]
-    try:
-        im = Image.open(pick)
-        im = ImageOps.exif_transpose(im).convert("RGB")
-        return ImageOps.fit(im, (w, h), method=Image.LANCZOS, centering=(0.5, 0.35))
-    except Exception:
-        return None
+        return []
+    return sorted(set(found))
+
+
+def _face(names, w: int, h: int, seed: str) -> Image.Image | None:
+    for name in ([names] if isinstance(names, str) else names):
+        files = _photos(name)
+        if not files:
+            continue
+        pick = files[random.Random(seed).randrange(len(files))]
+        try:
+            im = Image.open(pick)
+            im = ImageOps.exif_transpose(im).convert("RGB")
+            return ImageOps.fit(im, (w, h), method=Image.LANCZOS, centering=(0.5, 0.35))
+        except Exception:
+            continue
+    return None
 
 
 def _icon_panel(w: int, h: int, bg: tuple, kind: str, ink: tuple, accent: tuple) -> Image.Image:
@@ -152,7 +169,8 @@ def _icon_panel(w: int, h: int, bg: tuple, kind: str, ink: tuple, accent: tuple)
 def _panel(pkg: dict, theme: str, w: int, h: int, bg: tuple, ink: tuple, accent: tuple) -> Image.Image:
     th = pkg.get("thumbnail") or {}
     mood = th.get("mood") or {"A": "thinking", "B": "worried", "C": "happy"}[theme]
-    return _face(mood, w, h, pkg.get("id", "x")) or _icon_panel(w, h, bg, theme, ink, accent)
+    names = [n for n in (th.get("photo"), mood) if n]
+    return _face(names, w, h, pkg.get("id", "x")) or _icon_panel(w, h, bg, theme, ink, accent)
 
 
 def _brand(d, x, y, color, anchor="ra"):

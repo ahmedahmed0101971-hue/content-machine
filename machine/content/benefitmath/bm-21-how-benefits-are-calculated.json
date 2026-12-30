@@ -197,6 +197,252 @@
    "chapter": "Last salary?"
   },
   {
+   "type": "cards",
+   "chapter": "A simple worked example",
+   "label": "EXAMPLE · THE FORMULA IN ACTION",
+   "cards": [
+    {
+     "label": "AVERAGE EARNINGS",
+     "value": "Indexed monthly average",
+     "color": "accent"
+    },
+    {
+     "label": "90% · 32% · 15%",
+     "value": "Applied in slices",
+     "color": "accent2"
+    },
+    {
+     "label": "RESULT",
+     "value": "Your full benefit",
+     "color": "alert"
+    }
+   ],
+   "vo": "Let's see it in action with a simple idea instead of exact bend points. Imagine your average indexed monthly earnings are split so that the first slice is about a thousand dollars and the rest falls in the second slice. You'd get 90% of that first slice, about nine hundred dollars, plus 32% of the rest. That sum is your full benefit at full retirement age, before any reduction for claiming early or credits for waiting."
+  },
+  {
+   "type": "cards",
+   "chapter": "Your age changes the result",
+   "label": "THEN YOUR CLAIMING AGE",
+   "cards": [
+    {
+     "label": "AT 62",
+     "value": "About 70%",
+     "color": "accent"
+    },
+    {
+     "label": "AT FULL AGE",
+     "value": "100%",
+     "color": "accent2"
+    },
+    {
+     "label": "AT 70",
+     "value": "About 124%",
+     "color": "alert"
+    }
+   ],
+   "vo": "Then your claiming age is applied. With a full retirement age of 67, claiming at 62 gives about 70% of that full benefit, and waiting to 70 gives about 124%. So two people with the same earnings can have very different checks, just because of when they claimed."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Why is my estimate different from my friend's?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Different years, different earnings.",
+    "color": "accent"
+   },
+   "vo": "Why is your estimate so different from a friend who earned about the same? It could be the number of years worked, zero years, timing of high-earning years, or the age each of you plans to claim. The formula is the same for everyone, but the inputs are personal.",
+   "chapter": "Why different?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Earnings above the cap",
+   "label": "HIGH EARNERS",
+   "cards": [
+    {
+     "label": "WAGE CAP 2027",
+     "value": "$192,300",
+     "color": "accent"
+    },
+    {
+     "label": "ABOVE IT",
+     "value": "No tax, no credit",
+     "color": "accent2"
+    },
+    {
+     "label": "MAX BENEFIT AT FULL AGE",
+     "value": "$4,188 a month",
+     "color": "alert"
+    }
+   ],
+   "vo": "For high earners: only wages up to the cap count, $192,300 in 2027. Above that, no Social Security tax and no extra benefit. Someone who earned at the cap for most of a career and claims at full retirement age in 2027 gets the maximum of $4,188 a month."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to estimate yours",
+   "title": "ESTIMATE YOURS",
+   "items": [
+    {
+     "text": "Use your my Social Security estimate"
+    },
+    {
+     "text": "Try the official online calculators"
+    },
+    {
+     "text": "Update after big earnings changes"
+    }
+   ],
+   "vo": "How to estimate yours. The most accurate number is the estimate in your my Social Security account, which uses your real record. Social Security also offers official online calculators for what-if scenarios. Update your estimate after any big change in earnings."
+  },
+  {
+   "type": "cards",
+   "chapter": "Myths",
+   "label": "MYTHS ABOUT THE FORMULA",
+   "cards": [
+    {
+     "label": "MYTH",
+     "value": "It uses your last 5 years",
+     "color": "accent"
+    },
+    {
+     "label": "MYTH",
+     "value": "More than 40 credits raises it",
+     "color": "accent2"
+    },
+    {
+     "label": "TRUTH",
+     "value": "35 best indexed years",
+     "color": "alert"
+    }
+   ],
+   "vo": "Two myths to drop. It does not use your last five years or your highest salary. And having more than 40 credits doesn't raise your benefit by itself. What counts is your 35 best years of indexed earnings."
+  },
+  {
+   "type": "cards",
+   "chapter": "Two careers compared",
+   "label": "EXAMPLE · SAME PAY, DIFFERENT YEARS",
+   "cards": [
+    {
+     "label": "ANNA",
+     "value": "35 years of work",
+     "color": "accent"
+    },
+    {
+     "label": "BEN",
+     "value": "28 years of work",
+     "color": "accent2"
+    },
+    {
+     "label": "BEN'S AVERAGE",
+     "value": "Includes 7 zeros",
+     "color": "alert"
+    }
+   ],
+   "vo": "Two people earned the same salary every year they worked. Anna worked 35 years. Ben worked 28 years. Ben's 35-year average includes seven zero years, so it's about a fifth lower than Anna's, and his benefit is lower too, though not by a full fifth, because the 90% slice protects the first part of the average. If Ben works a few more years, even at lower pay, he replaces zeros and narrows the gap. This is the single most practical lesson of the formula."
+  },
+  {
+   "type": "cards",
+   "chapter": "Late-career earnings",
+   "label": "WORKING IN YOUR 60s",
+   "cards": [
+    {
+     "label": "NOT INDEXED",
+     "value": "After age 60",
+     "color": "accent"
+    },
+    {
+     "label": "STILL COUNTS",
+     "value": "If it beats a lower year",
+     "color": "accent2"
+    },
+    {
+     "label": "AUTOMATIC",
+     "value": "Recalculated yearly",
+     "color": "alert"
+    }
+   ],
+   "vo": "What about earnings in your sixties? Earnings after 60 aren't indexed, so they count at face value, but they still replace a lower year if they're bigger. Social Security checks your record every year and raises your benefit automatically if a new year makes it into your top 35, even if you're already collecting."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the formula change every year?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The percentages don't. The bend points do.",
+    "color": "accent"
+   },
+   "vo": "Does the formula change every year? The 90%, 32% and 15% percentages have stayed the same for decades. The bend points, the dollar lines between slices, are updated every year based on national wage growth, for people turning 62 that year.",
+   "chapter": "Does it change?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Why your statement says 'estimate'",
+   "label": "WHY IT'S AN ESTIMATE",
+   "cards": [
+    {
+     "label": "ASSUMES",
+     "value": "Current earnings continue",
+     "color": "accent"
+    },
+    {
+     "label": "FUTURE",
+     "value": "Wage indexing not final",
+     "color": "accent2"
+    },
+    {
+     "label": "COLA",
+     "value": "Added from 62",
+     "color": "alert"
+    }
+   ],
+   "vo": "Why does your statement call it an estimate? It assumes you keep earning about what you earn now until you claim. Wage indexing for future years isn't final yet. And cost-of-living adjustments starting at 62 aren't known in advance. The closer you get to claiming, the more accurate it becomes."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do high-earning years early in my career help?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, after indexing.",
+    "color": "accent"
+   },
+   "vo": "Do good years early in your career still help? Yes. Indexing brings old earnings up to today's wage levels, so a strong year in your thirties can still be one of your best 35.",
+   "chapter": "Early years"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "Best 35 years, indexed"
+    },
+    {
+     "text": "90% · 32% · 15% formula"
+    },
+    {
+     "text": "Then adjusted for claiming age"
+    },
+    {
+     "text": "Replace zeros to raise it"
+    }
+   ],
+   "vo": "Recap. Social Security takes your 35 best years of indexed earnings, runs the average through the 90, 32 and 15 percent formula, and then adjusts for the age you claim. The simplest ways to raise your number: replace zero years, fix errors, and wait if you can."
+  },
+  {
    "type": "outro",
    "kicker": "SEE YOUR RECORD",
    "domain": "ssa.gov/myaccount",
@@ -300,6 +546,144 @@
    "source": "https://www.ssa.gov/oact/cola/Benefits.html",
    "kind": "derived",
    "note": "50,000 x 30 / 35"
+  },
+  {
+   "value": "90%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$192,300",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$4,188",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "28",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "90%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60s",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "100",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "percent"
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "90",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [

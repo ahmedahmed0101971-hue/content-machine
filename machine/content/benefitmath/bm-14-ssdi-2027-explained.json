@@ -201,6 +201,235 @@
    "chapter": "At full retirement age"
   },
   {
+   "type": "cards",
+   "chapter": "The five-step test",
+   "label": "HOW SOCIAL SECURITY DECIDES",
+   "cards": [
+    {
+     "label": "1 · WORKING?",
+     "value": "Above $1,770 → no",
+     "color": "accent"
+    },
+    {
+     "label": "2 · SEVERE?",
+     "value": "Limits basic work",
+     "color": "accent2"
+    },
+    {
+     "label": "3 · LISTED?",
+     "value": "Matches a listing",
+     "color": "alert"
+    },
+    {
+     "label": "4–5 · WORK?",
+     "value": "Past work or any other work",
+     "color": "accent"
+    }
+   ],
+   "vo": "How does Social Security decide? It uses five steps. One: are you working above the substantial gainful activity level, $1,770 a month in 2027? If yes, you generally don't qualify. Two: is your condition severe enough to limit basic work activities? Three: does it meet or equal a condition in Social Security's medical listings? If so, you're approved. If not, four: can you still do the work you did before? And five: can you do any other kind of work, considering your age, education and experience?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Age matters",
+   "label": "WHY AGE MATTERS",
+   "cards": [
+    {
+     "label": "UNDER 50",
+     "value": "Must be unable to do any work",
+     "color": "accent"
+    },
+    {
+     "label": "50 AND OLDER",
+     "value": "Rules become more flexible",
+     "color": "accent2"
+    },
+    {
+     "label": "55+",
+     "value": "Even more",
+     "color": "alert"
+    }
+   ],
+   "vo": "Age matters a lot in step five. If you're younger than 50, you generally must show you can't do any kind of work. From 50, and even more from 55, the rules consider that it's harder to switch to a new kind of job, so people with the same condition are more likely to be approved at older ages."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "How long does a decision take?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Several months, longer on appeal.",
+    "color": "accent"
+   },
+   "vo": "How long does it take? An initial decision often takes several months, and appeals can take much longer. That's why applying early and sending complete medical records matters so much. Respond quickly to every letter or request for information.",
+   "chapter": "How long?"
+  },
+  {
+   "type": "cards",
+   "chapter": "The appeal levels",
+   "label": "IF YOU'RE DENIED",
+   "cards": [
+    {
+     "label": "1",
+     "value": "Reconsideration",
+     "color": "accent"
+    },
+    {
+     "label": "2",
+     "value": "Hearing with a judge",
+     "color": "accent2"
+    },
+    {
+     "label": "3",
+     "value": "Appeals Council",
+     "color": "alert"
+    },
+    {
+     "label": "4",
+     "value": "Federal court",
+     "color": "accent"
+    }
+   ],
+   "vo": "If you're denied, there are four levels of appeal. Reconsideration, where someone new reviews your file. A hearing before an administrative law judge, where many people are approved. Then the Appeals Council, and finally federal court. Each step has a 60-day deadline, so don't wait."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I need a lawyer?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Not required, but many people use one.",
+    "color": "accent"
+   },
+   "vo": "Do you need a lawyer? It's not required, but many people use a disability representative, especially at the hearing level. Their fee is limited by law, usually a percentage of back pay with a cap, and they're paid only if you win.",
+   "chapter": "Lawyer?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Keep your benefits",
+   "title": "WHILE YOU'RE ON SSDI",
+   "items": [
+    {
+     "text": "Report work and income changes"
+    },
+    {
+     "text": "Keep seeing your doctors"
+    },
+    {
+     "text": "Answer review letters fast"
+    },
+    {
+     "text": "Use the Ticket to Work program"
+    }
+   ],
+   "vo": "Once you're approved, keep your benefits safe. Report any work or income changes. Keep seeing your doctors, since Social Security reviews cases from time to time. Answer review letters quickly. And if you want to try working, look into the free Ticket to Work program, which offers job help without risking your benefits right away."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example check",
+   "label": "EXAMPLE · MARK, 54",
+   "cards": [
+    {
+     "label": "WORKED",
+     "value": "30 years as a mechanic",
+     "color": "accent"
+    },
+    {
+     "label": "CONDITION",
+     "value": "Severe back injury",
+     "color": "accent2"
+    },
+    {
+     "label": "SSDI",
+     "value": "≈ his full retirement benefit",
+     "color": "alert"
+    }
+   ],
+   "vo": "An example. Mark is 54 and worked thirty years as a mechanic before a severe back injury. He can't stand for long or lift. Because he's over 50, his age and work history count in step five. If approved, his SSDI would be roughly equal to the full retirement benefit he'd get at full retirement age, with no early-claiming reduction. After 24 months of SSDI, he'd get Medicare. And at 67, SSDI simply turns into his retirement benefit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Compassionate allowances",
+   "label": "FASTER DECISIONS",
+   "cards": [
+    {
+     "label": "COMPASSIONATE ALLOWANCES",
+     "value": "Serious conditions, fast",
+     "color": "accent"
+    },
+    {
+     "label": "TERMINAL ILLNESS",
+     "value": "Expedited",
+     "color": "accent2"
+    },
+    {
+     "label": "VETERANS",
+     "value": "Some faster rules",
+     "color": "alert"
+    }
+   ],
+   "vo": "Some cases move much faster. Social Security has a list of serious conditions called Compassionate Allowances, like certain cancers and ALS, where decisions can come in weeks. Terminal illness cases are expedited, and some veterans with high VA disability ratings get faster processing too."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can my family get benefits too?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Children and some spouses can.",
+    "color": "accent"
+   },
+   "vo": "Can your family get benefits on your SSDI? Yes. Children under 18, or 19 in high school, and a spouse caring for your child under 16, or a spouse 62 or older, may qualify, up to a family maximum.",
+   "chapter": "Family benefits"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does SSDI pay less than retirement?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually about the same as your full benefit.",
+    "color": "accent"
+   },
+   "vo": "Does SSDI pay less than retirement? Usually it's about the same as your full retirement benefit, without the reduction for claiming early. That's one reason applying for SSDI can be better than claiming retirement early at 62 if you truly can't work.",
+   "chapter": "SSDI vs early retirement"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Recap",
+   "title": "KEY POINTS",
+   "items": [
+    {
+     "text": "2027 work limit: $1,770 a month"
+    },
+    {
+     "text": "5-month wait for checks"
+    },
+    {
+     "text": "Medicare after 24 months"
+    },
+    {
+     "text": "Appeal within 60 days"
+    }
+   ],
+   "vo": "Recap. In 2027, earning more than $1,770 a month usually means you don't qualify for SSDI. There's a five-month wait before checks start, and Medicare comes after 24 months of benefits. If you're denied, appeal within 60 days, because many people win on appeal. And apply as soon as you can, since back pay is limited."
+  },
+  {
    "type": "outro",
    "kicker": "APPLY AT",
    "domain": "ssa.gov/disability",
@@ -304,6 +533,108 @@
    "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
    "kind": "derived",
    "note": ""
+  },
+  {
+   "value": "50",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "55",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,770",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "54",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "50",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "19",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "16",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,770",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
   }
  ],
  "sources": [
@@ -346,6 +677,7 @@
   "line": "a month · the 2027 work limit",
   "strip": 0,
   "note": "Blind: $2,950 · SSA 2027 fact sheet",
-  "template": "BM"
+  "template": "BM",
+  "photo": "disability"
  }
 }
