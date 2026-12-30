@@ -1,0 +1,326 @@
+{
+ "schema": 1,
+ "id": "bm-28-lower-tax-on-social-security",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Taxes",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "It's about combined income",
+   "pill": "TAXES",
+   "lines": [
+    {
+     "text": "Pay less tax on",
+     "color": "white"
+    },
+    {
+     "text": "Social Security",
+     "color": "accent",
+     "cue": "Social Security"
+    }
+   ],
+   "sub": {
+    "text": "4 legal ways retirees use.",
+    "color": "accent2",
+    "cue": "4"
+   },
+   "vo": "Up to 85% of your Social Security can be taxable, but only if your other income pushes you over the thresholds. That means you have more control than you think. Here are four legal ways retirees lower the tax on their benefits."
+  },
+  {
+   "type": "cards",
+   "chapter": "The thresholds again",
+   "label": "COMBINED INCOME THRESHOLDS",
+   "cards": [
+    {
+     "label": "SINGLE",
+     "value": "$25,000 · $34,000",
+     "color": "accent",
+     "cue": "single"
+    },
+    {
+     "label": "JOINT",
+     "value": "$32,000 · $44,000",
+     "color": "accent2",
+     "cue": "joint"
+    }
+   ],
+   "vo": "Quick reminder: combined income is your adjusted gross income, plus tax-exempt interest, plus half your benefits. Single filers start paying tax on benefits above $25,000, and up to 85% above $34,000. Joint filers: $32,000 and $44,000. Every strategy here is about keeping combined income lower."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · Use Roth money",
+   "label": "WAY 1 · ROTH WITHDRAWALS",
+   "cards": [
+    {
+     "label": "WHY",
+     "value": "Qualified Roth withdrawals aren't counted",
+     "color": "accent2",
+     "cue": "aren't counted"
+    },
+    {
+     "label": "USE FOR",
+     "value": "Big expenses",
+     "color": "accent",
+     "cue": "big"
+    }
+   ],
+   "vo": "Way one: use Roth money. Qualified withdrawals from a Roth IRA or Roth 401k aren't part of combined income. Paying for a new roof or car from Roth savings, instead of a traditional IRA, can keep more of your Social Security tax-free."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Give from your IRA",
+   "label": "WAY 2 · QUALIFIED CHARITABLE DISTRIBUTIONS",
+   "cards": [
+    {
+     "label": "AGE",
+     "value": "70½ or older",
+     "color": "accent",
+     "cue": "70"
+    },
+    {
+     "label": "HOW",
+     "value": "IRA pays the charity directly",
+     "color": "accent2",
+     "cue": "directly"
+    },
+    {
+     "label": "RESULT",
+     "value": "Not counted in your income",
+     "color": "accent",
+     "cue": "not counted"
+    }
+   ],
+   "vo": "Way two: if you give to charity and you're 70 and a half or older, a qualified charitable distribution sends money straight from your IRA to the charity. It isn't included in your income, and it can count toward required withdrawals."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · Smooth your withdrawals",
+   "label": "WAY 3 · SMOOTH WITHDRAWALS",
+   "cards": [
+    {
+     "label": "AVOID",
+     "value": "One huge withdrawal year",
+     "color": "alert",
+     "cue": "huge"
+    },
+    {
+     "label": "DO",
+     "value": "Spread it over several years",
+     "color": "accent2",
+     "cue": "spread"
+    }
+   ],
+   "vo": "Way three: smooth your withdrawals. A single large IRA withdrawal can push you over a threshold for that year. Spreading withdrawals across years can keep combined income steadier and lower."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Convert before claiming",
+   "label": "WAY 4 · ROTH CONVERSIONS EARLY",
+   "cards": [
+    {
+     "label": "WHEN",
+     "value": "Before Social Security starts",
+     "color": "accent",
+     "cue": "before"
+    },
+    {
+     "label": "WHY",
+     "value": "Lower taxable IRA later",
+     "color": "accent2",
+     "cue": "later"
+    }
+   ],
+   "vo": "Way four: Roth conversions in the years after you retire but before you claim Social Security. You pay tax on the conversion then, often at a low rate, and later your IRA withdrawals, and your taxable Social Security, can be smaller. Watch Medicare premium brackets if you're 63 or older."
+  },
+  {
+   "type": "headline",
+   "chapter": "Get help",
+   "pill": "TIP",
+   "lines": [
+    {
+     "text": "Run it with",
+     "color": "white"
+    },
+    {
+     "text": "a tax professional",
+     "color": "accent",
+     "cue": "tax"
+    }
+   ],
+   "sub": {
+    "text": "Small timing changes can make a big difference.",
+    "color": "accent2",
+    "cue": "timing"
+   },
+   "vo": "These moves interact with tax brackets and Medicare premiums, so run them past a tax professional or free IRS-sponsored help, like the VITA and TCE programs for older adults."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example",
+   "label": "EXAMPLE · SINGLE · $24,000 BENEFIT",
+   "cards": [
+    {
+     "label": "IRA WITHDRAWAL",
+     "value": "$20,000 → combined $32,000",
+     "color": "alert",
+     "cue": "IRA"
+    },
+    {
+     "label": "ROTH INSTEAD",
+     "value": "$20,000 → combined $12,000",
+     "color": "accent2",
+     "cue": "Roth"
+    },
+    {
+     "label": "RESULT",
+     "value": "No tax on benefits",
+     "color": "accent2",
+     "cue": "no tax"
+    }
+   ],
+   "vo": "An example. A single retiree gets $24,000 a year in Social Security and needs $20,000 more. Taking it from a traditional IRA makes combined income $32,000, above the $25,000 line. Taking it from a Roth instead keeps combined income at $12,000, half the benefits, so none of the Social Security is taxed."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I stop withholding later?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. File a new Form W-4V anytime.",
+    "color": "accent"
+   },
+   "vo": "If you've set up withholding with Form W-4V, can you change it? Yes. You can change or stop it at any time by filing a new form.",
+   "chapter": "Changing withholding"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL WORKSHEET",
+   "domain": "irs.gov/pub915",
+   "cta": "Next: set up your account",
+   "vo": "Next: how to set up your my Social Security account in about 10 minutes."
+  }
+ ],
+ "facts": [
+  {
+   "value": "85%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$25,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$32,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$34,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$44,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "401(k)",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "63",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "IRMAA 2-year lookback from 65"
+  },
+  {
+   "value": "$24,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$20,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$12,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "half of 24,000"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Income taxes and your benefit",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/taxes.html"
+  },
+  {
+   "name": "IRS · Publication 915",
+   "url": "https://www.irs.gov/publications/p915"
+  }
+ ],
+ "ticker": [
+  "Combined income decides the tax",
+  "Qualified Roth withdrawals don't count",
+  "QCDs from age 70½",
+  "Thresholds · $25,000 single · $32,000 joint"
+ ],
+ "youtube": {
+  "title": "4 Legal Ways to Lower the Tax on Your Social Security",
+  "description": "Up to 85% of Social Security can be taxable, but how much depends on your other income. Here are four legal ways retirees reduce that tax, with the rules behind each one.\n\nIn this video:\n• Control your combined income\n• Use Roth money\n• Qualified charitable distributions after 70½\n• Time withdrawals and conversions\n\nOfficial sources:\n• SSA · Income taxes and your benefit: https://www.ssa.gov/benefits/retirement/planner/taxes.html\n• IRS · Publication 915: https://www.irs.gov/publications/p915\n\nWatch next: my Social Security Account: Set It Up in 10 Minutes\n\n#Taxes #SocialSecurity #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "how to reduce taxes on social security",
+   "avoid tax on social security",
+   "social security tax strategies",
+   "roth ira social security",
+   "qualified charitable distribution",
+   "combined income"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "C",
+  "chip": "TAXES ON SOCIAL SECURITY",
+  "hook": "PAY LESS TAX",
+  "hl": "LESS",
+  "mood": "happy",
+  "bar": 60,
+  "bar_label": "KEEP MORE",
+  "line": "4 legal ways retirees use",
+  "cta": "SEE ALL 4",
+  "template": "BM"
+ }
+}

@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}الاستوديو{% endblock %}
+{% block body %}
+<header class="top">
+  <div class="row" style="gap:14px">
+    <div class="bm-logo" aria-hidden="true"><span>B</span><i></i><i></i></div>
+    <div><h1>Benefit Math Studio</h1><div class="sub">الصوت والفيديو والصورة المصغرة والرفع، كله من جهازك</div></div>
+  </div>
+  <span class="chip">v{{ VERSION }}</span>
+</header>
+
+{% set g = S.google %}
+<section class="card">
+  <h2>الحالة</h2>
+  <div class="row">
+    <span class="chip {{ 'ok' if g.tts_api_key else 'err' }}">مفتاح الصوت: {{ 'موجود' if g.tts_api_key else 'ناقص' }}</span>
+    <span class="chip {{ 'ok' if g.client_id else 'err' }}">تطبيق جوجل: {{ 'موجود' if g.client_id else 'ناقص' }}</span>
+    <span class="chip {{ 'ok' if ch.youtube.connected else 'warn' }}">يوتيوب: {{ ch.youtube.channel_title if ch.youtube.connected else 'مش مربوط' }}</span>
+    <span class="chip {{ 'ok' if (now - heartbeat) < 60 else 'err' }}">المحرك: {{ 'شغال' if (now - heartbeat) < 60 else 'واقف' }}</span>
+  </div>
+  {% if not g.tts_api_key or not g.client_id or not ch.youtube.connected %}
+  <p><a class="btn primary" href="{{ url_for('setup') }}">كمّل الربط (مرة واحدة)</a></p>
+  {% endif %}
+</section>
+
+<section class="card" id="voice">
+  <h2>١. جرّب الصوت قبل أي حاجة</h2>
+  <p class="sub">اسمع الصوت بجملة من عندك. لو عجبك، احفظه للقناة وكل الفيديوهات هتتعمل بيه.</p>
+  <form id="vform">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="hidden" name="channel" value="{{ cid }}">
+    <label for="vtext">الجملة اللي هتتقري (إنجليزي)</label>
+    <textarea id="vtext" name="text" class="ltr">Should you claim Social Security at 62, 67, or 70? Let's run the real numbers, step by step, so you can decide with confidence.</textarea>
+    <div class="grid" style="margin-top:6px">
+      <div><label for="vvoice">الصوت</label>
+        <select id="vvoice" name="voice">{% for v, label in voices %}<option value="{{ v }}" {{ 'selected' if v == ch.voice.name }}>{{ label }}</option>{% endfor %}</select></div>
+      <div><label for="vrate">السرعة: <b id="vrateval">{{ ch.voice.rate }}</b></label>
+        <input id="vrate" type="range" name="rate" min="0.8" max="1.2" step="0.02" value="{{ ch.voice.rate }}" style="width:100%;accent-color:var(--gold)"></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button type="button" class="btn primary" id="vplay" {{ 'disabled' if not g.tts_api_key }}>▶ جرّب الصوت</button>
+      <button type="button" class="btn" id="vsave" {{ 'disabled' if not g.tts_api_key }}>احفظ الصوت ده للقناة</button>
+      <span class="sub" id="vmsg">{{ '' if g.tts_api_key else 'حط مفتاح الصوت الأول من صفحة الربط.' }}</span>
+    </div>
+    <audio id="vaudio" controls style="width:100%;margin-top:10px;display:none"></audio>
+  </form>
+</section>
+
+<section class="card">
+  <h2>٢. الفيديوهات الجاهزة ({{ bundle|length }})</h2>
+  <p class="sub">مكتوبة كاملة: السكريبت والعنوان والوصف بالفصول (00:00) والكلمات المفتاحية والهاشتاجات والصورة المصغرة. الأرقام من المواقع الرسمية لسنة 2027.</p>
+  {% set added = bundle|selectattr('in_db')|list|length %}
+  {% if added < bundle|length %}
+  <form method="post" action="{{ url_for('studio_add') }}" class="grid">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <div><label for="start">يبدأ النشر يوم (بتوقيت أمريكا)</label><input id="start" type="date" name="start" value="{{ tomorrow }}" class="ltr" style="width:100%;min-height:44px;border-radius:12px;border:1px solid var(--line2);background:var(--card2);color:var(--ink);padding:8px 12px"></div>
+    <div><label for="per_day">كام فيديو في اليوم</label><select id="per_day" name="per_day"><option value="2" selected>2 (9 الصبح و3 العصر)</option><option value="1">1 (9 الصبح)</option></select></div>
+    <div style="align-self:end"><button class="btn primary" style="width:100%">ضيف {{ bundle|length - added }} فيديو للطابور</button></div>
+  </form>
+  {% else %}<p><span class="chip ok">كلهم متضافين للطابور ✅</span> <a href="{{ url_for('review') }}">تابعهم من صفحة الفيديوهات</a></p>{% endif %}
+  <details style="margin-top:10px"><summary>شوف القايمة والصور المصغرة قبل التوليد</summary>
+  <div class="tablewrap"><table>
+    <tr><th>#</th><th>العنوان</th><th>السلسلة</th><th></th></tr>
+    {% for b in bundle %}
+    <tr><td>{{ loop.index }}</td><td class="title-en" style="font-size:14px">{{ b.title }}</td><td class="sub">{{ b.series }}</td>
+      <td><a class="btn small" href="{{ url_for('studio_thumb', name=b.file[:-5]) }}" target="_blank" rel="noopener">الصورة</a>{% if b.in_db %} <span class="chip ok">في الطابور</span>{% endif %}</td></tr>
+    {% endfor %}
+  </table></div></details>
+</section>
+
+<section class="card">
+  <h2>٣. شغل البرنامج دلوقتي</h2>
+  <div class="grid">
+    <a class="stat" href="{{ url_for('review') }}"><b>{{ counts.review }}</b><span>مستني موافقتك</span></a>
+    <a class="stat" href="{{ url_for('review') }}"><b>{{ counts.working }}</b><span>بيتعمل دلوقتي</span></a>
+    <a class="stat" href="{{ url_for('review') }}"><b>{{ counts.ready }}</b><span>جاهز للرفع</span></a>
+    <a class="stat" href="{{ url_for('review') }}"><b>{{ counts.done }}</b><span>اترفع</span></a>
+    {% if counts.failed %}<a class="stat bad" href="{{ url_for('review') }}"><b>{{ counts.failed }}</b><span>فيه مشكلة</span></a>{% endif %}
+  </div>
+  <p class="sub">كل فيديو بيعدّي على فحص الأرقام الأول، وبعدها يستنى موافقتك من صفحة «الفيديوهات». لما تطمن على أول 3، شغّل «النشر التلقائي» من الإعدادات.</p>
+</section>
+
+<section class="card">
+  <h2>فولدرات على جهازك</h2>
+  <p class="sub">فيديو جديد من Claude: حط ملف الـ <code>.json</code> هنا وهيتسحب لوحده:</p>
+  <p class="ltr"><code>{{ inbox }}</code></p>
+  <p class="sub">صور وشوش للصور المصغرة (اختياري): حط صور أشخاص كبار في السن في الفولدرات دي حسب التعبير، والبرنامج هيختار منها. من غيرها بيرسم رسمة بدل الصورة.</p>
+  <p class="ltr"><code>{{ faces }}/thinking</code> · <code>worried</code> · <code>happy</code></p>
+</section>
+
+<script>
+(function(){
+  const f=document.getElementById('vform'), a=document.getElementById('vaudio'), m=document.getElementById('vmsg'), r=document.getElementById('vrate');
+  r.addEventListener('input',()=>{document.getElementById('vrateval').textContent=r.value});
+  async function go(save){
+    const fd=new FormData(f); if(save) fd.append('save','1');
+    m.textContent='بيجهز الصوت…';
+    try{
+      const res=await fetch('{{ url_for("test_voice") }}',{method:'POST',body:fd});
+      if(!res.ok||!(res.headers.get('Content-Type')||'').includes('audio')){m.textContent='الصوت ماشتغلش. اتأكد من مفتاح الصوت في صفحة الربط.';return}
+      const b=await res.blob(); a.src=URL.createObjectURL(b); a.style.display='block'; a.play();
+      m.textContent=save?'اتحفظ ✅ كل الفيديوهات الجاية هتتعمل بالصوت ده.':'';
+    }catch(e){m.textContent='الصوت ماشتغلش: '+e}
+  }
+  document.getElementById('vplay').addEventListener('click',()=>go(false));
+  document.getElementById('vsave').addEventListener('click',()=>go(true));
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "id": "bm-22-working-past-65-medicare",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Still working at 65",
+   "pill": "WORKING AT 65",
+   "lines": [
+    {
+     "text": "Still working",
+     "color": "white"
+    },
+    {
+     "text": "at 65?",
+     "color": "accent",
+     "cue": "65"
+    }
+   ],
+   "sub": {
+    "text": "You may be able to delay Part B, safely.",
+    "color": "accent2",
+    "cue": "safely"
+   },
+   "vo": "More Americans are working past 65, and many have good health insurance from their job. Do you still need Medicare? Sometimes not yet, but only if your situation meets the rules. Here's how to delay Part B without a penalty, and one trap that catches people with health savings accounts."
+  },
+  {
+   "type": "cards",
+   "chapter": "The 20-employee test",
+   "label": "THE 20-EMPLOYEE TEST",
+   "cards": [
+    {
+     "label": "20 OR MORE",
+     "value": "Job plan pays first · can delay B",
+     "color": "accent2",
+     "cue": "20 or more"
+    },
+    {
+     "label": "FEWER THAN 20",
+     "value": "Medicare pays first · sign up",
+     "color": "alert",
+     "cue": "fewer"
+    }
+   ],
+   "vo": "The key test is employer size. If your employer, or your spouse's, has 20 or more employees, the job plan usually pays first, and you can generally delay Part B. With fewer than 20 employees, Medicare usually pays first, so you should normally sign up for Part B at 65, or your job plan may pay very little."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part A anyway?",
+   "label": "PART A AT 65?",
+   "cards": [
+    {
+     "label": "OFTEN FREE",
+     "value": "Many people take Part A",
+     "color": "accent",
+     "cue": "free"
+    },
+    {
+     "label": "BUT",
+     "value": "Not if you use an HSA",
+     "color": "alert",
+     "cue": "HSA"
+    }
+   ],
+   "vo": "Many working people take premium-free Part A at 65 and delay only Part B. It can act as secondary hospital coverage. But there's an exception that matters a lot."
+  },
+  {
+   "type": "headline",
+   "chapter": "The HSA trap",
+   "pill": "HSA WARNING",
+   "lines": [
+    {
+     "text": "Enrolled in Medicare?",
+     "color": "white"
+    },
+    {
+     "text": "No more HSA deposits",
+     "color": "alert",
+     "cue": "no more"
+    }
+   ],
+   "sub": {
+    "text": "Part A can be backdated up to 6 months.",
+    "color": "accent",
+    "cue": "backdated"
+   },
+   "vo": "If you contribute to a health savings account, an HSA, you can't keep contributing once you're enrolled in any part of Medicare. And when you sign up for Part A after 65, coverage is usually backdated up to six months. So stop HSA contributions about six months before you enroll, or you may owe tax penalties."
+  },
+  {
+   "type": "cards",
+   "chapter": "The 8-month window",
+   "label": "WHEN WORK OR COVERAGE ENDS",
+   "cards": [
+    {
+     "label": "WINDOW",
+     "value": "8 months",
+     "color": "accent2",
+     "cue": "8 months"
+    },
+    {
+     "label": "STARTS",
+     "value": "When work or coverage ends, whichever first",
+     "color": "accent",
+     "cue": "whichever"
+    },
+    {
+     "label": "PENALTY",
+     "value": "None, if you use it",
+     "color": "accent2",
+     "cue": "none"
+    }
+   ],
+   "vo": "When your job or your job coverage ends, whichever happens first, you get a special enrollment period of eight months to sign up for Part B with no penalty. Don't count COBRA as extending it. The eight months start when the job ends, even if COBRA continues."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Paperwork",
+   "title": "PAPERWORK TO SIGN UP LATER",
+   "items": [
+    {
+     "text": "Form CMS-40B · application for Part B",
+     "cue": "40B"
+    },
+    {
+     "text": "Form CMS-L564 · proof of job coverage",
+     "cue": "L564"
+    },
+    {
+     "text": "Submit online, by fax or mail",
+     "cue": "submit"
+    }
+   ],
+   "vo": "The paperwork: form CMS-40B, the application for Part B, and form CMS-L564, which your employer fills out to prove you had coverage based on current work. You can submit them online through Social Security, or by fax or mail."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if I miss the 8 months?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Then the 10% penalty and a waiting period can apply.",
+    "color": "accent"
+   },
+   "vo": "What if you miss the eight months? Then you'd have to wait for the General Enrollment Period, January to March, and the Part B penalty of 10% for each 12 months without coverage may apply. Put the deadline on your calendar the day you retire.",
+   "chapter": "Missed it?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Real example",
+   "label": "EXAMPLE · KAREN",
+   "cards": [
+    {
+     "label": "AT 65",
+     "value": "Works · company has 200 employees",
+     "color": "accent",
+     "cue": "200"
+    },
+    {
+     "label": "DOES",
+     "value": "Takes Part A · delays Part B",
+     "color": "accent2",
+     "cue": "delays"
+    },
+    {
+     "label": "RETIRES AT 68",
+     "value": "Signs up within 8 months · no penalty",
+     "color": "accent2",
+     "cue": "68"
+    }
+   ],
+   "vo": "An example. Karen is 65 and works for a company with 200 employees that covers her. She takes premium-free Part A, delays Part B, and stops her HSA contributions. When she retires at 68, she files the two forms and signs up for Part B within the eight-month window. No penalty, and no gap in coverage."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does my spouse's job count?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, if it's current employment.",
+    "color": "accent"
+   },
+   "vo": "Does coverage from your spouse's job count? Yes, as long as your spouse is still working there and the plan is based on that current job. The same 20-employee rule applies.",
+   "chapter": "Spouse's job"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL RULES",
+   "domain": "medicare.gov",
+   "cta": "Next: SSI 2027",
+   "vo": "The official rules are linked below. Next: SSI in 2027, who qualifies and how much it pays."
+  }
+ ],
+ "facts": [
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "form CMS-40B"
+  },
+  {
+   "value": "200",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "68",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": "example"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · Working past 65",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start"
+  },
+  {
+   "name": "Medicare.gov · Avoid late enrollment penalties",
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties"
+  }
+ ],
+ "ticker": [
+  "20+ employees · job plan usually pays first",
+  "8 months to sign up after work or coverage ends",
+  "COBRA doesn't count",
+  "Stop HSA contributions 6 months before Part A"
+ ],
+ "youtube": {
+  "title": "Working Past 65? The 8-Month Medicare Rule You Need to Know",
+  "description": "Still working at 65 with health insurance from your job? You may be able to delay Medicare Part B, but only if you follow the rules. Here's the 20-employee test, the 8-month window, and the HSA trap.\n\nIn this video:\n• When you can delay Part B safely\n• The 20-employee rule\n• The 8-month special enrollment period\n• The HSA contribution trap\n\nOfficial sources:\n• Medicare.gov · Working past 65: https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start\n• Medicare.gov · Avoid late enrollment penalties: https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties\n\nWatch next: SSI 2027: Who Qualifies and How Much It Pays\n\n#Medicare #Turning65 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "working past 65 medicare",
+   "delay medicare part b",
+   "medicare special enrollment period",
+   "8 month rule medicare",
+   "medicare and employer insurance",
+   "hsa and medicare",
+   "cms-l564"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "STILL WORKING AT 65?",
+  "hook": "THE 8-MONTH RULE",
+  "mood": "thinking",
+  "big": "8 MONTHS",
+  "line": "to sign up after job coverage ends",
+  "strip": 8,
+  "strip_mark": 8,
+  "note": "Only for coverage from current work",
+  "template": "BM"
+ }
+}

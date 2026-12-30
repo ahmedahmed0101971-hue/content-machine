@@ -1,0 +1,276 @@
+{
+ "schema": 1,
+ "id": "bm-30-social-security-scams-red-flags",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Protect yourself",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Scammers pose as Social Security",
+   "pill": "SCAM ALERT",
+   "lines": [
+    {
+     "text": "That call isn't",
+     "color": "white"
+    },
+    {
+     "text": "Social Security",
+     "color": "alert",
+     "cue": "isn't"
+    }
+   ],
+   "sub": {
+    "text": "5 red flags that give it away.",
+    "color": "accent2",
+    "cue": "5"
+   },
+   "vo": "Scammers pretend to be Social Security every single day, by phone, text, email and even letters. They sound official, and they're good at creating panic. Here are five red flags that give them away, so you can hang up with confidence, and share this with someone you love."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · Threats",
+   "label": "RED FLAG 1 · THREATS",
+   "cards": [
+    {
+     "label": "THEY SAY",
+     "value": "Your number is suspended · you'll be arrested",
+     "color": "alert",
+     "cue": "suspended"
+    },
+    {
+     "label": "TRUTH",
+     "value": "Social Security doesn't threaten",
+     "color": "accent2",
+     "cue": "truth"
+    }
+   ],
+   "vo": "Red flag one: threats. They say your Social Security number has been suspended, or that police will arrest you unless you act now. Real Social Security doesn't suspend numbers this way and doesn't threaten arrest."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Strange payments",
+   "label": "RED FLAG 2 · STRANGE PAYMENT",
+   "cards": [
+    {
+     "label": "THEY WANT",
+     "value": "Gift cards · crypto · wire · cash by mail",
+     "color": "alert",
+     "cue": "gift cards"
+    },
+    {
+     "label": "TRUTH",
+     "value": "Never how real agencies collect",
+     "color": "accent2",
+     "cue": "never"
+    }
+   ],
+   "vo": "Red flag two: they want payment by gift card, cryptocurrency, wire transfer, a payment app, or cash in the mail. No real government agency collects money that way. This alone means it's a scam."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · Codes and personal info",
+   "label": "RED FLAG 3 · CODES AND INFO",
+   "cards": [
+    {
+     "label": "THEY ASK",
+     "value": "For your sign-in code or full number",
+     "color": "alert",
+     "cue": "code"
+    },
+    {
+     "label": "TRUTH",
+     "value": "Never share a code with anyone",
+     "color": "accent2",
+     "cue": "never share"
+    }
+   ],
+   "vo": "Red flag three: they ask for a sign-in code sent to your phone, your full Social Security number, or bank details. A sign-in code is the key to your account. Never read it to anyone."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Fake proof",
+   "label": "RED FLAG 4 · FAKE PROOF",
+   "cards": [
+    {
+     "label": "THEY SEND",
+     "value": "Badge photos · official-looking letters",
+     "color": "alert",
+     "cue": "badge"
+    },
+    {
+     "label": "CALLER ID",
+     "value": "Can be faked",
+     "color": "alert",
+     "cue": "faked"
+    }
+   ],
+   "vo": "Red flag four: fake proof. They text a photo of a badge, send an official-looking letter, or call from a number that shows Social Security on caller ID. All of these can be faked easily."
+  },
+  {
+   "type": "cards",
+   "chapter": "5 · Pressure and secrecy",
+   "label": "RED FLAG 5 · PRESSURE",
+   "cards": [
+    {
+     "label": "THEY SAY",
+     "value": "Act now · don't tell anyone",
+     "color": "alert",
+     "cue": "act now"
+    },
+    {
+     "label": "TRUTH",
+     "value": "Real problems can wait for you to check",
+     "color": "accent2",
+     "cue": "wait"
+    }
+   ],
+   "vo": "Red flag five: pressure and secrecy. They demand you act immediately, stay on the line, and tell no one, not even family or your bank. Real problems can wait while you hang up and check."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What to do",
+   "title": "IF YOU GET ONE",
+   "items": [
+    {
+     "text": "Hang up or don't reply",
+     "cue": "hang up"
+    },
+    {
+     "text": "Call Social Security at the number on ssa.gov",
+     "cue": "number"
+    },
+    {
+     "text": "Report it at oig.ssa.gov",
+     "cue": "report"
+    },
+    {
+     "text": "Paid already? Call your bank now",
+     "cue": "bank"
+    }
+   ],
+   "vo": "If you get one: hang up, or don't reply. If you're worried, look up the official number on ssa.gov yourself and call. Report the scam at oig.ssa.gov. And if you already paid or shared information, call your bank or card company right away and consider a credit freeze."
+  },
+  {
+   "type": "headline",
+   "chapter": "Share this",
+   "pill": "PROTECT FAMILY",
+   "lines": [
+    {
+     "text": "Share this with",
+     "color": "white"
+    },
+    {
+     "text": "someone you love",
+     "color": "accent2",
+     "cue": "love"
+    }
+   ],
+   "sub": {
+    "text": "Scammers target older adults most.",
+    "color": "accent",
+    "cue": "target"
+   },
+   "vo": "Scammers target older adults most of all. Sharing this video with a parent or grandparent might be the most valuable thing you do today."
+  },
+  {
+   "type": "cards",
+   "chapter": "What the real Social Security does",
+   "label": "THE REAL SOCIAL SECURITY…",
+   "cards": [
+    {
+     "label": "MAY",
+     "value": "Call if you have business with them",
+     "color": "accent",
+     "cue": "may"
+    },
+    {
+     "label": "WILL NEVER",
+     "value": "Threaten or demand fast payment",
+     "color": "alert",
+     "cue": "never"
+    },
+    {
+     "label": "WILL NEVER",
+     "value": "Ask for gift cards or crypto",
+     "color": "alert",
+     "cue": "gift"
+    }
+   ],
+   "vo": "To be fair, the real Social Security may call you, usually if you already have business with them, like an application. But they will never threaten you, never demand immediate payment, and never ask for gift cards, crypto, or a sign-in code."
+  },
+  {
+   "type": "outro",
+   "kicker": "REPORT SCAMS",
+   "domain": "oig.ssa.gov",
+   "cta": "Start from video 1",
+   "vo": "That completes our first series. If you're new here, start with video one: 62 versus 67 versus 70, the real math. Subscribe to Benefit Math for clear, accurate answers every week."
+  }
+ ],
+ "facts": [
+  {
+   "value": "5",
+   "source": "https://www.ssa.gov/scam/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Protect yourself from scams",
+   "url": "https://www.ssa.gov/scam/"
+  }
+ ],
+ "ticker": [
+  "Social Security won't threaten arrest",
+  "Never pays with gift cards or crypto",
+  "Never asks for sign-in codes",
+  "Report at oig.ssa.gov"
+ ],
+ "youtube": {
+  "title": "Social Security Scams: 5 Red Flags to Spot Right Away",
+  "description": "Scammers pretend to be Social Security to steal money and personal information. Here are five red flags that give them away, what the real Social Security will never do, and where to report a scam.\n\nIn this video:\n• Threats of arrest or a suspended number\n• Demands for gift cards, crypto or wire transfers\n• Requests for sign-in codes\n• Fake letters, badges and caller ID\n• Where to report\n\nOfficial sources:\n• SSA · Protect yourself from scams: https://www.ssa.gov/scam/\n\nWatch next: Social Security at 62 vs 67 vs 70: The Real Math\n\n#ScamAlert #SocialSecurity #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security scam",
+   "social security scam calls",
+   "ssa scam",
+   "how to spot a scam",
+   "senior scams",
+   "report social security scam",
+   "social security impersonation"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SCAM ALERT",
+  "hook": "HANG UP IF…",
+  "mood": "worried",
+  "big": "5 RED FLAGS",
+  "line": "that give a scammer away",
+  "strip": 0,
+  "note": "Real Social Security never asks for gift cards",
+  "template": "BM"
+ }
+}

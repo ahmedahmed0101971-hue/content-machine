@@ -50,3 +50,19 @@ code{background:var(--card2);padding:2px 6px;border-radius:6px;direction:ltr;uni
 .dot{display:inline-block;width:10px;height:10px;border-radius:999px;margin-inline-end:6px}
 .dot.ok{background:var(--green)}.dot.bad{background:var(--red)}
 details summary{cursor:pointer;color:var(--green);font-weight:600;min-height:36px;display:flex;align-items:center}
+
+/* ---------- Benefit Math Studio (desktop edition) ---------- */
+body.desktop{--bg:#0B1E33;--card:#102A45;--card2:#0C2238;--line:#1E3B5C;--line2:#2A4B70;--ink:#F6F3EC;--muted:#AFC0D3;--green:#E8A33D;--green-bg:#3A2C12;--gold:#E8A33D;--amber:#F2C14E;--blue:#8FB3D9}
+body.desktop nav.main a.on{background:var(--gold);color:#0E2A47}
+body.desktop .btn.primary{background:var(--gold);border-color:var(--gold);color:#0E2A47}
+body.desktop .chip.ok{background:#16382A;color:#7FD9A8}
+body.desktop h1,body.desktop h2{font-family:'Space Grotesk','IBM Plex Sans Arabic',sans-serif}
+.bm-logo{width:56px;height:56px;border-radius:50%;border:3px solid var(--gold,#E8A33D);display:flex;align-items:center;justify-content:center;gap:4px;flex:none}
+.bm-logo span{font:700 30px/1 'Space Grotesk',Inter,sans-serif;color:#F6F3EC}
+.bm-logo i{display:block;width:14px;height:5px;border-radius:2px;background:var(--gold,#E8A33D);margin:2px 0}
+.bm-logo i+i{position:relative;top:0}
+.bm-logo{flex-wrap:wrap;align-content:center}
+.stat{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:96px;border-radius:16px;background:var(--card2);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.stat b{font:700 34px/1 'Space Grotesk',Inter,sans-serif;color:var(--gold,#E8A33D)}
+.stat span{color:var(--muted);font-size:13px;margin-top:6px}
+.stat.bad b{color:var(--red)}

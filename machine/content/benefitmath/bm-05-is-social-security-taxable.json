@@ -1,0 +1,417 @@
+{
+ "schema": 1,
+ "id": "bm-05-is-social-security-taxable",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Taxes",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The question",
+   "pill": "TAXES",
+   "lines": [
+    {
+     "text": "Is your",
+     "color": "white"
+    },
+    {
+     "text": "Social Security",
+     "color": "accent"
+    },
+    {
+     "text": "taxable?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Up to 85% can be. Here's the formula.",
+    "color": "alert",
+    "cue": "85"
+   },
+   "vo": "Is your Social Security taxable? For a lot of retirees, part of it is. Up to 85% of your benefits can count as taxable income, depending on your other income. The good news: the formula is simple, and once you see it, you'll know exactly where you stand. Let's walk through it with a real example."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Combined income",
+   "title": "COMBINED INCOME =",
+   "items": [
+    {
+     "text": "Your adjusted gross income",
+     "cue": "adjusted gross"
+    },
+    {
+     "text": "+ tax-exempt interest",
+     "cue": "tax-exempt"
+    },
+    {
+     "text": "+ half of your Social Security",
+     "cue": "half"
+    }
+   ],
+   "vo": "It starts with what the IRS calls combined income. Take your adjusted gross income, which includes things like pensions, IRA withdrawals and wages. Add any tax-exempt interest, like municipal bond interest. Then add half of your Social Security benefits. That total is your combined income."
+  },
+  {
+   "type": "cards",
+   "chapter": "The thresholds",
+   "label": "THE THRESHOLDS",
+   "cards": [
+    {
+     "label": "SINGLE",
+     "value": "$25,000 → up to 50% · $34,000 → up to 85%",
+     "color": "accent",
+     "cue": "single"
+    },
+    {
+     "label": "MARRIED, JOINT",
+     "value": "$32,000 → up to 50% · $44,000 → up to 85%",
+     "color": "accent2",
+     "cue": "married"
+    }
+   ],
+   "vo": "Now compare it with two thresholds. If you file single and your combined income is between $25,000 and $34,000, up to 50% of your benefits can be taxable. Above $34,000, up to 85%. If you're married filing jointly, the numbers are $32,000 and $44,000. And here's something most people don't know: these thresholds have never been adjusted for inflation. They date back to 1984 and 1993, which is why more retirees pay this tax every year."
+  },
+  {
+   "type": "cards",
+   "chapter": "Worked example",
+   "label": "EXAMPLE · SINGLE",
+   "cards": [
+    {
+     "label": "IRA + PENSION",
+     "value": "$20,000",
+     "color": "accent",
+     "cue": "20,000"
+    },
+    {
+     "label": "SOCIAL SECURITY",
+     "value": "$24,000 → half = $12,000",
+     "color": "accent2",
+     "cue": "half"
+    },
+    {
+     "label": "COMBINED INCOME",
+     "value": "$32,000",
+     "color": "alert",
+     "cue": "32,000"
+    }
+   ],
+   "vo": "Example. You're single. You take $20,000 a year from an IRA and a small pension, and you get $24,000 a year in Social Security. Half of that is $12,000. Add it to the $20,000, and your combined income is $32,000. That's above $25,000, so some of your benefits are taxable."
+  },
+  {
+   "type": "before_after",
+   "chapter": "How much is taxable",
+   "label": "HOW MUCH IS TAXABLE?",
+   "before": "$32,000 − $25,000",
+   "after": "$3,500 TAXABLE",
+   "after_color": "alert",
+   "badge": "NOT $3,500 OF TAX · $3,500 OF INCOME",
+   "note": "Taxed at your normal rate, often 10% or 12%.",
+   "before_cue": "over the threshold",
+   "after_cue": "3,500",
+   "badge_cue": "not",
+   "note_cue": "normal rate",
+   "vo": "You're $7,000 over the first threshold. In this range, half of the amount over the line becomes taxable, so $3,500 of your Social Security counts as taxable income. Important: that's not $3,500 of tax. It's $3,500 added to your taxable income, taxed at your normal rate, which for many retirees is 10% or 12%. Above the second threshold the formula gets steeper, up to that 85% cap. IRS Publication 915 has a worksheet that does it for you."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Avoid a surprise bill",
+   "title": "AVOID A TAX-TIME SURPRISE",
+   "items": [
+    {
+     "text": "File Form W-4V with Social Security",
+     "cue": "w-4v"
+    },
+    {
+     "text": "Choose 7%, 10%, 12% or 22%",
+     "cue": "choose"
+    },
+    {
+     "text": "Or make quarterly estimated payments",
+     "cue": "quarterly"
+    }
+   ],
+   "vo": "To avoid a surprise bill in April, you can have federal tax withheld right from your check. File Form W-4V with Social Security and choose 7, 10, 12 or 22% withholding. Or make quarterly estimated payments. Either way, you won't get hit with one big bill."
+  },
+  {
+   "type": "headline",
+   "chapter": "What about your state",
+   "pill": "STATE TAXES",
+   "lines": [
+    {
+     "text": "Most states",
+     "color": "white"
+    },
+    {
+     "text": "don't tax it",
+     "color": "accent2",
+     "cue": "don't"
+    }
+   ],
+   "sub": {
+    "text": "A few do. Check your state's revenue department.",
+    "color": "accent",
+    "cue": "few"
+   },
+   "vo": "And state taxes? Most states don't tax Social Security at all. A few do, usually with their own income limits or exemptions. Check your state's department of revenue, or ask your tax preparer, because the rules change from year to year."
+  },
+  {
+   "type": "cards",
+   "chapter": "Married example",
+   "label": "EXAMPLE · MARRIED FILING JOINTLY",
+   "cards": [
+    {
+     "label": "PENSIONS + IRA",
+     "value": "$28,000",
+     "color": "accent",
+     "cue": "28,000"
+    },
+    {
+     "label": "BOTH BENEFITS",
+     "value": "$40,000 → half = $20,000",
+     "color": "accent2",
+     "cue": "half"
+    },
+    {
+     "label": "COMBINED",
+     "value": "$48,000 · above $44,000",
+     "color": "alert",
+     "cue": "48,000"
+    }
+   ],
+   "vo": "A married example. A couple filing jointly has $28,000 from pensions and IRA withdrawals, and $40,000 a year in Social Security between them. Half of the benefits is $20,000. Combined income: $48,000. That's above the $44,000 line, so up to 85% of their benefits can be taxable. The worksheet in Publication 915 works out the exact amount, and for many couples in this range it ends up well under the maximum."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What raises combined income",
+   "title": "THESE CAN PUSH YOU OVER",
+   "items": [
+    {
+     "text": "Big IRA or 401(k) withdrawals",
+     "cue": "withdrawals"
+    },
+    {
+     "text": "Required minimum distributions",
+     "cue": "required"
+    },
+    {
+     "text": "Selling investments at a gain",
+     "cue": "selling"
+    },
+    {
+     "text": "A part-time job",
+     "cue": "part-time"
+    }
+   ],
+   "vo": "Watch out for things that push combined income up in one year: a big IRA or 401(k) withdrawal, required minimum distributions, selling investments at a gain, or starting a part-time job. Spreading large withdrawals over several years can keep more of your benefit tax-free."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Are Roth withdrawals counted?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Qualified Roth withdrawals don't count.",
+    "color": "accent"
+   },
+   "vo": "Do Roth IRA withdrawals count? Qualified withdrawals from a Roth IRA are tax-free and are not included in combined income, which is why many retirees use Roth savings to cover big expenses without making more of their Social Security taxable.",
+   "chapter": "Roth withdrawals"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does SSI get taxed?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. SSI is not taxable.",
+    "color": "accent"
+   },
+   "vo": "And SSI? Supplemental Security Income is not taxable at all. This whole formula applies to Social Security retirement, survivor and disability benefits, not SSI.",
+   "chapter": "What about SSI?"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL RULES",
+   "domain": "irs.gov/pub915",
+   "cta": "Next: 7 costly mistakes",
+   "vo": "The official worksheet is in IRS Publication 915, linked below. In the next video: seven Social Security mistakes that shrink your check for life."
+  }
+ ],
+ "facts": [
+  {
+   "value": "85%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$25,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$34,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$32,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$44,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$20,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$24,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$12,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "half of 24,000"
+  },
+  {
+   "value": "$7,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "32,000 - 25,000"
+  },
+  {
+   "value": "$3,500",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "50% of 7,000"
+  },
+  {
+   "value": "12%",
+   "source": "https://www.irs.gov/forms-pubs/about-form-w-4-v",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "22%",
+   "source": "https://www.irs.gov/forms-pubs/about-form-w-4-v",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1984",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1993",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "915",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$28,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$40,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$48,000",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "28,000 + 20,000"
+  },
+  {
+   "value": "401(k)",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Income taxes and your benefit",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/taxes.html"
+  },
+  {
+   "name": "IRS · Publication 915",
+   "url": "https://www.irs.gov/publications/p915"
+  },
+  {
+   "name": "IRS · Form W-4V",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-4-v"
+  }
+ ],
+ "ticker": [
+  "Combined income = AGI + tax-free interest + half of benefits",
+  "Single · $25,000 / $34,000",
+  "Married filing jointly · $32,000 / $44,000",
+  "Up to 50% or 85% can be taxable"
+ ],
+ "youtube": {
+  "title": "Is Social Security Taxable? How Much You Could Owe (With Examples)",
+  "description": "Up to 85% of your Social Security can be taxable, depending on your income. Here's the simple formula the IRS uses, the thresholds that decide it, and a worked example you can copy.\n\nIn this video:\n• The 'combined income' formula the IRS uses\n• The $25,000 and $32,000 thresholds\n• A worked example with real numbers\n• How to have tax withheld from your check\n\nOfficial sources:\n• SSA · Income taxes and your benefit: https://www.ssa.gov/benefits/retirement/planner/taxes.html\n• IRS · Publication 915: https://www.irs.gov/publications/p915\n• IRS · Form W-4V: https://www.irs.gov/forms-pubs/about-form-w-4-v\n\nWatch next: 7 Social Security Mistakes That Shrink Your Check for Life\n\n#SocialSecurity #Taxes #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "is social security taxable",
+   "social security taxes",
+   "how much of my social security is taxable",
+   "combined income social security",
+   "social security tax thresholds",
+   "taxes in retirement",
+   "form w-4v"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "C",
+  "chip": "TAXES ON SOCIAL SECURITY",
+  "hook": "UP TO 85% TAXED?",
+  "hl": "85%",
+  "mood": "worried",
+  "bar": 85,
+  "bar_label": "TAXABLE",
+  "line": "of your benefit · depends on your income",
+  "cta": "CHECK YOUR NUMBER",
+  "template": "BM"
+ }
+}

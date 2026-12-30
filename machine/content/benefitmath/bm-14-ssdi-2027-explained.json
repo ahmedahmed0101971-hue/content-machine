@@ -1,0 +1,351 @@
+{
+ "schema": 1,
+ "id": "bm-14-ssdi-2027-explained",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Disability",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "What SSDI is",
+   "pill": "SSDI 2027",
+   "lines": [
+    {
+     "text": "Can't work because",
+     "color": "white"
+    },
+    {
+     "text": "of a disability?",
+     "color": "accent",
+     "cue": "disability"
+    }
+   ],
+   "sub": {
+    "text": "SSDI is insurance you already paid for.",
+    "color": "accent2",
+    "cue": "insurance"
+   },
+   "vo": "If a medical condition keeps you from working, Social Security Disability Insurance, SSDI, may pay you a monthly check. It's not welfare. It's insurance you paid for through payroll taxes. In 2027 the average disabled worker gets about $1,701 a month, up from $1,642. Let's go through who qualifies, the key 2027 numbers, the waiting periods, and how to apply the right way."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who qualifies",
+   "title": "TO QUALIFY FOR SSDI",
+   "items": [
+    {
+     "text": "Enough recent work credits",
+     "cue": "credits"
+    },
+    {
+     "text": "Can't do substantial work",
+     "cue": "substantial"
+    },
+    {
+     "text": "Condition lasts 12+ months or is terminal",
+     "cue": "12"
+    },
+    {
+     "text": "Under full retirement age",
+     "cue": "under"
+    }
+   ],
+   "vo": "To qualify, you need enough work credits, and recent ones. Most people need 40 credits, with 20 earned in the last 10 years, though younger workers need fewer. Your condition must keep you from doing substantial work, must be expected to last at least 12 months or result in death, and you must be under full retirement age. At full retirement age, SSDI simply turns into retirement benefits."
+  },
+  {
+   "type": "big_number",
+   "chapter": "The $1,770 rule",
+   "label": "SUBSTANTIAL GAINFUL ACTIVITY · 2027",
+   "value": 1770,
+   "prefix": "$",
+   "color": "accent",
+   "caption": "a month in gross earnings",
+   "cards": [
+    {
+     "label": "IF BLIND",
+     "value": "$2,950 a month",
+     "color": "accent2",
+     "cue": "blind"
+    }
+   ],
+   "vo": "The key number is substantial gainful activity. In 2027, if you're earning more than $1,770 a month from work, Social Security generally considers you able to work, and you won't qualify. For people who are blind, the limit is $2,950 a month."
+  },
+  {
+   "type": "cards",
+   "chapter": "The waiting periods",
+   "label": "TWO WAITING PERIODS",
+   "cards": [
+    {
+     "label": "FIRST CHECK",
+     "value": "After a 5-month wait",
+     "color": "alert",
+     "cue": "5-month"
+    },
+    {
+     "label": "MEDICARE",
+     "value": "After 24 months of SSDI",
+     "color": "alert",
+     "cue": "24 months"
+    },
+    {
+     "label": "EXCEPTIONS",
+     "value": "ALS and some others",
+     "color": "accent2",
+     "cue": "exception"
+    }
+   ],
+   "vo": "There are two waiting periods. First, SSDI doesn't pay for the first five full months after your disability begins. Second, Medicare starts only after you've been entitled to SSDI for 24 months. There are exceptions: people with ALS get Medicare as soon as SSDI starts, and those with end-stage kidney disease have their own rules."
+  },
+  {
+   "type": "cards",
+   "chapter": "Back pay",
+   "label": "BACK PAY",
+   "cards": [
+    {
+     "label": "RETROACTIVE",
+     "value": "Up to 12 months before you applied",
+     "color": "accent",
+     "cue": "12"
+    },
+    {
+     "label": "SO",
+     "value": "Apply as soon as possible",
+     "color": "accent2",
+     "cue": "apply"
+    }
+   ],
+   "vo": "Because decisions can take months, SSDI can pay back benefits. It can go back up to 12 months before the month you applied, after the waiting period. Waiting to apply can mean losing months you'll never get back, so apply as soon as you think you qualify."
+  },
+  {
+   "type": "cards",
+   "chapter": "Working while on SSDI",
+   "label": "TRIAL WORK PERIOD",
+   "cards": [
+    {
+     "label": "TRIAL MONTH",
+     "value": "Earn over $1,270 in 2027",
+     "color": "accent",
+     "cue": "1,270"
+    },
+    {
+     "label": "YOU GET",
+     "value": "9 trial months",
+     "color": "accent2",
+     "cue": "9"
+    },
+    {
+     "label": "WITHIN",
+     "value": "A rolling 60-month window",
+     "color": "accent",
+     "cue": "60"
+    }
+   ],
+   "vo": "Want to try working again? The trial work period lets you test it without losing benefits. In 2027, any month you earn more than $1,270 counts as a trial month. You get nine of them within a rolling 60-month window, and you keep your full check during all nine. After that, there's a 36-month period when benefits can restart if earnings drop below the limit."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Apply the right way",
+   "title": "STRONGER APPLICATION",
+   "items": [
+    {
+     "text": "List every doctor and hospital",
+     "cue": "every doctor"
+    },
+    {
+     "text": "Describe what you can't do, day to day",
+     "cue": "day to day"
+    },
+    {
+     "text": "Keep copies of everything",
+     "cue": "copies"
+    },
+    {
+     "text": "Appeal within 60 days if denied",
+     "cue": "60 days"
+    }
+   ],
+   "vo": "Apply the right way. List every doctor, clinic and hospital, with dates. Describe what you can't do day to day, not just your diagnosis. Keep copies of everything you send. And if you're denied, which happens to many first applications, appeal within 60 days. Many people win on appeal."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I get SSDI and a private disability policy?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually yes, but the policy may reduce its payment.",
+    "color": "accent"
+   },
+   "vo": "Can you get SSDI and private disability insurance at the same time? Usually yes, but many private and employer policies reduce their own payment by the amount of your SSDI. Read your policy carefully.",
+   "chapter": "Private policies"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What happens at full retirement age?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "SSDI becomes retirement benefits. Same amount.",
+    "color": "accent"
+   },
+   "vo": "What happens when you reach full retirement age, 67 for most people today? Your SSDI automatically becomes a retirement benefit, usually for the same amount. Nothing to apply for.",
+   "chapter": "At full retirement age"
+  },
+  {
+   "type": "outro",
+   "kicker": "APPLY AT",
+   "domain": "ssa.gov/disability",
+   "cta": "Next: should you wait to 70?",
+   "vo": "You can apply online at ssa.gov. Next: should you wait until 70? Who wins and who loses."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$1,701",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,770",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,950",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,270",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,642",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "36",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Disability benefits",
+   "url": "https://www.ssa.gov/benefits/disability/"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "Average disabled worker · $1,701 a month",
+  "Substantial gainful activity · $1,770 a month",
+  "Blind · $2,950 a month",
+  "Trial work month · $1,270"
+ ],
+ "youtube": {
+  "title": "SSDI Explained 2027: Who Qualifies, How Much It Pays, and the $1,770 Rule",
+  "description": "Social Security disability, SSDI, pays an average of $1,701 a month in 2027. Here's who qualifies, the $1,770 earnings rule, the 5-month wait, when Medicare starts, and how to apply the right way.\n\nIn this video:\n• What SSDI is and the work credits you need\n• The 2027 substantial gainful activity limit\n• The 5-month waiting period and 24-month Medicare wait\n• Working while on SSDI: the trial work period\n\nOfficial sources:\n• SSA · Disability benefits: https://www.ssa.gov/benefits/disability/\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: Should You Wait Until 70? Who Wins and Who Loses\n\n#SSDI #SocialSecurity #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "ssdi 2027",
+   "social security disability",
+   "ssdi explained",
+   "how to qualify for ssdi",
+   "ssdi substantial gainful activity 2027",
+   "ssdi trial work period",
+   "ssdi waiting period",
+   "ssdi medicare"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SSDI 2027",
+  "hook": "THE $1,770 RULE",
+  "mood": "thinking",
+  "big": "$1,770",
+  "line": "a month · the 2027 work limit",
+  "strip": 0,
+  "note": "Blind: $2,950 · SSA 2027 fact sheet",
+  "template": "BM"
+ }
+}

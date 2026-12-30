@@ -1,0 +1,361 @@
+{
+ "schema": 1,
+ "id": "bm-04-medicare-7-month-window",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "One window at 65",
+   "pill": "MEDICARE",
+   "lines": [
+    {
+     "text": "Turning 65?",
+     "color": "white"
+    },
+    {
+     "text": "You get one window",
+     "color": "accent",
+     "cue": "one window"
+    }
+   ],
+   "sub": {
+    "text": "7 months. Miss it and penalties can last for life.",
+    "color": "alert",
+    "cue": "penalties"
+   },
+   "vo": "If you're turning 65, you get one window to sign up for Medicare without any penalty. It's seven months long, and if you miss it without other qualifying coverage, the penalty can last as long as you have Medicare. Here's exactly when it opens, when it closes, and when your coverage starts."
+  },
+  {
+   "type": "cards",
+   "chapter": "The 7 months",
+   "label": "YOUR INITIAL ENROLLMENT PERIOD",
+   "cards": [
+    {
+     "label": "BEFORE",
+     "value": "3 months before your birthday month",
+     "color": "accent",
+     "cue": "3 months before"
+    },
+    {
+     "label": "DURING",
+     "value": "The month you turn 65",
+     "color": "accent2",
+     "cue": "month you turn"
+    },
+    {
+     "label": "AFTER",
+     "value": "3 months after",
+     "color": "accent",
+     "cue": "3 months after"
+    }
+   ],
+   "vo": "Your Initial Enrollment Period is built around your 65th birthday month. It opens three months before that month, includes the month you turn 65, and closes three months after. Three, plus one, plus three: seven months."
+  },
+  {
+   "type": "before_after",
+   "chapter": "Example: a June birthday",
+   "label": "EXAMPLE · 65TH BIRTHDAY IN JUNE",
+   "before": "OPENS · MARCH",
+   "after": "CLOSES · SEPTEMBER",
+   "after_color": "accent2",
+   "badge": "BIRTHDAY ON THE 1st? IT SHIFTS A MONTH EARLIER",
+   "note": "Your window is March through September.",
+   "before_cue": "opens",
+   "after_cue": "closes",
+   "badge_cue": "1st",
+   "note_cue": "march through",
+   "vo": "Example. You turn 65 in June. Your window opens March 1 and closes at the end of September. One quirk: if your birthday is on the 1st of the month, Medicare treats you as turning 65 the month before, so everything shifts one month earlier."
+  },
+  {
+   "type": "checklist",
+   "chapter": "When coverage starts",
+   "title": "WHEN COVERAGE STARTS",
+   "items": [
+    {
+     "text": "Sign up before your birthday month: starts that month",
+     "cue": "before"
+    },
+    {
+     "text": "Sign up in your birthday month: starts next month",
+     "cue": "in your birthday month"
+    },
+    {
+     "text": "Sign up after: starts the month after you sign up",
+     "cue": "after"
+    }
+   ],
+   "vo": "When does coverage start? Sign up in the three months before your birthday month, and coverage starts the first day of your birthday month. Sign up during your birthday month or in the three months after, and coverage starts the first day of the month after you sign up. So signing up early avoids any gap."
+  },
+  {
+   "type": "headline",
+   "chapter": "Who is enrolled automatically",
+   "pill": "AUTOMATIC",
+   "lines": [
+    {
+     "text": "Already getting",
+     "color": "white"
+    },
+    {
+     "text": "Social Security?",
+     "color": "accent",
+     "cue": "already"
+    }
+   ],
+   "sub": {
+    "text": "You're usually enrolled in Parts A and B automatically.",
+    "color": "accent2",
+    "cue": "automatically"
+   },
+   "vo": "If you already get Social Security retirement benefits before you turn 65, you're usually enrolled in Medicare Parts A and B automatically, and your card arrives in the mail a few months before your birthday. If you're not getting Social Security yet, for example because you're delaying to 67 or 70, nothing happens automatically. You have to sign up yourself."
+  },
+  {
+   "type": "big_number",
+   "chapter": "If you miss it",
+   "label": "PART B LATE PENALTY",
+   "value": 10,
+   "prefix": "+",
+   "suffix": "%",
+   "color": "alert",
+   "caption": "for each full 12 months you could have had it",
+   "cards": [
+    {
+     "label": "HOW LONG",
+     "value": "Usually as long as you have Part B",
+     "color": "alert",
+     "cue": "as long"
+    },
+    {
+     "label": "EXCEPTION",
+     "value": "Job-based coverage",
+     "color": "accent2",
+     "cue": "exception"
+    }
+   ],
+   "vo": "Miss the window without other qualifying coverage, and Part B adds a 10% penalty for each full 12-month period you could have had it but didn't. You usually pay it as long as you have Part B. The big exception is coverage from your own or your spouse's current job, which gives you a special enrollment period later."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your checklist",
+   "title": "YOUR 65 CHECKLIST",
+   "items": [
+    {
+     "text": "Mark the 3 months before your birthday month",
+     "cue": "mark"
+    },
+    {
+     "text": "Delaying Social Security? Sign up yourself",
+     "cue": "sign up yourself"
+    },
+    {
+     "text": "Working with job coverage? Ask HR how it pairs with Medicare",
+     "cue": "ask"
+    },
+    {
+     "text": "Keep proof of other coverage",
+     "cue": "proof"
+    }
+   ],
+   "vo": "Your checklist. Mark the three months before your birthday month on your calendar. If you're delaying Social Security, sign up for Medicare yourself. If you're still working with health coverage from that job, ask your benefits office how it works with Medicare. And keep proof of that coverage, because you'll need it to avoid the penalty later."
+  },
+  {
+   "type": "cards",
+   "chapter": "Parts you sign up for",
+   "label": "WHAT YOU'RE SIGNING UP FOR",
+   "cards": [
+    {
+     "label": "PART A",
+     "value": "Hospital · usually no premium",
+     "color": "accent",
+     "cue": "part A"
+    },
+    {
+     "label": "PART B",
+     "value": "Doctors · monthly premium",
+     "color": "accent2",
+     "cue": "part B"
+    },
+    {
+     "label": "PART D",
+     "value": "Drugs · separate plan",
+     "color": "accent",
+     "cue": "part D"
+    }
+   ],
+   "vo": "When you sign up, here's what you're choosing. Part A is hospital coverage, and most people pay no premium for it if they or a spouse worked at least 10 years. Part B covers doctors and outpatient care and has a monthly premium, $209.40 in 2027. And Part D is drug coverage, which you get through a separate private plan or inside a Medicare Advantage plan. Part D has its own late penalty, so don't skip it unless you have other drug coverage that's as good."
+  },
+  {
+   "type": "cards",
+   "chapter": "If you already missed it",
+   "label": "MISSED IT? GENERAL ENROLLMENT",
+   "cards": [
+    {
+     "label": "WHEN",
+     "value": "January 1 – March 31",
+     "color": "accent",
+     "cue": "January"
+    },
+    {
+     "label": "COVERAGE",
+     "value": "Starts the month after you sign up",
+     "color": "accent2",
+     "cue": "starts"
+    },
+    {
+     "label": "PENALTY",
+     "value": "May still apply",
+     "color": "alert",
+     "cue": "penalty"
+    }
+   ],
+   "vo": "If you already missed your window and don't have job-based coverage, there's the General Enrollment Period, every year from January 1 to March 31. Coverage starts the month after you sign up, but the late penalty may still apply. It's a fix, not a free pass."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Still working at 65?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "You may be able to wait with job coverage.",
+    "color": "accent"
+   },
+   "vo": "Still working at 65 with health insurance from your job? If your employer has 20 or more employees, you can often delay Part B without a penalty, and sign up later during a special eight-month window after the job or coverage ends. Smaller employers are different, so ask your benefits office before you decide.",
+   "chapter": "Working at 65?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is retiree or COBRA coverage enough?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. It doesn't protect you from the penalty.",
+    "color": "accent"
+   },
+   "vo": "Is COBRA or retiree coverage enough to delay Part B? No. That's one of the most expensive misunderstandings in Medicare. Only coverage based on current employment counts for the special enrollment period. If you're on COBRA or a retiree plan, sign up for Medicare on time.",
+   "chapter": "COBRA doesn't count"
+  },
+  {
+   "type": "outro",
+   "kicker": "SIGN UP AT",
+   "domain": "ssa.gov/medicare",
+   "cta": "Next: the 10% penalty explained",
+   "vo": "You can sign up online through Social Security. Next, the Part B penalty in detail, and how to make sure it never applies to you."
+  }
+ ],
+ "facts": [
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "10%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "Part B penalty per full 12-month period"
+  },
+  {
+   "value": "12",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · When to sign up",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare"
+  },
+  {
+   "name": "Medicare.gov · Avoid late enrollment penalties",
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties"
+  }
+ ],
+ "ticker": [
+  "Window opens · 3 months before your 65th birthday month",
+  "Closes · 3 months after",
+  "Part B late penalty · 10% per 12 months",
+  "Already on Social Security? Enrolled automatically"
+ ],
+ "youtube": {
+  "title": "Medicare at 65: Your 7-Month Sign-Up Window (Don't Miss It)",
+  "description": "Turning 65? You get one 7-month window to sign up for Medicare without penalties. Here's exactly when it opens and closes, when coverage starts, and who is enrolled automatically.\n\nIn this video:\n• Your Initial Enrollment Period, month by month\n• When your coverage actually starts\n• Who gets Medicare automatically at 65\n• What happens if you miss the window\n\nOfficial sources:\n• Medicare.gov · When to sign up: https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare\n• Medicare.gov · Avoid late enrollment penalties: https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties\n\nWatch next: Medicare Part B Late Penalty: The 10% That Never Goes Away\n\n#Medicare #Turning65 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "medicare initial enrollment period",
+   "when to sign up for medicare",
+   "medicare at 65",
+   "medicare enrollment",
+   "medicare part b sign up",
+   "medicare late enrollment penalty",
+   "turning 65 medicare"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "MEDICARE AT 65",
+  "hook": "DON'T MISS THIS",
+  "mood": "worried",
+  "big": "7 MONTHS",
+  "line": "one window · no penalty",
+  "strip": 7,
+  "strip_mark": 4,
+  "note": "3 months before · birthday month · 3 after",
+  "template": "BM"
+ }
+}

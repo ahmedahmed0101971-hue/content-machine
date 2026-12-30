@@ -1,0 +1,355 @@
+{
+ "schema": 1,
+ "id": "bm-18-medicare-101-abcd",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Four parts",
+   "pill": "MEDICARE 101",
+   "lines": [
+    {
+     "text": "Medicare in",
+     "color": "white"
+    },
+    {
+     "text": "plain English",
+     "color": "accent",
+     "cue": "plain"
+    }
+   ],
+   "sub": {
+    "text": "Four parts. Two ways to combine them.",
+    "color": "accent2",
+    "cue": "four"
+   },
+   "vo": "Medicare can feel like alphabet soup. Part A, Part B, Part C, Part D, Medigap, Advantage. Let's make it simple. Four parts, what each one covers, what they cost in 2027, and the two basic ways people put them together."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part A · Hospital",
+   "label": "PART A · HOSPITAL INSURANCE",
+   "cards": [
+    {
+     "label": "COVERS",
+     "value": "Hospital stays · skilled nursing · hospice",
+     "color": "accent",
+     "cue": "covers"
+    },
+    {
+     "label": "COST",
+     "value": "Usually no premium",
+     "color": "accent2",
+     "cue": "no premium"
+    },
+    {
+     "label": "NEED",
+     "value": "About 40 work credits",
+     "color": "accent",
+     "cue": "40"
+    }
+   ],
+   "vo": "Part A is hospital insurance. It covers inpatient hospital stays, limited skilled nursing care after a hospital stay, hospice, and some home health care. Most people pay no premium for Part A, because they or a spouse paid Medicare taxes for at least 40 quarters, about 10 years. You still pay a deductible each time you're admitted."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part B · Medical",
+   "label": "PART B · MEDICAL INSURANCE",
+   "cards": [
+    {
+     "label": "COVERS",
+     "value": "Doctors · tests · outpatient · equipment",
+     "color": "accent",
+     "cue": "doctors"
+    },
+    {
+     "label": "2027 PREMIUM",
+     "value": "$209.40 a month",
+     "color": "alert",
+     "cue": "209"
+    },
+    {
+     "label": "DEDUCTIBLE",
+     "value": "$292 · then 20%",
+     "color": "accent2",
+     "cue": "292"
+    }
+   ],
+   "vo": "Part B is medical insurance. Doctor visits, lab tests, outpatient care, preventive screenings, and medical equipment like walkers. In 2027 the standard premium is $209.40 a month and the deductible is $292. After that, you usually pay 20% of the approved amount."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part C · Medicare Advantage",
+   "label": "PART C · MEDICARE ADVANTAGE",
+   "cards": [
+    {
+     "label": "WHAT",
+     "value": "A private plan that replaces A and B",
+     "color": "accent",
+     "cue": "private"
+    },
+    {
+     "label": "OFTEN INCLUDES",
+     "value": "Drugs · dental · vision extras",
+     "color": "accent2",
+     "cue": "extras"
+    },
+    {
+     "label": "USUALLY",
+     "value": "A network of doctors",
+     "color": "alert",
+     "cue": "network"
+    }
+   ],
+   "vo": "Part C, Medicare Advantage, isn't extra coverage on top. It's a different way to get your Part A and Part B, through a private plan approved by Medicare. Most include drug coverage, and many add extras like dental or vision. Most use a network of doctors and have copays and a yearly out-of-pocket limit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Part D · Drugs",
+   "label": "PART D · PRESCRIPTION DRUGS",
+   "cards": [
+    {
+     "label": "FROM",
+     "value": "Private plans",
+     "color": "accent",
+     "cue": "private"
+    },
+    {
+     "label": "CHOOSE BY",
+     "value": "Your exact prescriptions",
+     "color": "accent2",
+     "cue": "prescriptions"
+    },
+    {
+     "label": "SKIP IT?",
+     "value": "Late penalty may apply",
+     "color": "alert",
+     "cue": "penalty"
+    }
+   ],
+   "vo": "Part D is prescription drug coverage, sold by private plans. Each plan has its own list of covered drugs and prices, so you should choose based on your exact prescriptions. If you skip Part D without other creditable drug coverage, a late penalty may be added later."
+  },
+  {
+   "type": "before_after",
+   "chapter": "Two ways to combine",
+   "label": "TWO WAYS TO GET MEDICARE",
+   "before": "A + B + D + MEDIGAP",
+   "after": "ADVANTAGE (C)",
+   "after_color": "accent2",
+   "badge": "PICK ONE PATH",
+   "note": "You can't combine Medigap with Advantage.",
+   "before_cue": "original",
+   "after_cue": "advantage",
+   "badge_cue": "pick",
+   "note_cue": "can't",
+   "vo": "So there are two basic paths. Path one: Original Medicare, Parts A and B, plus a Part D drug plan, and often a Medigap policy to cover what Medicare doesn't. Path two: a Medicare Advantage plan that bundles everything. You pick one path. Medigap and Advantage don't work together."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Where Medigap fits",
+   "title": "MEDIGAP IN ONE LINE",
+   "items": [
+    {
+     "text": "Private insurance that fills Original Medicare's gaps",
+     "cue": "fills"
+    },
+    {
+     "text": "Pays much of the 20%",
+     "cue": "20%"
+    },
+    {
+     "text": "Works only with Original Medicare",
+     "cue": "only"
+    }
+   ],
+   "vo": "Where does Medigap fit? It's private insurance that fills the gaps in Original Medicare, like the 20% coinsurance and deductibles. It only works with Original Medicare, not with Advantage."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I have to sign up for all of them?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "A and B at 65, usually. D and Medigap are choices.",
+    "color": "accent"
+   },
+   "vo": "Do you need all four? Most people sign up for Parts A and B at 65. Part D or an Advantage plan with drug coverage is strongly recommended to avoid a penalty. Medigap is optional but popular.",
+   "chapter": "Do I need all?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Medicare cover dental and long-term care?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Mostly no. That's a big gap.",
+    "color": "accent"
+   },
+   "vo": "Does Medicare cover dental, hearing aids, or long-term nursing home care? Original Medicare mostly doesn't. We'll cover all the gaps in a later video, because they surprise a lot of people.",
+   "chapter": "The big gaps"
+  },
+  {
+   "type": "date_list",
+   "chapter": "Key dates each year",
+   "title": "MEDICARE CALENDAR",
+   "rows": [
+    {
+     "date": "OCT 15",
+     "weekday": "OPENS",
+     "text": "Open enrollment · change plans",
+     "color": "accent",
+     "cue": "October 15"
+    },
+    {
+     "date": "DEC 7",
+     "weekday": "CLOSES",
+     "text": "Open enrollment ends",
+     "color": "accent",
+     "cue": "December 7"
+    },
+    {
+     "date": "JAN 1",
+     "weekday": "STARTS",
+     "text": "New plan year · Advantage switch window opens",
+     "color": "accent2",
+     "cue": "January 1"
+    },
+    {
+     "date": "MAR 31",
+     "weekday": "CLOSES",
+     "text": "Advantage switch window ends",
+     "color": "accent2",
+     "cue": "March 31"
+    }
+   ],
+   "vo": "Four dates to know every year. October 15 to December 7 is open enrollment, when anyone on Medicare can change Advantage or drug plans. January 1 the new plan year starts. And from January 1 to March 31, people already in an Advantage plan get one more chance to switch."
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL GUIDE",
+   "domain": "medicare.gov",
+   "cta": "Next: divorced spouse benefits",
+   "vo": "The official Medicare guide is linked below. Next: divorced? You may be able to get Social Security on your ex's record."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$292",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "40",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "101",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "series name"
+  },
+  {
+   "value": "15",
+   "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  },
+  {
+   "name": "Federal Register · 2027 Part B premium and deductible",
+   "url": "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  },
+  {
+   "name": "Medicare.gov · Medicare Advantage",
+   "url": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options"
+  }
+ ],
+ "ticker": [
+  "Part A · hospital",
+  "Part B · doctors · $209.40 a month in 2027",
+  "Part C · Medicare Advantage",
+  "Part D · prescription drugs"
+ ],
+ "youtube": {
+  "title": "Medicare 101: Parts A, B, C and D Explained in Plain English (2027)",
+  "description": "Medicare has four parts and a lot of confusing words. Here's what Parts A, B, C and D each cover, what they cost in 2027, and the two basic ways to put them together.\n\nIn this video:\n• Part A: hospital\n• Part B: doctors and outpatient care, $209.40 in 2027\n• Part C: Medicare Advantage\n• Part D: prescription drugs\n\nOfficial sources:\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n• Federal Register · 2027 Part B premium and deductible: https://public-inspection.federalregister.gov/2026-23601.pdf\n• Medicare.gov · Medicare Advantage: https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options\n\nWatch next: Divorced? You May Get Social Security From Your Ex\n\n#Medicare #Turning65 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "medicare explained",
+   "medicare parts a b c d",
+   "medicare 101",
+   "what does medicare cover",
+   "medicare for beginners",
+   "medicare 2027",
+   "original medicare vs medicare advantage"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "MEDICARE 101",
+  "hook": "A · B · C · D",
+  "mood": "happy",
+  "big": "4 PARTS",
+  "line": "explained in plain English",
+  "strip": 0,
+  "note": "2027 amounts from Medicare's official notice",
+  "template": "BM"
+ }
+}

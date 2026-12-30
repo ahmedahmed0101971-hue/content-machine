@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "id": "bm-26-what-medicare-doesnt-cover",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Medicare isn't everything",
+   "pill": "MEDICARE GAPS",
+   "lines": [
+    {
+     "text": "What Medicare",
+     "color": "white"
+    },
+    {
+     "text": "doesn't cover",
+     "color": "alert",
+     "cue": "doesn't"
+    }
+   ],
+   "sub": {
+    "text": "7 gaps that surprise new retirees.",
+    "color": "accent2",
+    "cue": "7"
+   },
+   "vo": "Medicare is great coverage, but many people assume it covers everything, and find out the hard way that it doesn't. Here are seven big gaps in Original Medicare, and the common ways people fill them, so you can plan before you need care."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · Dental",
+   "label": "GAP 1 · DENTAL",
+   "cards": [
+    {
+     "label": "NOT COVERED",
+     "value": "Cleanings · fillings · dentures",
+     "color": "alert",
+     "cue": "cleanings"
+    },
+    {
+     "label": "FILL IT",
+     "value": "Dental plan or Advantage extras",
+     "color": "accent2",
+     "cue": "fill"
+    }
+   ],
+   "vo": "Gap one: routine dental care. Cleanings, fillings, extractions and dentures generally aren't covered by Original Medicare. People fill this with a standalone dental plan, a discount plan, or a Medicare Advantage plan that includes dental."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Vision",
+   "label": "GAP 2 · ROUTINE VISION",
+   "cards": [
+    {
+     "label": "NOT COVERED",
+     "value": "Eye exams for glasses · frames",
+     "color": "alert",
+     "cue": "glasses"
+    },
+    {
+     "label": "COVERED",
+     "value": "Cataract surgery · some eye disease care",
+     "color": "accent2",
+     "cue": "cataract"
+    }
+   ],
+   "vo": "Gap two: routine vision. Exams for glasses and contacts, and the glasses themselves, generally aren't covered. Medical eye care is different: cataract surgery and treatment for eye diseases like glaucoma are covered."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · Hearing aids",
+   "label": "GAP 3 · HEARING AIDS",
+   "cards": [
+    {
+     "label": "NOT COVERED",
+     "value": "Hearing aids and fittings",
+     "color": "alert",
+     "cue": "hearing"
+    },
+    {
+     "label": "TIP",
+     "value": "Over-the-counter options now exist",
+     "color": "accent2",
+     "cue": "over-the-counter"
+    }
+   ],
+   "vo": "Gap three: hearing aids and fittings for them. Original Medicare doesn't cover them. Many Advantage plans offer some help, and lower-cost over-the-counter hearing aids are now sold without a prescription."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Long-term care",
+   "label": "GAP 4 · LONG-TERM CARE",
+   "cards": [
+    {
+     "label": "NOT COVERED",
+     "value": "Help with bathing, dressing, eating",
+     "color": "alert",
+     "cue": "bathing"
+    },
+    {
+     "label": "COVERED",
+     "value": "Short skilled care after a hospital stay",
+     "color": "accent2",
+     "cue": "skilled"
+    },
+    {
+     "label": "FILL IT",
+     "value": "Savings · LTC insurance · Medicaid",
+     "color": "accent",
+     "cue": "Medicaid"
+    }
+   ],
+   "vo": "Gap four, the biggest one: long-term custodial care. If you need help with daily activities like bathing, dressing or eating, in a nursing home or at home, Medicare generally doesn't pay. It covers short-term skilled nursing after a qualifying hospital stay, up to 100 days with costs, but not ongoing custodial care. People rely on savings, long-term care insurance, or Medicaid once their assets are low."
+  },
+  {
+   "type": "cards",
+   "chapter": "5 · Travel abroad",
+   "label": "GAP 5 · CARE OUTSIDE THE U.S.",
+   "cards": [
+    {
+     "label": "USUALLY NOT COVERED",
+     "value": "Care in other countries",
+     "color": "alert",
+     "cue": "other countries"
+    },
+    {
+     "label": "FILL IT",
+     "value": "Some Medigap plans · travel insurance",
+     "color": "accent2",
+     "cue": "travel"
+    }
+   ],
+   "vo": "Gap five: travel. Original Medicare generally doesn't cover care outside the United States. Some Medigap plans include foreign travel emergency coverage, and travel medical insurance can fill the gap for trips."
+  },
+  {
+   "type": "cards",
+   "chapter": "6 · No out-of-pocket cap",
+   "label": "GAP 6 · NO CAP",
+   "cards": [
+    {
+     "label": "ORIGINAL MEDICARE",
+     "value": "20% with no yearly limit",
+     "color": "alert",
+     "cue": "20%"
+    },
+    {
+     "label": "FILL IT",
+     "value": "Medigap · or Advantage's yearly cap",
+     "color": "accent2",
+     "cue": "medigap"
+    }
+   ],
+   "vo": "Gap six: there's no yearly cap on your costs in Original Medicare. After the $292 Part B deductible, you generally pay 20%, without limit. That's the main reason people buy Medigap, or choose an Advantage plan with an out-of-pocket maximum."
+  },
+  {
+   "type": "cards",
+   "chapter": "7 · Drugs without Part D",
+   "label": "GAP 7 · MOST PRESCRIPTIONS",
+   "cards": [
+    {
+     "label": "ORIGINAL A + B",
+     "value": "Most pharmacy drugs not covered",
+     "color": "alert",
+     "cue": "pharmacy"
+    },
+    {
+     "label": "FILL IT",
+     "value": "Part D or Advantage with drugs",
+     "color": "accent2",
+     "cue": "part D"
+    }
+   ],
+   "vo": "Gap seven: prescription drugs you pick up at the pharmacy. Parts A and B alone don't cover most of them. You need a Part D plan, or a Medicare Advantage plan that includes drug coverage."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your gap plan",
+   "title": "YOUR GAP PLAN",
+   "items": [
+    {
+     "text": "Decide Medigap or Advantage",
+     "cue": "decide"
+    },
+    {
+     "text": "Add Part D if needed",
+     "cue": "part D"
+    },
+    {
+     "text": "Budget for dental, vision, hearing",
+     "cue": "budget"
+    },
+    {
+     "text": "Have a long-term care plan",
+     "cue": "long-term"
+    }
+   ],
+   "vo": "Your gap plan: decide between Medigap and Advantage, add Part D if needed, budget for dental, vision and hearing, and have a long-term care plan, even if that plan is simply knowing how Medicaid works in your state."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does Medicare cover a nursing home?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Only short-term skilled care, not long stays.",
+    "color": "accent"
+   },
+   "vo": "Does Medicare pay for a nursing home? Only for short-term skilled nursing or rehab after a qualifying hospital stay. Long-term stays for daily help are usually paid by the person, long-term care insurance, or Medicaid.",
+   "chapter": "Nursing homes"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Are preventive services free?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Many are, with no cost at all.",
+    "color": "accent"
+   },
+   "vo": "On the bright side: many preventive services, like flu shots, many cancer screenings and a yearly wellness visit, cost nothing when your doctor accepts Medicare.",
+   "chapter": "What's free"
+  },
+  {
+   "type": "outro",
+   "kicker": "CHECK COVERAGE",
+   "domain": "medicare.gov",
+   "cta": "Next: strategies for couples",
+   "vo": "You can check whether any service is covered at medicare.gov. Next: four Social Security claiming strategies for married couples."
+  }
+ ],
+ "facts": [
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "100",
+   "source": "https://www.medicare.gov/providers-services/original-medicare/not-covered",
+   "kind": "derived",
+   "note": "skilled nursing up to 100 days"
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$292",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · What's not covered",
+   "url": "https://www.medicare.gov/providers-services/original-medicare/not-covered"
+  },
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  },
+  {
+   "name": "Medicare.gov · Medigap basics",
+   "url": "https://www.medicare.gov/health-drug-plans/medigap"
+  }
+ ],
+ "ticker": [
+  "Routine dental · not covered",
+  "Most hearing aids · not covered",
+  "Long-term custodial care · not covered",
+  "Original Medicare · no out-of-pocket cap"
+ ],
+ "youtube": {
+  "title": "What Medicare Doesn't Cover: 7 Gaps That Surprise Retirees",
+  "description": "Medicare covers a lot, but not everything. Here are seven big gaps in Original Medicare, from dental and hearing aids to long-term care, and the common ways people fill each one.\n\nIn this video:\n• Dental, vision and hearing\n• Long-term custodial care\n• Care outside the U.S.\n• The 20% with no cap, and how people fill the gaps\n\nOfficial sources:\n• Medicare.gov · What's not covered: https://www.medicare.gov/providers-services/original-medicare/not-covered\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n• Medicare.gov · Medigap basics: https://www.medicare.gov/health-drug-plans/medigap\n\nWatch next: Married? 4 Social Security Claiming Strategies for Couples\n\n#Medicare #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "what medicare doesn't cover",
+   "medicare gaps",
+   "does medicare cover dental",
+   "does medicare cover long term care",
+   "medicare hearing aids",
+   "medicare travel abroad",
+   "medicare coverage gaps"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "MEDICARE GAPS",
+  "hook": "NOT COVERED",
+  "mood": "worried",
+  "big": "7 GAPS",
+  "line": "that surprise new retirees",
+  "strip": 0,
+  "note": "And how people fill them",
+  "template": "BM"
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "schema": 1,
+ "id": "bm-17-work-credits-explained",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Basics",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Do you qualify?",
+   "pill": "WORK CREDITS",
+   "lines": [
+    {
+     "text": "Social Security starts",
+     "color": "white"
+    },
+    {
+     "text": "with 40 credits",
+     "color": "accent",
+     "cue": "40"
+    }
+   ],
+   "sub": {
+    "text": "Here's how to know if you have them.",
+    "color": "accent2",
+    "cue": "know"
+   },
+   "vo": "Before you think about how much Social Security you'll get, there's a more basic question: do you qualify at all? That depends on work credits. Most people need 40. Here's what a credit is, the 2027 amount, what credits unlock, and what to do if you're short."
+  },
+  {
+   "type": "big_number",
+   "chapter": "One credit in 2027",
+   "label": "ONE WORK CREDIT · 2027",
+   "value": 1970,
+   "prefix": "$",
+   "color": "accent",
+   "caption": "of earnings",
+   "cards": [
+    {
+     "label": "MAXIMUM",
+     "value": "4 credits a year",
+     "color": "accent2",
+     "cue": "4"
+    },
+    {
+     "label": "FOR 4 CREDITS",
+     "value": "$7,880 in 2027",
+     "color": "accent",
+     "cue": "7,880"
+    }
+   ],
+   "vo": "In 2027, you earn one credit for each $1,970 of wages or self-employment income, up from $1,890 in 2026. You can earn at most four credits a year. So earning $7,880 in 2027 gets you the full four credits, whether you earn it in one month or spread over the whole year."
+  },
+  {
+   "type": "cards",
+   "chapter": "What credits unlock",
+   "label": "WHAT CREDITS UNLOCK",
+   "cards": [
+    {
+     "label": "RETIREMENT",
+     "value": "40 credits · about 10 years",
+     "color": "accent",
+     "cue": "retirement"
+    },
+    {
+     "label": "DISABILITY",
+     "value": "Fewer if young · must be recent",
+     "color": "accent2",
+     "cue": "disability"
+    },
+    {
+     "label": "MEDICARE PART A",
+     "value": "Premium-free with 40",
+     "color": "accent",
+     "cue": "Part A"
+    }
+   ],
+   "vo": "Credits unlock three things. Retirement benefits need 40 credits, which is about 10 years of work. Disability benefits need fewer credits for younger workers, but some must be recent, usually 20 in the last 10 years for older workers. And premium-free Medicare Part A usually needs 40 credits, from you or a spouse."
+  },
+  {
+   "type": "headline",
+   "chapter": "Credits don't set the amount",
+   "pill": "IMPORTANT",
+   "lines": [
+    {
+     "text": "40 credits qualify you.",
+     "color": "white"
+    },
+    {
+     "text": "Earnings set the amount.",
+     "color": "accent",
+     "cue": "earnings"
+    }
+   ],
+   "sub": {
+    "text": "Your highest 35 years are what count.",
+    "color": "accent2",
+    "cue": "35"
+   },
+   "vo": "Here's a common misunderstanding. Having more than 40 credits doesn't raise your benefit. Credits just get you in the door. The amount is based on your highest 35 years of earnings, adjusted for wage growth. Years with no earnings count as zeros, which pulls your average down."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Check your credits",
+   "title": "CHECK YOUR CREDITS",
+   "items": [
+    {
+     "text": "Sign in to my Social Security",
+     "cue": "sign in"
+    },
+    {
+     "text": "Open your earnings record",
+     "cue": "record"
+    },
+    {
+     "text": "Look for missing years",
+     "cue": "missing"
+    },
+    {
+     "text": "Report errors with W-2s or tax returns",
+     "cue": "errors"
+    }
+   ],
+   "vo": "To check your credits, sign in to my Social Security and look at your earnings record. Look for years with missing or obviously wrong earnings. If you find one, report it with your W-2 or tax return. The sooner you fix it, the easier it is."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Short on credits?",
+   "title": "SHORT ON CREDITS?",
+   "items": [
+    {
+     "text": "Keep working, even part-time",
+     "cue": "part-time"
+    },
+    {
+     "text": "Self-employed? Report and pay SE tax",
+     "cue": "self-employed"
+    },
+    {
+     "text": "Married? Check spousal benefits",
+     "cue": "spousal"
+    },
+    {
+     "text": "Worked abroad? Look for an agreement",
+     "cue": "abroad"
+    }
+   ],
+   "vo": "Short on credits? You can keep working, even part-time, since $7,880 of earnings in a year gives you four credits. If you're self-employed, make sure you report your income and pay self-employment tax, because unreported cash work earns no credits. If you're married, you may qualify for spousal benefits on your partner's record. And if you worked in another country, a totalization agreement may let you combine credits."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do credits ever expire?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. They stay on your record.",
+    "color": "accent"
+   },
+   "vo": "Do credits expire? No. Once earned, retirement credits stay on your record for life, even if you stop working for 30 years. But disability needs recent work, so long gaps can affect disability eligibility.",
+   "chapter": "Do they expire?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is there a maximum taxed?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. $192,300 of wages in 2027.",
+    "color": "accent"
+   },
+   "vo": "Is there a cap? Yes. In 2027, Social Security tax applies to wages up to $192,300. Earnings above that aren't taxed for Social Security and don't raise your benefit.",
+   "chapter": "The wage cap"
+  },
+  {
+   "type": "cards",
+   "chapter": "Examples",
+   "label": "CREDITS · REAL-LIFE EXAMPLES",
+   "cards": [
+    {
+     "label": "PART-TIME $9,000",
+     "value": "4 credits in 2027",
+     "color": "accent2",
+     "cue": "9,000"
+    },
+    {
+     "label": "SEASONAL $4,000",
+     "value": "2 credits",
+     "color": "accent",
+     "cue": "4,000"
+    },
+    {
+     "label": "CASH, UNREPORTED",
+     "value": "0 credits",
+     "color": "alert",
+     "cue": "unreported"
+    }
+   ],
+   "vo": "A few examples for 2027. A part-time job paying $9,000 for the year earns the full four credits. A seasonal job paying $4,000 earns two credits, because $4,000 covers two times $1,970. And cash work that's never reported earns nothing at all, which is why reporting self-employment income matters so much."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does my spouse's work give me Medicare Part A?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Premium-free Part A can come from a spouse.",
+    "color": "accent"
+   },
+   "vo": "Can you get premium-free Part A through your spouse's work record? Yes. If your spouse has 40 credits, you can usually get Part A without a premium, even if you didn't work much yourself.",
+   "chapter": "Part A from a spouse"
+  },
+  {
+   "type": "outro",
+   "kicker": "CHECK YOUR RECORD",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: Medicare 101",
+   "vo": "Check your record at ssa.gov slash myaccount. Next: Medicare 101, parts A, B, C and D in plain English."
+  }
+ ],
+ "facts": [
+  {
+   "value": "40",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,970",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$7,880",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "4 x 1,970"
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,890",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "2026 amount"
+  },
+  {
+   "value": "2026",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$192,300",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "101",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "series name"
+  },
+  {
+   "value": "$9,000",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$4,000",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · How benefits are calculated",
+   "url": "https://www.ssa.gov/oact/cola/Benefits.html"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  }
+ ],
+ "ticker": [
+  "One credit · $1,970 of earnings in 2027",
+  "Maximum · 4 credits a year",
+  "Retirement · 40 credits",
+  "Premium-free Part A · 40 quarters"
+ ],
+ "youtube": {
+  "title": "Social Security Work Credits Explained: How Many You Need in 2027",
+  "description": "You need 40 work credits to qualify for Social Security retirement. In 2027, one credit takes $1,970 of earnings. Here's how credits work, what they unlock, and what to do if you're short.\n\nIn this video:\n• What a work credit is and the 2027 amount\n• Why 40 credits matters\n• Credits vs. your benefit amount\n• What to do if you don't have enough\n\nOfficial sources:\n• SSA · How benefits are calculated: https://www.ssa.gov/oact/cola/Benefits.html\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n\nWatch next: Medicare 101: Parts A, B, C and D in Plain English\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security work credits",
+   "how many credits for social security",
+   "40 credits social security",
+   "quarters of coverage 2027",
+   "social security eligibility",
+   "medicare part a 40 quarters"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SOCIAL SECURITY BASICS",
+  "hook": "DO YOU HAVE 40?",
+  "mood": "thinking",
+  "big": "40",
+  "line": "work credits to qualify for retirement",
+  "strip": 0,
+  "note": "One credit = $1,970 of earnings in 2027",
+  "template": "BM"
+ }
+}

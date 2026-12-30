@@ -24,6 +24,7 @@ from ..google.http import GoogleError
 
 CAIRO = ZoneInfo("Africa/Cairo")
 ET = ZoneInfo("America/New_York")
+DESKTOP_NAV = [("studio_page", "الاستوديو"), ("review", "الفيديوهات"), ("setup", "الربط"), ("settings_page", "الإعدادات"), ("log_page", "السجل")]
 NAV = [("review", "المراجعة"), ("radar_page", "الرادار"), ("settings_page", "الإعدادات"), ("sources_page", "المصادر"), ("log_page", "السجل"), ("explore_page", "مستكشف النيش"), ("niche_page", "باحث النيشات"), ("yt_page", "تحليل قناة"), ("health_page", "الفحص")]
 
 
@@ -71,13 +72,16 @@ def create_app() -> Flask:
     @app.context_processor
     def inject():
         st = config.load_settings()
-        return {"NAV": NAV, "S": st, "STATUS_AR": db.STATUS_AR, "VERSION": __version__,
+        return {"NAV": DESKTOP_NAV if config.DESKTOP else NAV, "DESKTOP": config.DESKTOP, "S": st, "STATUS_AR": db.STATUS_AR, "VERSION": __version__,
                 "csrf": session.get("csrf", ""), "heartbeat": db.kv_get("worker_heartbeat", 0),
                 "now": time.time(), "OFFLINE": config.OFFLINE}
 
     def login_required(fn):
         @wraps(fn)
         def wrapper(*a, **kw):
+            if config.DESKTOP:                     # local app on 127.0.0.1 only: no password
+                session["ok"] = True
+                return fn(*a, **kw)
             st = config.load_settings()
             if not st.get("password_hash"):
                 return redirect(url_for("welcome"))
@@ -142,8 +146,11 @@ def create_app() -> Flask:
 
     # ---------------------------------------------------------------- review
     @app.route("/")
+    @app.route("/videos")
     @login_required
     def review():
+        if config.DESKTOP and request.path == "/" and not request.args:
+            return redirect(url_for("studio_page"))
         ch = request.args.get("ch") or ""
         groups = {
             "review": db.pkg_list(status="needs_review", channel=ch or None),
@@ -288,8 +295,14 @@ def create_app() -> Flask:
     def test_voice():
         voice = request.form.get("voice", "en-US-Chirp3-HD-Charon")
         rate = float(request.form.get("rate", 1.0))
+        text = (request.form.get("text") or "").strip()[:600] or \
+            "Should you claim Social Security at 62, 67, or 70? Let's run the real numbers, step by step."
+        if request.form.get("save") == "1":
+            cid = request.form.get("channel", "")
+            config.update_settings(lambda x: x["channels"][cid]["voice"].update({"name": voice, "rate": rate})
+                                   if cid in x["channels"] else None)
         try:
-            wav = tts.synthesize("Your November Social Security payment dates are here. Here is exactly when your money arrives.", voice, rate)
+            wav = tts.synthesize(text, voice, rate)
         except Exception as e:
             flash(f"الصوت ماشتغلش: {e}", "err")
             return back("settings_page")
@@ -603,9 +616,18 @@ def create_app() -> Flask:
                 try:
                     session["oauth_url"] = oauth.start("youtube", youtube.token_name(cid))
                     session["oauth_for"] = cid
+                    if config.DESKTOP:
+                        from .. import desktop
+                        session["oauth_auto"] = desktop.catch_oauth_redirect(finish_oauth)
                 except GoogleError as e:
                     flash(str(e), "err")
             elif step == "oauth_finish":
+                try:
+                    flash(finish_oauth(request.form.get("pasted", "")), "ok")
+                    session.pop("oauth_url", None)
+                except Exception as e:
+                    flash(f"الربط ماكملش: {e}", "err")
+            elif step == "oauth_old_finish":
                 try:
                     name, _ = oauth.finish(request.form.get("pasted", ""))
                     if name == "drive":
@@ -636,8 +658,75 @@ def create_app() -> Flask:
                 else:
                     flash("8 حروف على الأقل", "err")
             return redirect(url_for("setup"))
+        if session.get("oauth_url") and session.get("oauth_for") in config.load_settings()["channels"] \
+                and config.load_settings()["channels"][session["oauth_for"]]["youtube"].get("connected") \
+                and session.get("oauth_auto"):
+            session.pop("oauth_url", None)       # the desktop catcher already finished it
         return render_template("setup.html", checks=system_checks(), oauth_url=session.get("oauth_url"),
-                               oauth_for=session.get("oauth_for"))
+                               oauth_for=session.get("oauth_for"), oauth_auto=session.get("oauth_auto"))
+
+    def finish_oauth(pasted: str) -> str:
+        """Exchange the code (pasted, or caught on 127.0.0.1:8765 by the desktop app) and record the link."""
+        name, _ = oauth.finish(pasted)
+        if name == "drive":
+            email = Drive().whoami()
+            folders = Drive().ensure_structure(list(config.load_settings()["channels"].keys()))
+            config.update_settings(lambda x: x["drive"].update(
+                {"connected": True, "email": email, "folders": folders, "root_id": folders["root"]}))
+            return f"درايف اتربط ✅ ({email}) واتعمل فولدر ContentMachine"
+        cid = name.replace("youtube_", "", 1)
+        info = youtube.channel_info(cid)
+        config.update_settings(lambda x: x["channels"][cid]["youtube"].update(
+            {"connected": True, "channel_title": info["title"], "channel_id": info["id"]}))
+        return f"قناة '{info['title']}' اتربطت ✅"
+
+    # ---------------------------------------------------------------- desktop studio (Benefit Math Studio)
+    @app.route("/studio")
+    @login_required
+    def studio_page():
+        from .. import desktop
+        st = config.load_settings()
+        ch = st["channels"].get(desktop.CHANNEL) or next(iter(st["channels"].values()))
+        counts = {k: len(db.pkg_list(status=v, limit=500)) for k, v in {
+            "review": "needs_review", "working": ("new", "approved", "rendering", "uploading"),
+            "ready": "ready", "done": ("scheduled", "published", "private"), "failed": "failed"}.items()}
+        return render_template("studio.html", ch=ch, cid=desktop.CHANNEL, voices=tts.VOICES,
+                               bundle=desktop.bundled_summary(), counts=counts, inbox=str(config.INBOX_DIR),
+                               faces=str(config.FACES_DIR), checks=system_checks(),
+                               tomorrow=desktop.schedule(1)[0][0])
+
+    @app.post("/studio/add")
+    @login_required
+    def studio_add():
+        from .. import desktop
+        from datetime import date as _date
+        try:
+            start = _date.fromisoformat(request.form.get("start", ""))
+        except ValueError:
+            start = None
+        per_day = max(1, min(2, int(request.form.get("per_day", "2") or 2)))
+        n = desktop.add_bundled(start, per_day)
+        desktop.import_inbox()
+        flash(f"اتضاف {n} فيديو للطابور ✅ البرنامج هيفحصهم ويعملهم واحد ورا التاني." if n else
+              "كل الفيديوهات الجاهزة متضافة قبل كده.", "ok")
+        return redirect(url_for("studio_page"))
+
+    @app.route("/studio/thumb/<name>.jpg")
+    @login_required
+    def studio_thumb(name):
+        """Preview the thumbnail of a ready video before anything is generated."""
+        from ..render.thumbnail import render_thumbnail
+        if not re.fullmatch(r"[\w-]+", name):
+            abort(404)
+        src = config.CONTENT_DIR / "benefitmath" / f"{name}.json"
+        if not src.exists():
+            abort(404)
+        pkg = json.loads(src.read_text(encoding="utf-8"))
+        st = config.load_settings()
+        out = config.WORK_DIR / "previews" / f"{name}.jpg"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        render_thumbnail(pkg, st["channels"]["benefitmath"]["theme"], str(out))
+        return send_file(str(out), mimetype="image/jpeg", max_age=0)
 
     @app.post("/update")
     @login_required

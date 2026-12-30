@@ -1,0 +1,399 @@
+{
+ "schema": 1,
+ "id": "bm-15-should-you-wait-until-70",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "When to claim",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The biggest check",
+   "pill": "AGE 70",
+   "lines": [
+    {
+     "text": "Waiting to 70 gets you",
+     "color": "white"
+    },
+    {
+     "text": "the biggest check",
+     "color": "accent2",
+     "cue": "biggest"
+    }
+   ],
+   "sub": {
+    "text": "But it isn't right for everyone.",
+    "color": "alert",
+    "cue": "isn't"
+   },
+   "vo": "Financial experts often say: wait until 70 for Social Security. It does give you the biggest check possible. But it isn't right for everyone, and it has costs that rarely get mentioned. Let's look at the math, the hidden advantages, the real costs, and a simple test to see if waiting fits you."
+  },
+  {
+   "type": "big_number",
+   "chapter": "8% a year",
+   "label": "DELAYED RETIREMENT CREDITS",
+   "value": 8,
+   "prefix": "+",
+   "suffix": "%",
+   "color": "accent2",
+   "caption": "for each year past full retirement age",
+   "cards": [
+    {
+     "label": "AT 70",
+     "value": "About 124%",
+     "color": "accent2",
+     "cue": "124"
+    },
+    {
+     "label": "AFTER 70",
+     "value": "Nothing more",
+     "color": "alert",
+     "cue": "after 70"
+    }
+   ],
+   "vo": "For every year you wait past your full retirement age, your benefit grows 8%. With a full age of 67, waiting to 70 adds three years of credits, for about 124% of your full benefit. After 70, nothing more is added, so there's no reason to wait longer."
+  },
+  {
+   "type": "cards",
+   "chapter": "In dollars",
+   "label": "EXAMPLE · FULL BENEFIT $2,000",
+   "cards": [
+    {
+     "label": "AT 67",
+     "value": "$2,000 a month",
+     "color": "accent",
+     "cue": "2,000"
+    },
+    {
+     "label": "AT 70",
+     "value": "$2,480 a month",
+     "color": "accent2",
+     "cue": "2,480"
+    },
+    {
+     "label": "DIFFERENCE",
+     "value": "+$480 a month, for life",
+     "color": "accent",
+     "cue": "480"
+    }
+   ],
+   "vo": "In dollars: if your full benefit at 67 is $2,000, waiting to 70 makes it about $2,480. That's $480 more every month, $5,760 a year, for the rest of your life."
+  },
+  {
+   "type": "cards",
+   "chapter": "Bigger raises too",
+   "label": "THE SAME 3.6% RAISE ON…",
+   "cards": [
+    {
+     "label": "$1,400 (AT 62)",
+     "value": "+$50.40",
+     "color": "alert",
+     "cue": "50"
+    },
+    {
+     "label": "$2,000 (AT 67)",
+     "value": "+$72.00",
+     "color": "accent",
+     "cue": "72"
+    },
+    {
+     "label": "$2,480 (AT 70)",
+     "value": "+$89.28",
+     "color": "accent2",
+     "cue": "89"
+    }
+   ],
+   "vo": "And here's a hidden advantage. Cost-of-living raises are percentages. The same 3.6% raise in 2027 is $50.40 on a $1,400 check, $72 on a $2,000 check, and $89.28 on a $2,480 check. Year after year, the gap keeps growing."
+  },
+  {
+   "type": "before_after",
+   "chapter": "The real cost of waiting",
+   "label": "THE COST OF WAITING 67 → 70",
+   "before": "36 CHECKS SKIPPED",
+   "after": "≈ $72,000",
+   "after_color": "alert",
+   "badge": "BREAK-EVEN ≈ AGE 82–83",
+   "note": "You need savings or work to cover those years.",
+   "before_cue": "skip",
+   "after_cue": "72,000",
+   "badge_cue": "break-even",
+   "note_cue": "you need",
+   "vo": "Now the cost. Waiting from 67 to 70 means skipping 36 checks of $2,000, about $72,000. At $480 more a month, it takes until around age 82 or 83 to catch up. And you need money to live on during those three years, from work or from savings."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Bridge with savings",
+   "title": "THE BRIDGE STRATEGY",
+   "items": [
+    {
+     "text": "Live on savings from 67 to 70",
+     "cue": "savings"
+    },
+    {
+     "text": "Spend down IRA money first",
+     "cue": "IRA"
+    },
+    {
+     "text": "Lower required withdrawals later",
+     "cue": "required"
+    },
+    {
+     "text": "Bigger guaranteed income for life",
+     "cue": "guaranteed"
+    }
+   ],
+   "vo": "Many planners suggest a bridge strategy: live on savings or IRA withdrawals for a few years, and let Social Security grow. You use some savings now, but you buy a bigger lifetime income that rises with inflation, and you may lower future required withdrawals from your IRA. Think of it as buying the best annuity available, from the government."
+  },
+  {
+   "type": "headline",
+   "chapter": "The survivor advantage",
+   "pill": "MARRIED",
+   "lines": [
+    {
+     "text": "Your $2,480 can become",
+     "color": "white"
+    },
+    {
+     "text": "your spouse's check",
+     "color": "accent",
+     "cue": "spouse"
+    }
+   ],
+   "sub": {
+    "text": "The survivor keeps the larger benefit.",
+    "color": "accent2",
+    "cue": "survivor"
+   },
+   "vo": "For married couples, waiting may matter even more. When one spouse dies, the survivor keeps the larger check. If the higher earner waits to 70, that bigger amount can protect the surviving spouse for decades. It's life insurance built into Social Security."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who should not wait",
+   "title": "DON'T WAIT IF…",
+   "items": [
+    {
+     "text": "You'd go into debt to wait",
+     "cue": "debt"
+    },
+    {
+     "text": "Serious health problems",
+     "cue": "health"
+    },
+    {
+     "text": "No savings to bridge the gap",
+     "cue": "no savings"
+    },
+    {
+     "text": "You're the lower earner with a spousal plan",
+     "cue": "lower earner"
+    }
+   ],
+   "vo": "Who should not wait? If waiting means going into credit card debt. If you have serious health problems. If you have no savings to cover the gap. Or if you're the lower earner in a marriage, where claiming earlier can sometimes make sense while the higher earner waits."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I need to sign up for Medicare even if I wait?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Medicare still starts at 65.",
+    "color": "accent"
+   },
+   "vo": "Waiting until 70 for Social Security? You still need to sign up for Medicare at 65, on your own. You won't be enrolled automatically if you're not yet collecting Social Security.",
+   "chapter": "Medicare reminder"
+  },
+  {
+   "type": "outro",
+   "kicker": "SEE YOUR AGE-70 ESTIMATE",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: SSDI vs SSI",
+   "vo": "Your estimate at 70 is in your my Social Security account. Next: SSDI versus SSI, the difference explained."
+  }
+ ],
+ "facts": [
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "8%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$2,480",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "124% of 2,000"
+  },
+  {
+   "value": "$480",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "2,480 - 2,000"
+  },
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$89.28",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,480"
+  },
+  {
+   "value": "$72",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,000"
+  },
+  {
+   "value": "$50.40",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 1,400"
+  },
+  {
+   "value": "$1,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "70% of 2,000"
+  },
+  {
+   "value": "$72,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "2,000 x 36"
+  },
+  {
+   "value": "$5,760",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "480 x 12"
+  },
+  {
+   "value": "82",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "break-even 67 vs 70 ~82-83"
+  },
+  {
+   "value": "83",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "36",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$72.00",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "3.6% of 2,000"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Delayed retirement credits",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/delayret.html"
+  },
+  {
+   "name": "SSA · Full retirement age by birth year",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "+8% for each year past full retirement age",
+  "At 70 · about 124% of your full benefit",
+  "Nothing extra for waiting past 70",
+  "Medicare still starts at 65"
+ ],
+ "youtube": {
+  "title": "Should You Wait Until 70 for Social Security? Who Wins and Who Loses",
+  "description": "Waiting until 70 gives you the biggest Social Security check, about 124% of your full benefit. But it isn't right for everyone. Here's the math, the hidden advantages, and the costs nobody mentions.\n\nIn this video:\n• The 8% a year that waiting adds\n• Why future raises are bigger on a bigger check\n• How to bridge the gap with savings\n• Who should not wait\n\nOfficial sources:\n• SSA · Delayed retirement credits: https://www.ssa.gov/benefits/retirement/planner/delayret.html\n• SSA · Full retirement age by birth year: https://www.ssa.gov/benefits/retirement/planner/ageincrease.html\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: SSDI vs SSI: The Difference Explained\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security at 70",
+   "should i wait until 70 for social security",
+   "delayed retirement credits",
+   "maximize social security",
+   "social security 8 percent",
+   "when to take social security"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "SOCIAL SECURITY",
+  "hook": "WAIT TO 70?",
+  "mood": "thinking",
+  "left": {
+   "label": "AT 67",
+   "value": "$2,000",
+   "sub": "per month"
+  },
+  "right": {
+   "label": "AT 70",
+   "value": "$2,480",
+   "sub": "per month"
+  },
+  "band": "+8% FOR EACH YEAR",
+  "note": "Example · full retirement age 67",
+  "template": "BM"
+ }
+}

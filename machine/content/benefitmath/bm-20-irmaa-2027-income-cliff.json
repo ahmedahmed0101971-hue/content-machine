@@ -1,0 +1,412 @@
+{
+ "schema": 1,
+ "id": "bm-20-irmaa-2027-income-cliff",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The income cliff",
+   "pill": "IRMAA 2027",
+   "lines": [
+    {
+     "text": "$1 too much income",
+     "color": "white"
+    },
+    {
+     "text": "can cost $1,004",
+     "color": "alert",
+     "cue": "1,004"
+    }
+   ],
+   "sub": {
+    "text": "Medicare's income cliff, explained.",
+    "color": "accent2",
+    "cue": "cliff"
+   },
+   "vo": "One dollar of extra income can cost you more than a thousand dollars in Medicare premiums. It's called IRMAA, the income-related monthly adjustment amount, and it works like a cliff, not a slope. Let's look at the 2027 brackets, the two-year lookback, and how to appeal if your income has dropped."
+  },
+  {
+   "type": "cards",
+   "chapter": "How it works",
+   "label": "IRMAA · PART B · 2027",
+   "cards": [
+    {
+     "label": "SINGLE ≤ $112,000",
+     "value": "$209.40 a month",
+     "color": "accent",
+     "cue": "standard"
+    },
+    {
+     "label": "JOINT ≤ $224,000",
+     "value": "$209.40 a month",
+     "color": "accent",
+     "cue": "joint"
+    },
+    {
+     "label": "ONE DOLLAR MORE",
+     "value": "$293.10 a month",
+     "color": "alert",
+     "cue": "one dollar"
+    }
+   ],
+   "vo": "If your income was $112,000 or less as a single filer, or $224,000 or less filing jointly, you pay the standard $209.40 for Part B in 2027. Go even one dollar over, and you're in the next bracket at $293.10. The brackets go up from there, to as much as $711.80 a month."
+  },
+  {
+   "type": "big_number",
+   "chapter": "What the cliff costs",
+   "label": "$1 OVER THE LINE",
+   "value": 1004.4,
+   "prefix": "$",
+   "decimals": 2,
+   "color": "alert",
+   "caption": "more a year, per person",
+   "cards": [
+    {
+     "label": "PER MONTH",
+     "value": "+$83.70",
+     "color": "alert",
+     "cue": "83.70"
+    },
+    {
+     "label": "MARRIED, BOTH ON MEDICARE",
+     "value": "+$2,008.80 a year",
+     "color": "alert",
+     "cue": "2,008"
+    }
+   ],
+   "vo": "The jump from $209.40 to $293.10 is $83.70 a month, $1,004.40 a year. For a married couple who are both on Medicare, it's $2,008.80 a year. And there's a separate IRMAA surcharge on Part D drug premiums too."
+  },
+  {
+   "type": "headline",
+   "chapter": "The two-year lookback",
+   "pill": "LOOKBACK",
+   "lines": [
+    {
+     "text": "2027 premiums use",
+     "color": "white"
+    },
+    {
+     "text": "your 2025 tax return",
+     "color": "accent",
+     "cue": "2025"
+    }
+   ],
+   "sub": {
+    "text": "Modified AGI plus tax-exempt interest.",
+    "color": "accent2",
+    "cue": "modified"
+   },
+   "vo": "IRMAA looks back two years. Your 2027 premium is based on your 2025 tax return, specifically your modified adjusted gross income, which is your AGI plus tax-exempt interest. So a big decision in one year shows up as a premium increase two years later."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What triggers it",
+   "title": "COMMON IRMAA TRIGGERS",
+   "items": [
+    {
+     "text": "Selling a home or stocks at a big gain",
+     "cue": "selling"
+    },
+    {
+     "text": "Large IRA withdrawals or Roth conversions",
+     "cue": "Roth"
+    },
+    {
+     "text": "Your last full year of salary",
+     "cue": "salary"
+    },
+    {
+     "text": "Required minimum distributions",
+     "cue": "required"
+    }
+   ],
+   "vo": "Common triggers: selling a house or investments at a big gain, a large IRA withdrawal or Roth conversion, your final year of a full salary, and required minimum distributions. If you're near a line, even a small change in timing can keep you under it."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to appeal",
+   "title": "APPEAL WITH FORM SSA-44",
+   "items": [
+    {
+     "text": "Marriage, divorce, or death of a spouse",
+     "cue": "marriage"
+    },
+    {
+     "text": "You stopped or cut back work",
+     "cue": "stopped"
+    },
+    {
+     "text": "Lost a pension or income property",
+     "cue": "pension"
+    },
+    {
+     "text": "Send proof with the form",
+     "cue": "proof"
+    }
+   ],
+   "vo": "If your income dropped because of a life-changing event, you can appeal with form SSA-44. Qualifying events include marriage, divorce, the death of a spouse, stopping or reducing work, and losing a pension or income-producing property. Send proof, such as a retirement letter, and ask Social Security to use your more recent, lower income. A new retiree is the classic case."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Planning ideas",
+   "title": "WAYS PEOPLE STAY UNDER",
+   "items": [
+    {
+     "text": "Spread big withdrawals over years",
+     "cue": "spread"
+    },
+    {
+     "text": "Time Roth conversions carefully",
+     "cue": "conversions"
+    },
+    {
+     "text": "Give from an IRA after 70½ (QCD)",
+     "cue": "QCD"
+    }
+   ],
+   "vo": "Planning ideas people use: spreading big IRA withdrawals or Roth conversions across several years, timing the sale of investments, and for people over 70 and a half, giving to charity directly from an IRA, called a qualified charitable distribution, which doesn't count in your income. Talk to a tax professional before making big moves."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is IRMAA permanent?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. It's recalculated every year.",
+    "color": "accent"
+   },
+   "vo": "Is IRMAA permanent? No. It's recalculated every year based on your newest tax return. One high-income year means one year of higher premiums, not forever.",
+   "chapter": "Is it permanent?"
+  },
+  {
+   "type": "cards",
+   "chapter": "All 2027 brackets",
+   "label": "PART B · MARRIED FILING JOINTLY · 2027",
+   "cards": [
+    {
+     "label": "UP TO $224,000",
+     "value": "$209.40",
+     "color": "accent",
+     "cue": "standard"
+    },
+    {
+     "label": "$224,000 – $282,000",
+     "value": "$293.10",
+     "color": "accent2",
+     "cue": "282"
+    },
+    {
+     "label": "$282,000 – $354,000",
+     "value": "$418.80",
+     "color": "alert",
+     "cue": "354"
+    },
+    {
+     "label": "$354,000 – $424,000",
+     "value": "$544.40",
+     "color": "alert",
+     "cue": "424"
+    }
+   ],
+   "vo": "For married couples filing jointly in 2027: up to $224,000, the standard $209.40 each. $224,000 to $282,000, $293.10. $282,000 to $354,000, $418.80. $354,000 to $424,000, $544.40. Then $670 below $750,000, and $711.80 above it. Each spouse on Medicare pays it."
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL BRACKETS",
+   "domain": "medicare.gov",
+   "cta": "Next: how benefits are calculated",
+   "vo": "The official 2027 brackets are linked below. Next: how your Social Security benefit is actually calculated."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$112,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$224,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$293.10",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$83.70",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "293.10 - 209.40"
+  },
+  {
+   "value": "$1,004.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "83.70 x 12"
+  },
+  {
+   "value": "$1,004",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "83.70 x 12"
+  },
+  {
+   "value": "$2,008.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "x 2 spouses"
+  },
+  {
+   "value": "$711.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2025",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$141,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "44",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.irs.gov/publications/p915",
+   "kind": "derived",
+   "note": "QCD age 70.5"
+  },
+  {
+   "value": "112",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$282,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$354,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$424,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$418.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$544.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$670",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$750,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Federal Register · 2027 Part B premium and deductible",
+   "url": "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  },
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  }
+ ],
+ "ticker": [
+  "Single · above $112,000",
+  "Married jointly · above $224,000",
+  "Based on your 2025 tax return",
+  "Appeal with form SSA-44"
+ ],
+ "youtube": {
+  "title": "IRMAA 2027: The $112,000 Income Cliff That Raises Your Medicare Premium",
+  "description": "Earn just $1 over $112,000 single, or $224,000 married, and your 2027 Medicare Part B premium jumps by $83.70 a month. Here's how IRMAA works, the two-year lookback, and how to appeal it.\n\nIn this video:\n• How IRMAA brackets work in 2027\n• The $1 cliff and what it costs\n• The two-year lookback\n• How to appeal with form SSA-44\n\nOfficial sources:\n• Federal Register · 2027 Part B premium and deductible: https://public-inspection.federalregister.gov/2026-23601.pdf\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n\nWatch next: How Your Social Security Benefit Is Calculated\n\n#Medicare #IRMAA #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "irmaa 2027",
+   "medicare irmaa",
+   "irmaa brackets 2027",
+   "irmaa appeal",
+   "ssa-44",
+   "medicare premium income",
+   "irmaa life changing event"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "C",
+  "chip": "MEDICARE 2027",
+  "hook": "$1 OVER = $1,004",
+  "hl": "$1,004",
+  "mood": "worried",
+  "bar": 40,
+  "bar_label": "MORE",
+  "line": "a year in Part B premiums above $112K",
+  "cta": "CHECK YOUR BRACKET",
+  "template": "BM"
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "schema": 1,
+ "id": "bm-03-payment-schedule-2027-q1",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Payments",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Your 2027 paydays",
+   "pill": "PAYMENT DATES",
+   "lines": [
+    {
+     "text": "Your 2027",
+     "color": "white"
+    },
+    {
+     "text": "Social Security",
+     "color": "accent"
+    },
+    {
+     "text": "paydays",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "January, February and March.",
+    "color": "accent2",
+    "cue": "January, February"
+   },
+   "vo": "Here are your Social Security and SSI payment dates for January, February and March 2027, straight from the official schedule. Your date depends on your birthday, and two groups already got their January money on December 31. Let's walk through it so you know exactly when to expect your deposit."
+  },
+  {
+   "type": "cards",
+   "chapter": "How your birthday sets the date",
+   "label": "YOUR BIRTHDAY SETS YOUR WEDNESDAY",
+   "cards": [
+    {
+     "label": "BORN 1st–10th",
+     "value": "2nd Wednesday",
+     "color": "accent",
+     "cue": "1st"
+    },
+    {
+     "label": "BORN 11th–20th",
+     "value": "3rd Wednesday",
+     "color": "accent2",
+     "cue": "11th"
+    },
+    {
+     "label": "BORN 21st–31st",
+     "value": "4th Wednesday",
+     "color": "accent",
+     "cue": "21st"
+    }
+   ],
+   "vo": "Most people are paid on a Wednesday, and your birthday picks which one. Born between the 1st and the 10th of the month, you're paid on the second Wednesday. Born between the 11th and the 20th, the third Wednesday. Born between the 21st and the 31st, the fourth Wednesday."
+  },
+  {
+   "type": "date_list",
+   "chapter": "January 2027",
+   "title": "JANUARY 2027",
+   "rows": [
+    {
+     "date": "JAN 13",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 1st – 10th",
+     "color": "accent",
+     "cue": "January 13"
+    },
+    {
+     "date": "JAN 20",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 11th – 20th",
+     "color": "accent",
+     "cue": "January 20"
+    },
+    {
+     "date": "JAN 27",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 21st – 31st",
+     "color": "accent",
+     "cue": "January 27"
+    },
+    {
+     "date": "DEC 31",
+     "weekday": "PAID EARLY",
+     "text": "SSI · and benefits started before May 1997",
+     "color": "accent2",
+     "cue": "December 31"
+    }
+   ],
+   "vo": "January 2027. Birthday between the 1st and 10th: January 13. The 11th to the 20th: January 20. The 21st to the 31st: January 27. And two groups were paid early, on December 31, 2026: everyone on SSI, and people who started benefits before May 1997. Their usual dates fell on a holiday and a weekend, so the money went out the business day before."
+  },
+  {
+   "type": "date_list",
+   "chapter": "February 2027",
+   "title": "FEBRUARY 2027",
+   "rows": [
+    {
+     "date": "FEB 1",
+     "weekday": "MONDAY",
+     "text": "SSI",
+     "color": "accent2",
+     "cue": "SSI"
+    },
+    {
+     "date": "FEB 3",
+     "weekday": "WEDNESDAY",
+     "text": "Benefits started before May 1997",
+     "color": "accent2",
+     "cue": "3rd"
+    },
+    {
+     "date": "FEB 10",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 1st – 10th",
+     "color": "accent",
+     "cue": "February 10"
+    },
+    {
+     "date": "FEB 17",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 11th – 20th",
+     "color": "accent",
+     "cue": "February 17"
+    },
+    {
+     "date": "FEB 24",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 21st – 31st",
+     "color": "accent",
+     "cue": "February 24"
+    }
+   ],
+   "vo": "February 2027 is simple, no holidays in the way. SSI on Monday, February 1. Benefits that started before May 1997 on February 3. Then February 10, February 17, and February 24 by birthday."
+  },
+  {
+   "type": "date_list",
+   "chapter": "March 2027",
+   "title": "MARCH 2027",
+   "rows": [
+    {
+     "date": "MAR 1",
+     "weekday": "MONDAY",
+     "text": "SSI",
+     "color": "accent2",
+     "cue": "SSI"
+    },
+    {
+     "date": "MAR 3",
+     "weekday": "WEDNESDAY",
+     "text": "Benefits started before May 1997",
+     "color": "accent2",
+     "cue": "3rd"
+    },
+    {
+     "date": "MAR 10",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 1st – 10th",
+     "color": "accent",
+     "cue": "March 10"
+    },
+    {
+     "date": "MAR 17",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 11th – 20th",
+     "color": "accent",
+     "cue": "March 17"
+    },
+    {
+     "date": "MAR 24",
+     "weekday": "WEDNESDAY",
+     "text": "Birthday 21st – 31st",
+     "color": "accent",
+     "cue": "March 24"
+    }
+   ],
+   "vo": "March 2027 follows the same pattern. SSI on Monday, March 1. The pre-1997 group on March 3. Then March 10, March 17, and March 24 depending on your birthday."
+  },
+  {
+   "type": "before_after",
+   "chapter": "Both SSI and Social Security?",
+   "label": "GET BOTH SSI AND SOCIAL SECURITY?",
+   "before": "SSI · 1st",
+   "after": "SS · 3rd",
+   "after_color": "accent2",
+   "badge": "TWO DEPOSITS EACH MONTH",
+   "note": "If you get both, Social Security usually comes on the 3rd.",
+   "before_cue": "SSI on the 1st",
+   "after_cue": "Social Security on the 3rd",
+   "badge_cue": "two",
+   "note_cue": "if you",
+   "vo": "If you get both SSI and Social Security, you normally get two deposits: SSI around the 1st, and Social Security around the 3rd, whatever your birthday. Same rule: if the date lands on a weekend or holiday, it moves to the business day before."
+  },
+  {
+   "type": "checklist",
+   "chapter": "If your payment is late",
+   "title": "PAYMENT DIDN'T ARRIVE?",
+   "items": [
+    {
+     "text": "Check your payment date above",
+     "cue": "check"
+    },
+    {
+     "text": "Paper check? Allow 3 more mailing days",
+     "cue": "mailing"
+    },
+    {
+     "text": "Then contact Social Security",
+     "cue": "contact"
+    },
+    {
+     "text": "Never pay anyone to 'release' a payment",
+     "cue": "never"
+    }
+   ],
+   "vo": "If your payment doesn't arrive, first double-check your date. If you get a paper check, allow three extra mailing days. Then contact Social Security. And remember: Social Security will never ask you to pay a fee or buy gift cards to release a payment. Anyone who does is a scammer."
+  },
+  {
+   "type": "cards",
+   "chapter": "Why your date might differ",
+   "label": "WHY YOUR DATE MIGHT BE DIFFERENT",
+   "cards": [
+    {
+     "label": "SPOUSE BENEFIT",
+     "value": "Paid on the worker's birthday schedule",
+     "color": "accent",
+     "cue": "spouse"
+    },
+    {
+     "label": "BEFORE MAY 1997",
+     "value": "Always the 3rd",
+     "color": "accent2",
+     "cue": "1997"
+    },
+    {
+     "label": "BOTH SSI + SS",
+     "value": "1st and 3rd",
+     "color": "accent",
+     "cue": "both"
+    }
+   ],
+   "vo": "A few situations change your date. If you get benefits on a spouse's record, your payment date usually follows the worker's birthday, not yours. If you started benefits before May 1997, you're always paid on the 3rd. And if you get both SSI and Social Security, you're paid on the 1st and the 3rd."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Get paid faster and safer",
+   "title": "GET PAID FASTER AND SAFER",
+   "items": [
+    {
+     "text": "Use direct deposit",
+     "cue": "direct deposit"
+    },
+    {
+     "text": "Or a Direct Express card",
+     "cue": "direct express"
+    },
+    {
+     "text": "Update your bank info only through Social Security",
+     "cue": "update"
+    }
+   ],
+   "vo": "To get paid on time every time, use direct deposit to a bank account, or a Direct Express debit card if you don't have one. Paper checks are being phased out, and they're the ones most likely to be late or stolen. And only change your bank details through Social Security directly, never through a link in a text or email."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Will the 2027 raise be in January's payment?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. The 3.6% COLA starts with January payments.",
+    "color": "accent"
+   },
+   "vo": "Will the 3.6% raise be in your January payment? Yes. The 2027 cost-of-living adjustment starts with the benefits paid in January 2027, and for SSI, with the payment that arrived December 31.",
+   "chapter": "Is the raise included?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Two SSI payments in one month?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It's next month's money, paid early.",
+    "color": "accent"
+   },
+   "vo": "And if you ever see two SSI payments in one month, don't spend it as a bonus. It always means next month's payment came early because the 1st fell on a weekend or holiday, and the following month will have none. In 2027 that happens with the May payment on April 30, and the August payment on July 30.",
+   "chapter": "Two in one month?"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL 2027 SCHEDULE",
+   "domain": "ssa.gov",
+   "cta": "Next: Medicare's 7-month window",
+   "vo": "The full 2027 schedule is linked below. Next, if you're turning 65, the seven-month Medicare window you can't afford to miss."
+  }
+ ],
+ "facts": [
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2026",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "1997",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "13",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "27",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "11",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "21",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "17",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1st",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": "April 30 and July 30"
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · 2027 payment schedule",
+   "url": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf"
+  }
+ ],
+ "ticker": [
+  "JAN 13 · birthdays 1st–10th",
+  "JAN 20 · birthdays 11th–20th",
+  "JAN 27 · birthdays 21st–31st",
+  "FEB 10 · 17 · 24",
+  "MAR 10 · 17 · 24"
+ ],
+ "youtube": {
+  "title": "Social Security Payment Schedule 2027: January, February and March Dates",
+  "description": "Your exact Social Security and SSI payment dates for January, February and March 2027, based on your birthday, plus why some January payments already arrived on December 31.\n\nIn this video:\n• How your birthday sets your payment Wednesday\n• Every January, February and March 2027 date\n• Why two groups were paid on December 31, 2026\n• What to do if a payment doesn't arrive\n\nOfficial sources:\n• SSA · 2027 payment schedule: https://www.ssa.gov/pubs/EN-05-10031-2027.pdf\n\nWatch next: Medicare at 65: Your 7-Month Window (Don't Miss It)\n\n#SocialSecurity #SSI #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security payment schedule 2027",
+   "social security january 2027",
+   "ssi payment january 2027",
+   "social security payment dates",
+   "when will i get my social security check",
+   "february 2027 social security",
+   "march 2027 social security payments",
+   "ssi payment schedule 2027"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "2027 PAYMENT DATES",
+  "hook": "WHEN YOU GET PAID",
+  "mood": "thinking",
+  "big": "13·20·27",
+  "line": "your January Wednesdays",
+  "strip": 0,
+  "note": "Official SSA 2027 schedule",
+  "template": "BM"
+ }
+}

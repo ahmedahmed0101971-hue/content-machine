@@ -1,0 +1,432 @@
+{
+ "schema": 1,
+ "id": "bm-12-part-b-late-penalty",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "A penalty that doesn't end",
+   "pill": "MEDICARE PART B",
+   "lines": [
+    {
+     "text": "A penalty that",
+     "color": "white"
+    },
+    {
+     "text": "can last for life",
+     "color": "alert",
+     "cue": "for life"
+    }
+   ],
+   "sub": {
+    "text": "+10% for each full 12 months late.",
+    "color": "accent",
+    "cue": "10"
+   },
+   "vo": "Most penalties end. This one usually doesn't. If you sign up for Medicare Part B late, without other qualifying coverage, your premium goes up 10% for every full 12 months you could have had Part B but didn't, and you usually pay that extra for as long as you have Part B. Let's see how it's calculated with 2027 numbers, and exactly how to avoid it."
+  },
+  {
+   "type": "cards",
+   "chapter": "How it's calculated",
+   "label": "HOW THE PENALTY WORKS",
+   "cards": [
+    {
+     "label": "COUNT",
+     "value": "Full 12-month periods without Part B",
+     "color": "accent",
+     "cue": "count"
+    },
+    {
+     "label": "MULTIPLY",
+     "value": "10% for each one",
+     "color": "alert",
+     "cue": "10%"
+    },
+    {
+     "label": "APPLY TO",
+     "value": "The standard premium each year",
+     "color": "accent2",
+     "cue": "standard"
+    }
+   ],
+   "vo": "Here's the formula. Count the full 12-month periods between the end of your enrollment window and when you finally signed up, when you didn't have qualifying coverage. Multiply by 10%. That percentage is added to the standard premium, which is $209.40 a month in 2027. Because the standard premium usually rises every year, the dollar amount of your penalty rises too."
+  },
+  {
+   "type": "cards",
+   "chapter": "A 2027 example",
+   "label": "EXAMPLE · 24 MONTHS LATE",
+   "cards": [
+    {
+     "label": "PENALTY",
+     "value": "2 × 10% = 20%",
+     "color": "alert",
+     "cue": "20%"
+    },
+    {
+     "label": "EXTRA EACH MONTH",
+     "value": "$41.88",
+     "color": "alert",
+     "cue": "41.88"
+    },
+    {
+     "label": "YOU PAY",
+     "value": "$251.28 a month",
+     "color": "accent",
+     "cue": "251"
+    }
+   ],
+   "vo": "Example. You went 24 months without Part B and without job-based coverage. That's two full 12-month periods, so a 20% penalty. 20% of $209.40 is $41.88. So instead of $209.40, you pay $251.28 a month. That's $502.56 extra a year, and over 10 years, more than $5,025, and it keeps going."
+  },
+  {
+   "type": "before_after",
+   "chapter": "Three years late",
+   "label": "WAIT 36 MONTHS?",
+   "before": "+20%",
+   "after": "+30%",
+   "after_color": "alert",
+   "badge": "≈ $62.82 MORE EVERY MONTH IN 2027",
+   "note": "Each extra year adds another 10%.",
+   "before_cue": "two years",
+   "after_cue": "three",
+   "badge_cue": "62",
+   "note_cue": "each extra",
+   "vo": "Make it 36 months and the penalty is 30%, about $62.82 more every month at 2027 prices. Each extra year without coverage adds another 10%."
+  },
+  {
+   "type": "headline",
+   "chapter": "Who can delay safely",
+   "pill": "NO PENALTY",
+   "lines": [
+    {
+     "text": "Covered by a",
+     "color": "white"
+    },
+    {
+     "text": "current job?",
+     "color": "accent2",
+     "cue": "current job"
+    }
+   ],
+   "sub": {
+    "text": "Yours or your spouse's, at an employer with 20+ employees.",
+    "color": "accent",
+    "cue": "20"
+   },
+   "vo": "Who can delay Part B without any penalty? People covered by a group health plan based on current employment, either their own job or their spouse's. If the employer has 20 or more employees, that plan pays first, and you can usually wait. When the job or the coverage ends, you get a special enrollment period of eight months to sign up, with no penalty."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What doesn't count",
+   "title": "THESE DON'T PROTECT YOU",
+   "items": [
+    {
+     "text": "COBRA",
+     "cue": "COBRA"
+    },
+    {
+     "text": "Retiree health plans",
+     "cue": "retiree"
+    },
+    {
+     "text": "Marketplace (ACA) coverage",
+     "cue": "marketplace"
+    },
+    {
+     "text": "VA benefits alone",
+     "cue": "VA"
+    }
+   ],
+   "vo": "And here are the coverage types that do not protect you from the penalty, and they catch a lot of people. COBRA. Retiree health plans. Marketplace or Affordable Care Act plans. And VA health benefits on their own. If this is your only coverage at 65, sign up for Part B on time."
+  },
+  {
+   "type": "cards",
+   "chapter": "Small employer warning",
+   "label": "FEWER THAN 20 EMPLOYEES?",
+   "cards": [
+    {
+     "label": "WHO PAYS FIRST",
+     "value": "Medicare, usually",
+     "color": "alert",
+     "cue": "medicare"
+    },
+    {
+     "label": "RISK",
+     "value": "Your job plan may pay very little",
+     "color": "alert",
+     "cue": "risk"
+    },
+    {
+     "label": "DO THIS",
+     "value": "Ask HR in writing",
+     "color": "accent2",
+     "cue": "ask"
+    }
+   ],
+   "vo": "Work for a small employer with fewer than 20 employees? Then Medicare usually pays first, and your job plan may pay very little if you skip Part B. Ask your benefits office in writing how their plan works with Medicare before you decide to wait."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Signing up later",
+   "title": "WHEN YOUR JOB COVERAGE ENDS",
+   "items": [
+    {
+     "text": "Sign up within 8 months",
+     "cue": "8 months"
+    },
+    {
+     "text": "Get form CMS-L564 from your employer",
+     "cue": "L564"
+    },
+    {
+     "text": "Apply online or by mail through Social Security",
+     "cue": "apply"
+    }
+   ],
+   "vo": "When your job coverage ends, sign up within eight months. Ask your employer to fill out form CMS-L564, which proves you had coverage. Then apply online or by mail through Social Security. Don't wait until the last month: the earlier you apply, the smaller the chance of a gap."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "I'm already paying the penalty. Can I fix it?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Maybe, if Medicare made a mistake.",
+    "color": "accent"
+   },
+   "vo": "Already paying a penalty you think is wrong? You can ask for a reconsideration, especially if you had job coverage you weren't credited for. And if your income is limited, a Medicare Savings Program can pay your Part B premium, which often removes the penalty along with it.",
+   "chapter": "Already paying it?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Is there a Part D penalty too?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. It's separate and also lasts.",
+    "color": "accent"
+   },
+   "vo": "Is there a Part D penalty too? Yes, it's separate. If you go 63 days or more without creditable drug coverage after your window, a permanent penalty is added to your drug plan premium. Same lesson: don't leave a gap.",
+   "chapter": "Part D penalty"
+  },
+  {
+   "type": "cards",
+   "chapter": "Real example",
+   "label": "EXAMPLE · DAVID",
+   "cards": [
+    {
+     "label": "AT 65",
+     "value": "Retired, kept COBRA only",
+     "color": "alert",
+     "cue": "COBRA"
+    },
+    {
+     "label": "AT 67",
+     "value": "Signed up for Part B",
+     "color": "accent",
+     "cue": "67"
+    },
+    {
+     "label": "RESULT",
+     "value": "+20% premium, for life",
+     "color": "alert",
+     "cue": "20%"
+    }
+   ],
+   "vo": "Here's how it happens in real life. This is an example. David retired at 65 and kept his old job's plan through COBRA, thinking that counted as job coverage. It doesn't. When he signed up for Part B at 67, he had gone two full years without qualifying coverage, so he pays a 20% penalty on every Part B premium for as long as he has it."
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL RULES",
+   "domain": "medicare.gov",
+   "cta": "Next: survivor benefits",
+   "vo": "The official penalty rules are linked below. Next: survivor benefits, what widows and widowers must know."
+  }
+ ],
+ "facts": [
+  {
+   "value": "10%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "2 x 10%"
+  },
+  {
+   "value": "$41.88",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "20% of 209.40"
+  },
+  {
+   "value": "$251.28",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "209.40 + 41.88"
+  },
+  {
+   "value": "$502.56",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "41.88 x 12"
+  },
+  {
+   "value": "$5,025.60",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "502.56 x 10 years"
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "months without coverage in example"
+  },
+  {
+   "value": "30%",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "3 x 10%"
+  },
+  {
+   "value": "36",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$62.82",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "30% of 209.40"
+  },
+  {
+   "value": "$5,025",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "502.56 x 10"
+  },
+  {
+   "value": "62.82",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "63",
+   "source": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "kind": "derived",
+   "note": "Part D 63-day gap"
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · Avoid late enrollment penalties",
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties"
+  },
+  {
+   "name": "Federal Register · 2027 Part B premium and deductible",
+   "url": "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  },
+  {
+   "name": "Medicare.gov · Working past 65",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start"
+  }
+ ],
+ "ticker": [
+  "+10% per full 12 months without Part B",
+  "Based on the standard premium · $209.40 in 2027",
+  "Special enrollment · 8 months after job coverage ends",
+  "COBRA and retiree plans don't count"
+ ],
+ "youtube": {
+  "title": "Medicare Part B Late Penalty: The 10% That Can Last for Life",
+  "description": "Sign up for Medicare Part B late and you may pay 10% more for every 12 months you waited, for as long as you have Part B. Here's how it's calculated with 2027 numbers, and how to make sure it never applies to you.\n\nIn this video:\n• How the Part B penalty is calculated\n• A 2027 example in dollars\n• Who can delay Part B without a penalty\n• What doesn't count as coverage\n\nOfficial sources:\n• Medicare.gov · Avoid late enrollment penalties: https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties\n• Federal Register · 2027 Part B premium and deductible: https://public-inspection.federalregister.gov/2026-23601.pdf\n• Medicare.gov · Working past 65: https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start\n\nWatch next: Survivor Benefits: What Widows and Widowers Must Know\n\n#Medicare #Turning65 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "medicare part b late enrollment penalty",
+   "part b penalty",
+   "medicare penalty",
+   "late enrollment penalty 2027",
+   "medicare special enrollment period",
+   "delay medicare part b",
+   "medicare penalty calculator"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "MEDICARE PENALTY",
+  "hook": "THIS NEVER ENDS",
+  "mood": "worried",
+  "big": "+10%",
+  "line": "for each 12 months you waited",
+  "strip": 12,
+  "strip_mark": 12,
+  "note": "Usually for as long as you have Part B",
+  "template": "BM"
+ }
+}

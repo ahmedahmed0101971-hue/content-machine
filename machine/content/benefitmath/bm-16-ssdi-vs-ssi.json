@@ -1,0 +1,399 @@
+{
+ "schema": 1,
+ "id": "bm-16-ssdi-vs-ssi",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Disability",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Two different programs",
+   "pill": "DISABILITY",
+   "lines": [
+    {
+     "text": "SSDI and SSI",
+     "color": "white"
+    },
+    {
+     "text": "are not the same",
+     "color": "accent",
+     "cue": "not the same"
+    }
+   ],
+   "sub": {
+    "text": "One is earned. One is need-based.",
+    "color": "accent2",
+    "cue": "one is"
+   },
+   "vo": "SSDI and SSI sound alike, and both are run by Social Security, but they're completely different programs. One is insurance you earned by working. The other is help based on financial need. Mixing them up leads to wrong applications and lost money. Let's make the difference crystal clear, with 2027 amounts."
+  },
+  {
+   "type": "cards",
+   "chapter": "SSDI in one minute",
+   "label": "SSDI · DISABILITY INSURANCE",
+   "cards": [
+    {
+     "label": "BASED ON",
+     "value": "Your work and payroll taxes",
+     "color": "accent",
+     "cue": "work"
+    },
+    {
+     "label": "ASSETS",
+     "value": "No limit",
+     "color": "accent2",
+     "cue": "no limit"
+    },
+    {
+     "label": "2027 AVERAGE",
+     "value": "$1,701 a month",
+     "color": "accent",
+     "cue": "1,701"
+    }
+   ],
+   "vo": "SSDI, Social Security Disability Insurance, is based on your work history. You qualify through work credits from jobs where you paid Social Security tax. There's no limit on savings or assets. The amount depends on your past earnings, and in 2027 the average is about $1,701 a month."
+  },
+  {
+   "type": "cards",
+   "chapter": "SSI in one minute",
+   "label": "SSI · SUPPLEMENTAL SECURITY INCOME",
+   "cards": [
+    {
+     "label": "BASED ON",
+     "value": "Low income and few assets",
+     "color": "accent",
+     "cue": "low income"
+    },
+    {
+     "label": "FOR",
+     "value": "Disabled, blind, or 65+",
+     "color": "accent2",
+     "cue": "65"
+    },
+    {
+     "label": "2027 MAXIMUM",
+     "value": "$1,029 a month",
+     "color": "accent",
+     "cue": "1,029"
+    }
+   ],
+   "vo": "SSI, Supplemental Security Income, doesn't require any work history. It's for people with very low income and few assets who are disabled, blind, or age 65 or older. It's paid from general tax revenue. In 2027 the maximum federal payment is $1,029 a month for one person and $1,544 for a couple, and many states add a supplement."
+  },
+  {
+   "type": "before_after",
+   "chapter": "The SSI asset limit",
+   "label": "SSI RESOURCE LIMIT",
+   "before": "$2,000",
+   "after": "$3,000",
+   "after_color": "accent2",
+   "badge": "INDIVIDUAL · COUPLE",
+   "note": "Your home and one car usually don't count.",
+   "before_cue": "individual",
+   "after_cue": "couple",
+   "badge_cue": "limit",
+   "note_cue": "home",
+   "vo": "SSI has a strict resource limit: $2,000 for an individual and $3,000 for a couple. That limit hasn't changed in decades. Your home and usually one car don't count, but bank accounts, cash and investments do. Going over at the start of a month can stop your payment for that month."
+  },
+  {
+   "type": "cards",
+   "chapter": "Health coverage",
+   "label": "HEALTH COVERAGE",
+   "cards": [
+    {
+     "label": "SSDI",
+     "value": "Medicare after 24 months",
+     "color": "accent",
+     "cue": "Medicare"
+    },
+    {
+     "label": "SSI",
+     "value": "Medicaid, usually right away",
+     "color": "accent2",
+     "cue": "Medicaid"
+    }
+   ],
+   "vo": "Health coverage differs too. SSDI leads to Medicare after 24 months of benefits. SSI usually comes with Medicaid right away in most states. That alone can make a huge difference to someone with high medical bills."
+  },
+  {
+   "type": "cards",
+   "chapter": "Getting both",
+   "label": "EXAMPLE · SMALL SSDI CHECK",
+   "cards": [
+    {
+     "label": "SSDI",
+     "value": "$600",
+     "color": "accent",
+     "cue": "600"
+    },
+    {
+     "label": "SSI TOP-UP",
+     "value": "≈ $449",
+     "color": "accent2",
+     "cue": "449"
+    },
+    {
+     "label": "CALLED",
+     "value": "Concurrent benefits",
+     "color": "accent",
+     "cue": "concurrent"
+    }
+   ],
+   "vo": "Can you get both? Yes, if your SSDI is small. SSI counts most of your SSDI as income, after a $20 exclusion, and pays the difference up to its maximum. Example: with $600 of SSDI and no other income, SSI could add about $449. This is called receiving concurrent benefits."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Working with each one",
+   "title": "IF YOU WORK",
+   "items": [
+    {
+     "text": "SSDI: earning over $1,770 can end eligibility",
+     "cue": "SSDI"
+    },
+    {
+     "text": "SSI: reduced gradually, about $1 per $2",
+     "cue": "SSI"
+    },
+    {
+     "text": "Always report earnings",
+     "cue": "report"
+    }
+   ],
+   "vo": "If you work: with SSDI, earnings above the 2027 limit of $1,770 a month can end eligibility after the trial work period. With SSI, payments drop gradually, roughly $1 for every $2 you earn after small exclusions. Either way, report your earnings every month to avoid overpayments."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Which should I apply for?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Apply once. Social Security checks both.",
+    "color": "accent"
+   },
+   "vo": "Which should you apply for? You don't have to guess. When you apply for disability, Social Security looks at whether you qualify for SSDI, SSI, or both. The medical rules are the same for adults.",
+   "chapter": "Which one?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can SSI pay a child?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, based on the parents' income too.",
+    "color": "accent"
+   },
+   "vo": "Can a child get SSI? Yes. Children with qualifying disabilities can get SSI, but the parents' income and resources are counted. SSDI can also pay benefits to the children of a disabled worker.",
+   "chapter": "Children"
+  },
+  {
+   "type": "cards",
+   "chapter": "Side by side",
+   "label": "SSDI vs SSI · AT A GLANCE",
+   "cards": [
+    {
+     "label": "WORK HISTORY",
+     "value": "SSDI: required · SSI: not needed",
+     "color": "accent",
+     "cue": "work"
+    },
+    {
+     "label": "ASSETS",
+     "value": "SSDI: no limit · SSI: $2,000",
+     "color": "accent2",
+     "cue": "assets"
+    },
+    {
+     "label": "HEALTH",
+     "value": "SSDI: Medicare · SSI: Medicaid",
+     "color": "accent",
+     "cue": "health"
+    },
+    {
+     "label": "PAID",
+     "value": "SSDI: by birthday · SSI: the 1st",
+     "color": "accent2",
+     "cue": "paid"
+    }
+   ],
+   "vo": "Here it is side by side. Work history: required for SSDI, not needed for SSI. Assets: no limit for SSDI, $2,000 for an individual on SSI. Health coverage: Medicare after 24 months for SSDI, usually Medicaid for SSI. And payment dates: SSDI is paid on your birthday Wednesday, SSI on the 1st of the month."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do SSDI and SSI get the 2027 raise?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Both rise 3.6%.",
+    "color": "accent"
+   },
+   "vo": "Do both get the 2027 cost-of-living raise? Yes. Both SSDI and SSI rise 3.6% in 2027. That's how the SSI maximum went from $994 to $1,029.",
+   "chapter": "The 2027 raise"
+  },
+  {
+   "type": "outro",
+   "kicker": "APPLY AT",
+   "domain": "ssa.gov/disability",
+   "cta": "Next: work credits explained",
+   "vo": "Both programs are explained at ssa.gov, linked below. Next: Social Security work credits, and how many you need."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$1,701",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,544",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/disability/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,770",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$600",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "example SSDI"
+  },
+  {
+   "value": "$429",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "1,029 - 600 (simplified, before the $20 exclusion)"
+  },
+  {
+   "value": "$20",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$449",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "429 + 20"
+  },
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$994",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Disability benefits",
+   "url": "https://www.ssa.gov/benefits/disability/"
+  },
+  {
+   "name": "SSA · Supplemental Security Income",
+   "url": "https://www.ssa.gov/ssi/"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "SSDI average · $1,701 a month",
+  "SSI maximum · $1,029 individual",
+  "SSI couple · $1,544",
+  "SSI resource limit · $2,000 / $3,000"
+ ],
+ "youtube": {
+  "title": "SSDI vs SSI: The Difference Explained (2027 Amounts)",
+  "description": "SSDI and SSI both help people with disabilities, but they work completely differently. Here's who each one is for, how much they pay in 2027, the asset limits, and whether you can get both.\n\nIn this video:\n• SSDI: based on your work record\n• SSI: based on financial need\n• 2027 payment amounts and limits\n• Medicare vs Medicaid, and getting both\n\nOfficial sources:\n• SSA · Disability benefits: https://www.ssa.gov/benefits/disability/\n• SSA · Supplemental Security Income: https://www.ssa.gov/ssi/\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: Social Security Work Credits: How Many You Need\n\n#SSI #SSDI #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "ssdi vs ssi",
+   "difference between ssdi and ssi",
+   "ssi 2027",
+   "ssdi 2027",
+   "ssi asset limit",
+   "supplemental security income",
+   "social security disability insurance"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "DISABILITY BENEFITS",
+  "hook": "SSDI OR SSI?",
+  "mood": "thinking",
+  "left": {
+   "label": "SSDI",
+   "value": "$1,701",
+   "sub": "average · work record"
+  },
+  "right": {
+   "label": "SSI",
+   "value": "$1,029",
+   "sub": "max · financial need"
+  },
+  "band": "YOU MAY QUALIFY FOR BOTH",
+  "note": "SSA 2027 fact sheet",
+  "template": "BM"
+ }
+}

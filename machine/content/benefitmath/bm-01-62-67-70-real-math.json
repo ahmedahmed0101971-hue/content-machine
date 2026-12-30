@@ -1,0 +1,558 @@
+{
+ "schema": 1,
+ "id": "bm-01-62-67-70-real-math",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "When to claim",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The big question",
+   "pill": "SOCIAL SECURITY",
+   "lines": [
+    {
+     "text": "62, 67 or 70?",
+     "color": "white"
+    },
+    {
+     "text": "The real math",
+     "color": "accent",
+     "cue": "real math"
+    }
+   ],
+   "sub": {
+    "text": "One example. Real numbers.",
+    "color": "accent2",
+    "cue": "one example"
+   },
+   "vo": "Should you claim Social Security at 62, at 67, or wait all the way to 70? It's one of the biggest money decisions you'll ever make, and you only get to make it once. So in the next few minutes we're going to run the real math on one simple example, find the age where waiting starts to pay off, and give you a clear way to decide. Stay to the end, because there's one question married couples have to ask first, and most people never do."
+  },
+  {
+   "type": "cards",
+   "chapter": "The three ages",
+   "label": "THREE AGES, THREE CHECKS",
+   "cards": [
+    {
+     "label": "AGE 62",
+     "value": "Earliest · reduced",
+     "color": "alert",
+     "cue": "earliest"
+    },
+    {
+     "label": "AGE 67",
+     "value": "Full retirement age",
+     "color": "accent",
+     "cue": "full retirement age"
+    },
+    {
+     "label": "AGE 70",
+     "value": "Maximum · credits stop",
+     "color": "accent2",
+     "cue": "maximum"
+    }
+   ],
+   "vo": "Here are the three ages that matter. 62 is the earliest you can claim retirement benefits, and your check is permanently reduced. 67 is your full retirement age if you were born in 1960 or later. That's when you get 100% of the benefit you earned. And 70 is the maximum. Every year you wait past 67 adds delayed retirement credits, and at 70 those credits stop. Waiting past 70 gives you nothing extra."
+  },
+  {
+   "type": "big_number",
+   "chapter": "How much you lose at 62",
+   "label": "CLAIM AT 62",
+   "value": 70,
+   "suffix": "%",
+   "color": "alert",
+   "caption": "of your full benefit · for life",
+   "cards": [
+    {
+     "label": "REDUCTION",
+     "value": "30% smaller check",
+     "color": "alert",
+     "cue": "30%"
+    },
+    {
+     "label": "LASTS",
+     "value": "For the rest of your life",
+     "color": "accent2",
+     "cue": "rest of your life"
+    }
+   ],
+   "vo": "Start with 62. If your full retirement age is 67, claiming at 62 gives you about 70% of your full benefit. That's a 30% smaller check, and it's not temporary. It stays reduced for the rest of your life, and every cost-of-living raise is calculated on that smaller amount."
+  },
+  {
+   "type": "big_number",
+   "chapter": "How much you gain at 70",
+   "label": "WAIT TO 70",
+   "value": 124,
+   "suffix": "%",
+   "color": "accent2",
+   "caption": "of your full benefit",
+   "cards": [
+    {
+     "label": "PER YEAR",
+     "value": "8% more for each year",
+     "color": "accent",
+     "cue": "8%"
+    },
+    {
+     "label": "STOPS AT",
+     "value": "Age 70",
+     "color": "accent2",
+     "cue": "stop"
+    }
+   ],
+   "vo": "Now the other end. For each year you wait past your full retirement age, your benefit grows by 8%. Wait from 67 to 70 and you get about 124% of your full benefit. Again, for life, and every future raise is calculated on that bigger number."
+  },
+  {
+   "type": "cards",
+   "chapter": "One example in dollars",
+   "label": "EXAMPLE · $2,000 FULL BENEFIT AT 67",
+   "cards": [
+    {
+     "label": "CLAIM AT 62",
+     "value": "$1,400 / month",
+     "color": "alert",
+     "cue": "1,400"
+    },
+    {
+     "label": "CLAIM AT 67",
+     "value": "$2,000 / month",
+     "color": "accent",
+     "cue": "2,000 a month"
+    },
+    {
+     "label": "CLAIM AT 70",
+     "value": "$2,480 / month",
+     "color": "accent2",
+     "cue": "2,480"
+    }
+   ],
+   "vo": "Let's make it real. Say your full benefit at 67 is $2,000 a month. Claim at 62 and you get about $1,400. Claim at 67, you get the full $2,000. Wait until 70, and it's about $2,480. That's a difference of $1,080 every single month between the earliest and the latest choice."
+  },
+  {
+   "type": "before_after",
+   "chapter": "The break-even age",
+   "label": "WHEN DOES WAITING PAY OFF?",
+   "before": "62 vs 67",
+   "after": "≈ AGE 78–79",
+   "after_color": "accent2",
+   "badge": "62 vs 70 ≈ AGE 80",
+   "note": "Live past the break-even age and waiting wins.",
+   "before_cue": "compare",
+   "after_cue": "around 78",
+   "badge_cue": "and 62 against 70",
+   "note_cue": "if you live",
+   "vo": "So when does waiting pay off? Compare 62 with 67. By claiming early you collect $1,400 a month for five extra years, about $84,000, before the person who waited gets a single check. But the person who waited gets $600 more every month, $7,200 a year. They catch up at around 78 or 79. And 62 against 70? The early claimer is ahead by about $134,400 at 70, the later claimer gets $12,960 more a year, and they catch up at around age 80. If you live past the break-even age, waiting wins. If not, claiming earlier wins."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who should claim early",
+   "title": "CLAIMING EARLIER CAN MAKE SENSE IF…",
+   "items": [
+    {
+     "text": "You need the money now to pay basic bills",
+     "cue": "need the money"
+    },
+    {
+     "text": "Your health suggests a shorter life",
+     "cue": "health"
+    },
+    {
+     "text": "You're single and have no survivor to protect",
+     "cue": "single"
+    },
+    {
+     "text": "You stopped working and savings are thin",
+     "cue": "savings"
+    }
+   ],
+   "vo": "So who should usually claim earlier? If you need the money now to cover basic bills, that matters more than any spreadsheet. If your health or family history suggests a shorter life, early claiming often comes out ahead. If you're single with no spouse depending on your check, the trade-off is only about you. And if you've stopped working and your savings are thin, an earlier check can keep you from drawing down too fast."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who should wait",
+   "title": "WAITING USUALLY WINS IF…",
+   "items": [
+    {
+     "text": "You're healthy and longevity runs in your family",
+     "cue": "healthy"
+    },
+    {
+     "text": "You can live on work or savings for now",
+     "cue": "live on"
+    },
+    {
+     "text": "You're the higher earner in a marriage",
+     "cue": "higher earner"
+    },
+    {
+     "text": "You want the biggest inflation-protected income",
+     "cue": "inflation"
+    }
+   ],
+   "vo": "And waiting usually wins if you're healthy and people in your family live into their late 80s or 90s. If you can live on a paycheck or savings for a few more years. If you're the higher earner in a marriage, which we'll come back to in a second. And if you want the biggest possible income that rises with inflation for the rest of your life. Social Security is one of the only incomes that does exactly that."
+  },
+  {
+   "type": "headline",
+   "chapter": "The question couples must ask",
+   "pill": "MARRIED?",
+   "lines": [
+    {
+     "text": "Your check can become",
+     "color": "white"
+    },
+    {
+     "text": "your spouse's check",
+     "color": "accent",
+     "cue": "spouse"
+    }
+   ],
+   "sub": {
+    "text": "The higher benefit is the one that survives.",
+    "color": "accent2",
+    "cue": "survives"
+   },
+   "vo": "Here's the question married couples must ask first: who will need this check after one of us is gone? When a spouse dies, the survivor keeps the larger of the two benefits, not both. So if the higher earner waits until 70, that bigger check can become the survivor's income for decades. Claiming early as the higher earner doesn't just shrink your check. It can shrink your spouse's income for the rest of their life."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to decide in 3 steps",
+   "title": "DECIDE IN 3 STEPS",
+   "items": [
+    {
+     "text": "Get your real numbers at ssa.gov/myaccount",
+     "cue": "real numbers"
+    },
+    {
+     "text": "Pick a realistic life expectancy",
+     "cue": "realistic"
+    },
+    {
+     "text": "Married? Plan around the survivor",
+     "cue": "survivor"
+    }
+   ],
+   "vo": "Here's how to decide in three steps. One: get your real numbers. Your my Social Security account shows your estimated check at every age from 62 to 70. Two: be honest about health and family history, and pick a realistic life expectancy. Three: if you're married, plan around the survivor, not just yourself. Do those three things and the right age usually becomes obvious."
+  },
+  {
+   "type": "cards",
+   "chapter": "Three real-life cases",
+   "label": "THREE PEOPLE, THREE ANSWERS",
+   "cards": [
+    {
+     "label": "LINDA · 62",
+     "value": "Laid off, savings thin · claims at 62",
+     "color": "alert",
+     "cue": "Linda"
+    },
+    {
+     "label": "MARK · 67",
+     "value": "Works till 67 · claims full benefit",
+     "color": "accent",
+     "cue": "Mark"
+    },
+    {
+     "label": "RUTH · 70",
+     "value": "Healthy, has savings · waits to 70",
+     "color": "accent2",
+     "cue": "Ruth"
+    }
+   ],
+   "vo": "Let's make this concrete with three people. These are examples, not real cases. Linda is 62. She was laid off, her savings are thin, and she has no other income. For Linda, claiming at 62 can be the right call, because protecting her savings matters more than a bigger check later. Mark keeps working until 67, enjoys his job, and claims his full benefit then. Ruth is healthy, her parents lived into their 90s, and she has enough savings to bridge a few years. For Ruth, waiting to 70 buys the biggest lifetime income. Same rules, three different right answers."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Will Social Security run out?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Payroll taxes keep coming in. Benefits don't go to zero.",
+    "color": "accent"
+   },
+   "vo": "A question people ask all the time: will Social Security run out, so I should grab it early? Social Security is paid mostly by the payroll taxes of people who are working right now, and those keep coming in. Even the official long-range projections that worry people describe a partial cut if nothing changes, not benefits going to zero. Claiming early out of fear locks in a smaller check for life, so make the decision on your own numbers, not on headlines.",
+   "chapter": "Will it run out?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I change my mind?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, within 12 months, but you repay everything.",
+    "color": "accent"
+   },
+   "vo": "Another common question: what if I claim and regret it? You have one chance to undo it. Within 12 months of starting benefits, you can withdraw your application, but you must repay everything you and your family received. After you reach full retirement age, you can also voluntarily suspend your benefit to earn delayed credits until 70. Neither is something to plan on, but it's good to know the door isn't completely closed.",
+   "chapter": "Can I undo it?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What about the years between 67 and 70?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Each month adds about two-thirds of 1%.",
+    "color": "accent"
+   },
+   "vo": "And what if you don't want to wait all the way to 70? You don't have to pick only 62, 67 or 70. Every single month counts. After full retirement age, each month you wait adds about two-thirds of 1%. So claiming at 68 gives you about 108%, and at 69 about 116%. You can choose any month that fits your plan.",
+   "chapter": "Any month counts"
+  },
+  {
+   "type": "outro",
+   "kicker": "CHECK YOUR OWN NUMBERS",
+   "domain": "ssa.gov",
+   "cta": "Next: 7 mistakes that shrink your check",
+   "vo": "Your estimates are free at ssa.gov. In the next video we'll cover seven Social Security mistakes that shrink your check for life, and number four catches a lot of people who keep working. Subscribe so you don't miss it."
+  }
+ ],
+ "facts": [
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1960",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "62 with full retirement age 67: 30% reduction"
+  },
+  {
+   "value": "30%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "8% a year for 3 years past 67"
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "example full benefit"
+  },
+  {
+   "value": "$1,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "70% of $2,000"
+  },
+  {
+   "value": "$2,480",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "124% of $2,000"
+  },
+  {
+   "value": "$1,080",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "2,480 - 1,400"
+  },
+  {
+   "value": "$600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "2,000 - 1,400"
+  },
+  {
+   "value": "$480",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "2,480 - 2,000"
+  },
+  {
+   "value": "$84,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "1,400 x 12 x 5"
+  },
+  {
+   "value": "$134,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "1,400 x 12 x 8"
+  },
+  {
+   "value": "$7,200",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "600 x 12"
+  },
+  {
+   "value": "$12,960",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "1,080 x 12"
+  },
+  {
+   "value": "78",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "break-even 62 vs 67 ~78-79"
+  },
+  {
+   "value": "79",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "80",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "break-even 62 vs 70 ~80"
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "90s",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "family longevity example"
+  },
+  {
+   "value": "90",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "withdraw within 12 months"
+  },
+  {
+   "value": "108%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "116%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "68",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "69",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Benefits reduced at 62",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "name": "SSA · Delayed retirement credits",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/delayret.html"
+  },
+  {
+   "name": "SSA · Full retirement age by birth year",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html"
+  }
+ ],
+ "ticker": [
+  "Claim at 62 · about 70% of your full benefit",
+  "Full retirement age · 67 if born 1960 or later",
+  "Wait to 70 · about 124% of your full benefit",
+  "Delayed credits stop at 70"
+ ],
+ "youtube": {
+  "title": "Social Security at 62 vs 67 vs 70: The Real Math (2027)",
+  "description": "Should you claim Social Security at 62, 67 or 70? We run the real numbers on one example, show the break-even ages, and give you a simple way to decide for your own situation.\n\nIn this video:\n• How much smaller your check is at 62, and how much bigger at 70\n• The break-even age where waiting starts to pay off\n• Who should usually claim early, and who should usually wait\n• The one question married couples must ask first\n\nOfficial sources:\n• SSA · Benefits reduced at 62: https://www.ssa.gov/benefits/retirement/planner/agereduction.html\n• SSA · Delayed retirement credits: https://www.ssa.gov/benefits/retirement/planner/delayret.html\n• SSA · Full retirement age by birth year: https://www.ssa.gov/benefits/retirement/planner/ageincrease.html\n\nWatch next: 7 Social Security Mistakes That Shrink Your Check for Life\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security at 62 vs 67 vs 70",
+   "when to claim social security",
+   "best age to take social security",
+   "social security break even",
+   "full retirement age",
+   "delayed retirement credits",
+   "social security 2027",
+   "claim social security early",
+   "social security explained",
+   "retirement planning"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "SOCIAL SECURITY",
+  "hook": "62 OR 70?",
+  "mood": "thinking",
+  "left": {
+   "label": "CLAIM AT 62",
+   "value": "$1,400",
+   "sub": "per month"
+  },
+  "right": {
+   "label": "WAIT TO 70",
+   "value": "$2,480",
+   "sub": "per month"
+  },
+  "band": "+$1,080 EVERY MONTH",
+  "note": "Example: $2,000 full benefit at 67",
+  "template": "BM"
+ }
+}

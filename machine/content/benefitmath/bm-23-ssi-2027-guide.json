@@ -1,0 +1,386 @@
+{
+ "schema": 1,
+ "id": "bm-23-ssi-2027-guide",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Disability",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "What SSI is",
+   "pill": "SSI 2027",
+   "lines": [
+    {
+     "text": "Up to $1,029",
+     "color": "white"
+    },
+    {
+     "text": "a month",
+     "color": "accent",
+     "cue": "month"
+    }
+   ],
+   "sub": {
+    "text": "For people with very limited income and assets.",
+    "color": "accent2",
+    "cue": "limited"
+   },
+   "vo": "Supplemental Security Income, SSI, is a monthly payment for people with very limited income and assets who are 65 or older, blind, or disabled. In 2027, it pays up to $1,029 a month for one person, up from $994, and $1,544 for a couple. Here's who qualifies, how other income reduces it, and the rules that trip people up."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who qualifies",
+   "title": "WHO CAN GET SSI",
+   "items": [
+    {
+     "text": "65+, blind, or disabled",
+     "cue": "65"
+    },
+    {
+     "text": "Very low income",
+     "cue": "income"
+    },
+    {
+     "text": "Resources under $2,000 ($3,000 couple)",
+     "cue": "resources"
+    },
+    {
+     "text": "U.S. resident, with citizenship or qualifying status",
+     "cue": "resident"
+    }
+   ],
+   "vo": "To qualify, you must be 65 or older, blind, or disabled, with very low income, and resources under $2,000 for one person or $3,000 for a couple. You must live in the U.S. and be a citizen or have a qualifying immigration status. No work history is required."
+  },
+  {
+   "type": "cards",
+   "chapter": "How income reduces it",
+   "label": "EXAMPLE · $300 OF UNEARNED INCOME",
+   "cards": [
+    {
+     "label": "IGNORED",
+     "value": "First $20",
+     "color": "accent2",
+     "cue": "20"
+    },
+    {
+     "label": "COUNTED",
+     "value": "$280",
+     "color": "alert",
+     "cue": "280"
+    },
+    {
+     "label": "SSI PAYS",
+     "value": "$749",
+     "color": "accent",
+     "cue": "749"
+    }
+   ],
+   "vo": "How does other income affect SSI? Social Security ignores the first $20 of most income each month. Example: you get a $300 pension. The first $20 is ignored, so $280 counts, and SSI pays $1,029 minus $280, which is $749."
+  },
+  {
+   "type": "cards",
+   "chapter": "Earned income rules",
+   "label": "IF YOU WORK",
+   "cards": [
+    {
+     "label": "IGNORED",
+     "value": "$65 more, then half the rest",
+     "color": "accent2",
+     "cue": "65"
+    },
+    {
+     "label": "RESULT",
+     "value": "Work always leaves you ahead",
+     "color": "accent",
+     "cue": "ahead"
+    }
+   ],
+   "vo": "Work income is treated more generously. After the $20, another $65 of wages is ignored, and then only half of the rest counts. So working always leaves you with more total money than not working."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What doesn't count as assets",
+   "title": "USUALLY NOT COUNTED",
+   "items": [
+    {
+     "text": "The home you live in",
+     "cue": "home"
+    },
+    {
+     "text": "One vehicle",
+     "cue": "vehicle"
+    },
+    {
+     "text": "Household goods",
+     "cue": "household"
+    },
+    {
+     "text": "Burial funds up to a limit",
+     "cue": "burial"
+    }
+   ],
+   "vo": "What doesn't count toward the asset limit? The home you live in, usually one car, household goods and personal belongings, and burial funds up to a limit. Bank balances, cash and investments do count, measured on the first of each month."
+  },
+  {
+   "type": "headline",
+   "chapter": "Food help no longer counts",
+   "pill": "RULE CHANGE",
+   "lines": [
+    {
+     "text": "Help with food",
+     "color": "white"
+    },
+    {
+     "text": "no longer cuts SSI",
+     "color": "accent2",
+     "cue": "no longer"
+    }
+   ],
+   "sub": {
+    "text": "Since September 2024.",
+    "color": "accent",
+    "cue": "September"
+   },
+   "vo": "A helpful change: since September 2024, food that family or friends give you no longer reduces your SSI. Help with rent or housing can still reduce it, so report it."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Avoid overpayments",
+   "title": "REPORT BY THE 10TH",
+   "items": [
+    {
+     "text": "Wages every month",
+     "cue": "wages"
+    },
+    {
+     "text": "Changes in who lives with you",
+     "cue": "lives"
+    },
+    {
+     "text": "Bank balances over the limit",
+     "cue": "balances"
+    },
+    {
+     "text": "Moving or a hospital stay",
+     "cue": "moving"
+    }
+   ],
+   "vo": "To avoid overpayment letters, report changes by the 10th of the following month: wages, changes in who lives with you, bank balances that go over the limit, moving, or a long hospital or nursing home stay."
+  },
+  {
+   "type": "cards",
+   "chapter": "Work example",
+   "label": "EXAMPLE · $1,085 OF WAGES",
+   "cards": [
+    {
+     "label": "IGNORED",
+     "value": "$20 + $65",
+     "color": "accent2",
+     "cue": "85"
+    },
+    {
+     "label": "HALF OF $1,000",
+     "value": "$500 counted",
+     "color": "alert",
+     "cue": "500"
+    },
+    {
+     "label": "SSI + WAGES",
+     "value": "$529 + $1,085 = $1,614",
+     "color": "accent",
+     "cue": "1,614"
+    }
+   ],
+   "vo": "A work example. You earn $1,085 in wages in a month and have no other income. $20 and then $65 are ignored, leaving $1,000, and half of that, $500, counts. SSI pays $1,029 minus $500, which is $529. Add your wages, and your total is $1,614, far more than SSI alone."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does SSI pay the same in every state?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "The federal part does. Many states add more.",
+    "color": "accent"
+   },
+   "vo": "Is SSI the same in every state? The federal payment is. But many states add a supplement on top, and the amount and rules vary. Check with your state or Social Security.",
+   "chapter": "State supplements"
+  },
+  {
+   "type": "outro",
+   "kicker": "APPLY AT",
+   "domain": "ssa.gov/ssi",
+   "cta": "Next: applying online",
+   "vo": "You can start an SSI application at ssa.gov. Next: how to apply for Social Security online, step by step."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,544",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$994",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$20",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$65",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$300",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$280",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "300 - 20"
+  },
+  {
+   "value": "$749",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "1,029 - 280"
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2024",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$1,085",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$85",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "20 + 65"
+  },
+  {
+   "value": "$500",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "half of 1,000"
+  },
+  {
+   "value": "$529",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "1,029 - 500"
+  },
+  {
+   "value": "$1,614",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "529 + 1,085"
+  },
+  {
+   "value": "$1,000",
+   "source": "https://www.ssa.gov/ssi/",
+   "kind": "derived",
+   "note": "1,085 - 85"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Supplemental Security Income",
+   "url": "https://www.ssa.gov/ssi/"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "SSI individual · $1,029",
+  "SSI couple · $1,544",
+  "Resources · $2,000 / $3,000",
+  "First $20 of most income ignored"
+ ],
+ "youtube": {
+  "title": "SSI 2027: Who Qualifies, How Much It Pays, and the Rules That Cut Checks",
+  "description": "SSI pays up to $1,029 a month to an individual in 2027 and $1,544 to a couple. Here's who qualifies, how other income reduces it, the $2,000 asset limit, and the reporting rules that prevent overpayments.\n\nIn this video:\n• Who can get SSI\n• 2027 maximum payments\n• How income reduces the check\n• The asset limit and what doesn't count\n\nOfficial sources:\n• SSA · Supplemental Security Income: https://www.ssa.gov/ssi/\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: How to Apply for Social Security Online, Step by Step\n\n#SSI #SocialSecurity #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "ssi 2027",
+   "supplemental security income",
+   "ssi payment amount 2027",
+   "ssi asset limit",
+   "ssi income rules",
+   "who qualifies for ssi",
+   "ssi overpayment"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SSI 2027",
+  "hook": "UP TO $1,029",
+  "mood": "happy",
+  "big": "$1,029",
+  "line": "a month for one person in 2027",
+  "strip": 0,
+  "note": "Couple: $1,544 · SSA 2027 fact sheet",
+  "template": "BM"
+ }
+}

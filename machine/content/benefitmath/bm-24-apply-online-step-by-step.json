@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "id": "bm-24-apply-online-step-by-step",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "How to",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Apply from home",
+   "pill": "HOW TO APPLY",
+   "lines": [
+    {
+     "text": "Apply for Social Security",
+     "color": "white"
+    },
+    {
+     "text": "from your kitchen table",
+     "color": "accent",
+     "cue": "kitchen"
+    }
+   ],
+   "sub": {
+    "text": "Most people finish in 15 to 30 minutes.",
+    "color": "accent2",
+    "cue": "15"
+   },
+   "vo": "You don't need an appointment to apply for Social Security retirement. You can do it online from home, and most people finish in 15 to 30 minutes. Here's when to apply, what to have ready, each step, and what happens after you hit submit."
+  },
+  {
+   "type": "cards",
+   "chapter": "When to apply",
+   "label": "WHEN TO APPLY",
+   "cards": [
+    {
+     "label": "EARLIEST",
+     "value": "4 months before you want benefits",
+     "color": "accent2",
+     "cue": "4 months"
+    },
+    {
+     "label": "MINIMUM AGE",
+     "value": "61 and 9 months",
+     "color": "accent",
+     "cue": "61"
+    },
+    {
+     "label": "YOU CHOOSE",
+     "value": "The month benefits start",
+     "color": "accent",
+     "cue": "choose"
+    }
+   ],
+   "vo": "You can apply up to four months before you want your benefits to start. So if you want benefits at 62, you can apply at 61 and 9 months. On the application, you choose the month benefits begin, so applying early doesn't mean starting early."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What to have ready",
+   "title": "HAVE THESE READY",
+   "items": [
+    {
+     "text": "Birth date and place, Social Security number",
+     "cue": "birth"
+    },
+    {
+     "text": "Marriage and divorce dates",
+     "cue": "marriage"
+    },
+    {
+     "text": "Last year's W-2 or tax return",
+     "cue": "W-2"
+    },
+    {
+     "text": "Bank routing and account number",
+     "cue": "bank"
+    }
+   ],
+   "vo": "Have these ready: your Social Security number, date and place of birth, dates of marriages and divorces, your W-2 or self-employment tax return from last year, and your bank details for direct deposit. You usually don't need to mail original documents unless Social Security asks."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Step by step",
+   "title": "THE STEPS",
+   "items": [
+    {
+     "text": "Sign in to my Social Security",
+     "cue": "sign in"
+    },
+    {
+     "text": "Start the retirement application",
+     "cue": "start"
+    },
+    {
+     "text": "Answer the questions about work and family",
+     "cue": "questions"
+    },
+    {
+     "text": "Pick your start month and submit",
+     "cue": "submit"
+    }
+   ],
+   "vo": "Step by step: sign in to your my Social Security account, start the retirement application, answer questions about your work history, marriages and children, enter your direct deposit, pick the month you want benefits to start, review everything, and submit. Save the confirmation number."
+  },
+  {
+   "type": "cards",
+   "chapter": "After you submit",
+   "label": "AFTER YOU SUBMIT",
+   "cards": [
+    {
+     "label": "TRACK",
+     "value": "Check status online",
+     "color": "accent",
+     "cue": "status"
+    },
+    {
+     "label": "LETTER",
+     "value": "Award letter by mail",
+     "color": "accent2",
+     "cue": "letter"
+    },
+    {
+     "label": "QUESTIONS",
+     "value": "They may call you",
+     "color": "accent",
+     "cue": "call"
+    }
+   ],
+   "vo": "After you submit, you can check your status online. Social Security may call if they need more information. When it's approved, you'll get an award letter showing your monthly amount and your first payment date."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I apply for Medicare at the same time?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, or just Medicare if you're delaying.",
+    "color": "accent"
+   },
+   "vo": "Can you sign up for Medicare at the same time? Yes. And if you're delaying Social Security, you can apply for Medicare only, online, in the same place.",
+   "chapter": "Medicare too?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I apply even if I want to wait?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "You can apply up to 4 months before your start month.",
+    "color": "accent"
+   },
+   "vo": "Should you apply early if you plan to wait? There's no reason to apply years ahead. Apply about three or four months before the month you want benefits to start, so everything is ready in time.",
+   "chapter": "Timing"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can someone help me apply?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Family can help, but you must answer.",
+    "color": "accent"
+   },
+   "vo": "Can a family member help? Yes, they can help you navigate, but you should answer the questions and sign yourself. Social Security can also take applications by phone if online is hard for you.",
+   "chapter": "Getting help"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Mistakes to avoid",
+   "title": "AVOID THESE",
+   "items": [
+    {
+     "text": "Picking the wrong start month",
+     "cue": "start month"
+    },
+    {
+     "text": "Missing a past marriage",
+     "cue": "marriage"
+    },
+    {
+     "text": "Using a link from a text or email",
+     "cue": "link"
+    }
+   ],
+   "vo": "Three mistakes to avoid: picking the wrong start month, especially if you're waiting for full retirement age; leaving out a past marriage of 10 years or more, which could qualify you for more; and opening the application through a link in a text or email instead of typing ssa.gov yourself."
+  },
+  {
+   "type": "outro",
+   "kicker": "START HERE",
+   "domain": "ssa.gov/apply",
+   "cta": "Next: retiring before 65",
+   "vo": "You can start at ssa.gov slash apply. Next: retiring before 65, and how to cover health insurance until Medicare."
+  }
+ ],
+ "facts": [
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "61",
+   "source": "https://www.ssa.gov/benefits/retirement/apply.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Apply for retirement benefits",
+   "url": "https://www.ssa.gov/benefits/retirement/apply.html"
+  },
+  {
+   "name": "SSA · my Social Security",
+   "url": "https://www.ssa.gov/myaccount/"
+  }
+ ],
+ "ticker": [
+  "Apply up to 4 months before you want benefits",
+  "Have your bank details ready",
+  "Choose the month benefits start",
+  "Track your status online"
+ ],
+ "youtube": {
+  "title": "How to Apply for Social Security Retirement Online (Step by Step)",
+  "description": "You can apply for Social Security retirement online in about 15 to 30 minutes. Here's when to apply, what to have ready, each step of the application, and what happens after you submit.\n\nIn this video:\n• When to apply: up to 4 months early\n• What you'll need before you start\n• The application step by step\n• After you submit\n\nOfficial sources:\n• SSA · Apply for retirement benefits: https://www.ssa.gov/benefits/retirement/apply.html\n• SSA · my Social Security: https://www.ssa.gov/myaccount/\n\nWatch next: Retiring Before 65? How to Cover Health Insurance\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "apply for social security online",
+   "how to apply for social security",
+   "social security application",
+   "social security retirement application",
+   "when to apply for social security"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "HOW TO APPLY",
+  "hook": "APPLY ONLINE",
+  "mood": "happy",
+  "big": "4 MONTHS",
+  "line": "before you want benefits to start",
+  "strip": 4,
+  "strip_mark": 4,
+  "note": "Most people finish in under 30 minutes",
+  "template": "BM"
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "schema": 1,
+ "id": "bm-06-7-social-security-mistakes",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "When to claim",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "7 costly mistakes",
+   "pill": "AVOID THESE",
+   "lines": [
+    {
+     "text": "7 mistakes that",
+     "color": "white"
+    },
+    {
+     "text": "shrink your check",
+     "color": "alert",
+     "cue": "shrink"
+    },
+    {
+     "text": "for life",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Number 4 catches people who keep working.",
+    "color": "accent2",
+    "cue": "number 4"
+   },
+   "vo": "Some money mistakes cost you once. These Social Security mistakes cost you every month for the rest of your life. Here are seven of the most common, and exactly how to avoid each one. Number four catches a lot of people who keep working, so stay with me."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · Claiming without the math",
+   "label": "MISTAKE 1",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Claiming at 62 'because everyone does'",
+     "color": "alert",
+     "cue": "everyone"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Compare your estimate at every age",
+     "color": "accent2",
+     "cue": "compare"
+    }
+   ],
+   "vo": "Mistake one: claiming at 62 just because friends did, or because it's the first date you can. Claiming early permanently reduces your check. The fix: look at your estimate at every age from 62 to 70 in your my Social Security account and decide with real numbers."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Forgetting your spouse",
+   "label": "MISTAKE 2",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Higher earner claims early",
+     "color": "alert",
+     "cue": "higher earner"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Plan around the survivor's check",
+     "color": "accent2",
+     "cue": "survivor"
+    }
+   ],
+   "vo": "Mistake two: the higher earner in a marriage claims early without thinking about the survivor. When one spouse dies, the survivor keeps the larger of the two checks. If the higher earner claimed early, that smaller check is what the widow or widower lives on. The fix: plan around the survivor, not just yourself."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · Never checking your record",
+   "label": "MISTAKE 3",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Never checking your earnings record",
+     "color": "alert",
+     "cue": "earnings record"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Review it every year · fix errors early",
+     "color": "accent2",
+     "cue": "every year"
+    }
+   ],
+   "vo": "Mistake three: never checking your earnings record. Your benefit is based on your highest 35 years of earnings. If a year is missing or wrong, your check is too low, forever. The fix: review your earnings history in your account every year, and report errors while you still have your W-2s."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Working while claiming early",
+   "label": "MISTAKE 4",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Claim early, keep a full-time job",
+     "color": "alert",
+     "cue": "full-time"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Know the 2027 limit: $25,560",
+     "color": "accent2",
+     "cue": "limit"
+    }
+   ],
+   "vo": "Mistake four, the one I promised. Claiming early while still working a solid job. If you're under full retirement age, Social Security withholds $1 of benefits for every $2 you earn over the 2027 limit of $25,560. People are shocked when checks stop. The withheld money isn't lost forever, but it can wreck your budget. The fix: know the limit before you claim."
+  },
+  {
+   "type": "cards",
+   "chapter": "5 · Forgetting Medicare",
+   "label": "MISTAKE 5",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Delaying Social Security AND Medicare",
+     "color": "alert",
+     "cue": "delaying"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Medicare still starts at 65",
+     "color": "accent2",
+     "cue": "65"
+    }
+   ],
+   "vo": "Mistake five: delaying Social Security and accidentally delaying Medicare too. If you're not getting Social Security at 65, you're not enrolled in Medicare automatically. Miss your window and penalties can follow you for life. The fix: sign up for Medicare at 65 even if you wait on Social Security."
+  },
+  {
+   "type": "cards",
+   "chapter": "6 · Tax surprises",
+   "label": "MISTAKE 6",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Assuming benefits are tax-free",
+     "color": "alert",
+     "cue": "tax-free"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Check combined income · withhold if needed",
+     "color": "accent2",
+     "cue": "withhold"
+    }
+   ],
+   "vo": "Mistake six: assuming Social Security is tax-free. Up to 85% can be taxable if you have other income like IRA withdrawals. The fix: estimate your combined income, and if needed, have tax withheld from your check with Form W-4V."
+  },
+  {
+   "type": "cards",
+   "chapter": "7 · Not using your free account",
+   "label": "MISTAKE 7",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Guessing instead of checking",
+     "color": "alert",
+     "cue": "guessing"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Open my Social Security today",
+     "color": "accent2",
+     "cue": "open"
+    }
+   ],
+   "vo": "And mistake seven: guessing. Your estimates, your earnings record, your COLA notice and your payment history are all in one free account. It takes a few minutes to set up and it's the single best defense against every mistake on this list."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Quick recap",
+   "title": "QUICK RECAP",
+   "items": [
+    {
+     "text": "Run your numbers at every age",
+     "cue": "run"
+    },
+    {
+     "text": "Protect the survivor",
+     "cue": "protect"
+    },
+    {
+     "text": "Check your record yearly",
+     "cue": "record"
+    },
+    {
+     "text": "Know the earnings limit",
+     "cue": "limit"
+    },
+    {
+     "text": "Sign up for Medicare at 65",
+     "cue": "medicare"
+    }
+   ],
+   "vo": "Quick recap: run your numbers at every age, protect the survivor, check your earnings record every year, know the earnings limit before claiming early, and sign up for Medicare at 65. Do those, and you've avoided the mistakes that cost retirees the most."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "I already made one of these. Now what?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Some can still be fixed.",
+    "color": "accent"
+   },
+   "vo": "If you've already made one of these mistakes, don't panic. Some can still be fixed. An error in your earnings record can be corrected, usually with old W-2s or tax returns. If you claimed within the last 12 months, you can withdraw your application and repay what you received. And if you're past full retirement age, you can suspend your benefit to earn delayed credits until 70.",
+   "chapter": "Already made one?"
+  },
+  {
+   "type": "cards",
+   "chapter": "A bonus mistake",
+   "label": "BONUS MISTAKE",
+   "cards": [
+    {
+     "label": "THE MISTAKE",
+     "value": "Not reporting changes",
+     "color": "alert",
+     "cue": "reporting"
+    },
+    {
+     "label": "EXAMPLES",
+     "value": "Marriage · divorce · moving · new job",
+     "color": "accent",
+     "cue": "marriage"
+    },
+    {
+     "label": "THE FIX",
+     "value": "Report within 10 days",
+     "color": "accent2",
+     "cue": "report"
+    }
+   ],
+   "vo": "And a bonus mistake: not reporting changes. If you get benefits, especially SSI or disability, you must tell Social Security about things like a marriage, a divorce, moving, or starting work. Report changes promptly, generally within 10 days after the end of the month. Late reporting is one of the most common reasons people get an overpayment letter asking for money back."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does claiming early hurt my spouse's benefit?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It can lower the survivor check.",
+    "color": "accent"
+   },
+   "vo": "Does claiming early hurt your spouse? It doesn't lower their spousal benefit, which is based on your full benefit amount. But it can lower what they get as a survivor, because a widow or widower generally gets what you were actually receiving. That's the hidden cost of mistake number two.",
+   "chapter": "Spouse impact"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What's the single most important step?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Open your account and look at your numbers.",
+    "color": "accent"
+   },
+   "vo": "If you only do one thing after this video, open your my Social Security account and look at two pages: your estimated benefits at each age, and your earnings history. Those two pages prevent most of the mistakes on this list.",
+   "chapter": "Do this today"
+  },
+  {
+   "type": "outro",
+   "kicker": "YOUR FREE ACCOUNT",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: the 2027 earnings limit",
+   "vo": "Your free account is at ssa.gov slash myaccount. Next video: working while collecting Social Security, and exactly how the 2027 earnings limit works."
+  }
+ ],
+ "facts": [
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "highest 35 years of indexed earnings"
+  },
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "85",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/taxes.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "withdraw within 12 months"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Benefits reduced at 62",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "name": "SSA · Receiving benefits while working",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html"
+  },
+  {
+   "name": "SSA · my Social Security",
+   "url": "https://www.ssa.gov/myaccount/"
+  },
+  {
+   "name": "SSA · Survivors benefits",
+   "url": "https://www.ssa.gov/benefits/survivors/"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "Check your earnings record every year",
+  "Earnings limit 2027 · $25,560 under full retirement age",
+  "Medicare starts at 65 even if you delay Social Security",
+  "Survivors keep the larger benefit"
+ ],
+ "youtube": {
+  "title": "7 Social Security Mistakes That Shrink Your Check for Life",
+  "description": "Some Social Security mistakes cost you a few dollars. These seven can cost you every month for the rest of your life. Here's what they are and how to avoid each one.\n\nIn this video:\n• Claiming early without running the numbers\n• Ignoring what happens to your spouse\n• Never checking your earnings record\n• Working while claiming early\n• Forgetting Medicare at 65\n• Getting surprised by taxes\n• Not using your free account\n\nOfficial sources:\n• SSA · Benefits reduced at 62: https://www.ssa.gov/benefits/retirement/planner/agereduction.html\n• SSA · Receiving benefits while working: https://www.ssa.gov/benefits/retirement/planner/whileworking.html\n• SSA · my Social Security: https://www.ssa.gov/myaccount/\n• SSA · Survivors benefits: https://www.ssa.gov/benefits/survivors/\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: Can You Work and Collect Social Security? The 2027 Earnings Limit\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security mistakes",
+   "biggest social security mistakes",
+   "social security tips",
+   "how to maximize social security",
+   "social security earnings record",
+   "social security spousal benefits",
+   "retirement mistakes"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SOCIAL SECURITY",
+  "hook": "AVOID THESE",
+  "mood": "worried",
+  "big": "7 MISTAKES",
+  "line": "that shrink your check for life",
+  "strip": 0,
+  "note": "Number 4 catches people who keep working",
+  "template": "BM"
+ }
+}

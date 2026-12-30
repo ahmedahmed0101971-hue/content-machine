@@ -1,0 +1,513 @@
+{
+ "schema": 1,
+ "id": "bm-02-cola-2027-what-it-means",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "2027 changes",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The 2027 raise",
+   "pill": "2027 COLA",
+   "lines": [
+    {
+     "text": "Social Security",
+     "color": "white"
+    },
+    {
+     "text": "goes up 3.6%",
+     "color": "accent",
+     "cue": "3.6"
+    }
+   ],
+   "sub": {
+    "text": "Starting with January 2027 payments.",
+    "color": "accent2",
+    "cue": "January"
+   },
+   "vo": "Social Security checks go up 3.6% in 2027. It's the annual cost-of-living adjustment, and it starts with the payments you get in January 2027. But the raise you see in your bank account may be smaller than you expect. Let's look at what 3.6% really means in dollars, and the one deduction that eats part of it."
+  },
+  {
+   "type": "big_number",
+   "chapter": "The average check",
+   "label": "AVERAGE RETIRED WORKER",
+   "value": 2170,
+   "prefix": "$",
+   "color": "accent",
+   "caption": "per month after the raise",
+   "cards": [
+    {
+     "label": "BEFORE",
+     "value": "$2,095",
+     "color": "muted",
+     "cue": "before"
+    },
+    {
+     "label": "INCREASE",
+     "value": "+$75 a month",
+     "color": "accent2",
+     "cue": "75"
+    }
+   ],
+   "vo": "Start with the average. According to Social Security's 2027 fact sheet, the average retired worker goes from $2,095 a month to $2,170. That's about $75 more every month."
+  },
+  {
+   "type": "cards",
+   "chapter": "Couples, widows and disability",
+   "label": "OTHER AVERAGE CHECKS · 2027",
+   "cards": [
+    {
+     "label": "AGED COUPLE",
+     "value": "$3,238 → $3,355",
+     "color": "accent",
+     "cue": "couple"
+    },
+    {
+     "label": "WIDOW(ER) ALONE",
+     "value": "$1,936 → $2,005",
+     "color": "accent2",
+     "cue": "widow"
+    },
+    {
+     "label": "DISABLED WORKER",
+     "value": "$1,642 → $1,701",
+     "color": "accent",
+     "cue": "disabled"
+    }
+   ],
+   "vo": "For an aged couple where both get benefits, the average goes from $3,238 to $3,355. A widow or widower living alone goes from $1,936 to $2,005. And the average disabled worker goes from $1,642 to $1,701 a month."
+  },
+  {
+   "type": "before_after",
+   "chapter": "SSI in 2027",
+   "label": "SSI · MAXIMUM FEDERAL PAYMENT",
+   "before": "$994",
+   "after": "$1,029",
+   "after_color": "accent2",
+   "badge": "COUPLE · $1,491 → $1,544",
+   "note": "Many states add their own supplement on top.",
+   "before_cue": "SSI",
+   "after_cue": "1,029",
+   "badge_cue": "couples",
+   "note_cue": "states",
+   "vo": "If you get Supplemental Security Income, SSI, the maximum federal payment for one person rises from $994 to $1,029 a month. For a couple, from $1,491 to $1,544. Many states add their own supplement on top. And here's a timing detail: because January 1 is a holiday, the January SSI payment arrived early, on December 31, 2026. That's not a bonus. It's January's money."
+  },
+  {
+   "type": "headline",
+   "chapter": "The Medicare deduction",
+   "pill": "MEDICARE PART B",
+   "lines": [
+    {
+     "text": "Part B goes to",
+     "color": "white"
+    },
+    {
+     "text": "$209.40 a month",
+     "color": "alert",
+     "cue": "209.40"
+    }
+   ],
+   "sub": {
+    "text": "Up $6.50 from $202.90 in 2026.",
+    "color": "accent2",
+    "cue": "6.50"
+   },
+   "tile": {
+    "header": "PART B",
+    "value": "+$6.50",
+    "color": "alert"
+   },
+   "vo": "Now the deduction. If you're on Medicare and your Part B premium comes out of your Social Security check, that premium goes from $202.90 in 2026 to $209.40 in 2027, an increase of $6.50 a month. That comes straight out of your raise."
+  },
+  {
+   "type": "cards",
+   "chapter": "Your net raise",
+   "label": "THE NET RAISE",
+   "cards": [
+    {
+     "label": "AVERAGE RAISE",
+     "value": "+$75.00",
+     "color": "accent",
+     "cue": "75"
+    },
+    {
+     "label": "PART B INCREASE",
+     "value": "−$6.50",
+     "color": "alert",
+     "cue": "6.50"
+    },
+    {
+     "label": "WHAT YOU KEEP",
+     "value": "≈ +$68.50",
+     "color": "accent2",
+     "cue": "keep"
+    }
+   ],
+   "vo": "So for the average retiree on Medicare, a $75 raise minus the $6.50 premium increase leaves about $68.50 more a month. Your number will be different, because the raise is a percentage of your own benefit. If your check is $1,500, 3.6% is $54, and after the $6.50 premium increase you keep about $47.50."
+  },
+  {
+   "type": "checklist",
+   "chapter": "See your exact new amount",
+   "title": "FIND YOUR EXACT NUMBER",
+   "items": [
+    {
+     "text": "Sign in to my Social Security",
+     "cue": "sign in"
+    },
+    {
+     "text": "Open the Message Center",
+     "cue": "message center"
+    },
+    {
+     "text": "Read your 2027 COLA notice",
+     "cue": "notice"
+    },
+    {
+     "text": "Check the Medicare deduction line",
+     "cue": "deduction"
+    }
+   ],
+   "vo": "To see your exact new amount, sign in to your my Social Security account, open the Message Center, and read your 2027 COLA notice. It shows your new gross benefit, your Medicare deduction, and what will actually be deposited. If you don't have an account, it takes about ten minutes to create one, and we have a step-by-step video on that."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What to do now",
+   "title": "3 THINGS TO DO NOW",
+   "items": [
+    {
+     "text": "Update your monthly budget",
+     "cue": "budget"
+    },
+    {
+     "text": "Check your tax withholding",
+     "cue": "withholding"
+    },
+    {
+     "text": "Watch your payment date",
+     "cue": "payment date"
+    }
+   ],
+   "vo": "Three things to do now. Update your budget with your real deposit, not the headline number. Check your tax withholding, because a bigger check can mean a bit more of it is taxable. And know your payment date, which depends on your birthday. That's exactly what the next video covers."
+  },
+  {
+   "type": "cards",
+   "chapter": "Other 2027 changes",
+   "label": "OTHER 2027 CHANGES",
+   "cards": [
+    {
+     "label": "EARNINGS LIMIT",
+     "value": "$25,560 under full age",
+     "color": "accent",
+     "cue": "earnings limit"
+    },
+    {
+     "label": "TAXABLE MAX",
+     "value": "$192,300 of wages",
+     "color": "accent2",
+     "cue": "192,300"
+    },
+    {
+     "label": "ONE WORK CREDIT",
+     "value": "$1,970 of earnings",
+     "color": "accent",
+     "cue": "1,970"
+    }
+   ],
+   "vo": "The raise isn't the only number that changed. If you work while collecting before full retirement age, the earnings limit rises to $25,560. Workers pay Social Security tax on wages up to $192,300, up from $184,500. And it now takes $1,970 of earnings to get one work credit, with a maximum of four credits a year."
+  },
+  {
+   "type": "big_number",
+   "chapter": "The maximum benefit",
+   "label": "MAXIMUM AT FULL RETIREMENT AGE · 2027",
+   "value": 4188,
+   "prefix": "$",
+   "color": "accent2",
+   "caption": "per month",
+   "cards": [
+    {
+     "label": "2026",
+     "value": "$4,152",
+     "color": "muted",
+     "cue": "2026"
+    }
+   ],
+   "vo": "And for someone retiring at full retirement age in 2027 with maximum earnings for many years, the highest possible monthly benefit is $4,188, up from $4,152. Most people get far less, which is why the average of $2,170 is the more useful number."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Why does my raise look smaller?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Medicare, taxes, or other deductions.",
+    "color": "accent"
+   },
+   "vo": "A question we get a lot: why is my raise smaller than 3.6%? Usually it's one of three things. The Medicare Part B premium went up. You have federal tax withheld, so more of the bigger check is withheld too. Or another deduction, like a Medicare drug plan premium, comes out of your check. Your COLA notice lists each one.",
+   "chapter": "Why is mine smaller?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "How is the COLA decided?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Inflation from July to September.",
+    "color": "accent"
+   },
+   "vo": "How is the COLA decided? It's set by a formula, not a vote. Social Security compares the average consumer price index for urban wage earners in July, August and September with the same months a year earlier. That percentage becomes the next year's COLA, announced every October.",
+   "chapter": "How it's calculated"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL 2027 FACT SHEET",
+   "domain": "ssa.gov",
+   "cta": "Next: your 2027 payment dates",
+   "vo": "All the numbers in this video are from Social Security's 2027 fact sheet and the official Medicare notice, linked below. Next up: your exact payment dates for January through March 2027."
+  }
+ ],
+ "facts": [
+  {
+   "value": "3.6%",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,095",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,170",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$75",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "2,170 - 2,095"
+  },
+  {
+   "value": "$3,238",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$3,355",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,642",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,701",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,936",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,005",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$994",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,029",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,491",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,544",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$202.90",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$6.50",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "209.40 - 202.90"
+  },
+  {
+   "value": "$68.50",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "75 - 6.50"
+  },
+  {
+   "value": "$1,500",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$54",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "3.6% of 1,500"
+  },
+  {
+   "value": "$47.50",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "54 - 6.50"
+  },
+  {
+   "value": "2026",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.ssa.gov/pubs/EN-05-10031-2027.pdf",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$192,300",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$184,500",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$1,970",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$4,188",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$4,152",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$75.00",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "derived",
+   "note": "2,170 - 2,095"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "name": "Federal Register · 2027 Part B premium and deductible",
+   "url": "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  },
+  {
+   "name": "SSA · my Social Security",
+   "url": "https://www.ssa.gov/myaccount/"
+  }
+ ],
+ "ticker": [
+  "2027 COLA · 3.6%",
+  "Average retired worker · $2,095 → $2,170",
+  "SSI individual · $1,029 a month",
+  "Part B premium 2027 · $209.40"
+ ],
+ "youtube": {
+  "title": "Social Security COLA 2027: What the 3.6% Raise Means for Your Check",
+  "description": "Social Security benefits rise 3.6% in January 2027. Here's what that means in dollars, when it shows up, how Medicare's new premium changes your net raise, and how to see your exact new amount.\n\nIn this video:\n• The 2027 cost-of-living adjustment and when it starts\n• Average checks before and after the raise\n• How the 2027 Part B premium affects your net increase\n• Where to see your personal COLA notice\n\nOfficial sources:\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n• Federal Register · 2027 Part B premium and deductible: https://public-inspection.federalregister.gov/2026-23601.pdf\n• SSA · my Social Security: https://www.ssa.gov/myaccount/\n\nWatch next: Social Security Payment Schedule 2027: January to March Dates\n\n#SocialSecurity #COLA2027 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security cola 2027",
+   "social security raise 2027",
+   "cola 2027",
+   "social security increase",
+   "ssi 2027",
+   "medicare part b 2027",
+   "social security january 2027",
+   "average social security check 2027"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SOCIAL SECURITY 2027",
+  "hook": "YOUR 2027 RAISE",
+  "mood": "happy",
+  "big": "+3.6%",
+  "line": "about $75 more a month on average",
+  "strip": 0,
+  "note": "Average retired worker · SSA 2027 fact sheet",
+  "template": "BM"
+ }
+}

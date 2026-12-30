@@ -1,5 +1,6 @@
 """CLI:  python -m machine <command>
 
+  desktop             Benefit Math Studio (desktop edition: worker + dashboard, opens the browser)
   web                 run the dashboard
   worker              run the background worker
   import FILE.json    add a package
@@ -14,7 +15,12 @@ import sys
 
 def main(argv: list[str]) -> int:
     cmd = argv[1] if len(argv) > 1 else "help"
-    if cmd == "web":
+    if cmd == "desktop":
+        import os
+        os.environ["MACHINE_DESKTOP"] = "1"          # before config is imported
+        from .desktop import run
+        run(open_browser="--no-browser" not in argv)
+    elif cmd == "web":
         from .web.app import main as web_main
         web_main()
     elif cmd == "worker":
@@ -50,7 +56,7 @@ def selftest() -> int:
     pkg = {"id": "selftest", "channel": "money", "format": "short", "sources": [{"url": "https://www.ssa.gov"}],
            "scenes": [{"type": "headline", "vo": "Self test.", "lines": [{"text": "SELF TEST", "color": "accent"}]}],
            "youtube": {"title": "t"}}
-    r = VideoRenderer(pkg, s["channels"]["money"]["theme"], build_timeline([1.0]))
+    r = VideoRenderer(pkg, next(iter(s["channels"].values()))["theme"], build_timeline([1.0]))
     with tempfile.TemporaryDirectory() as d:
         try:
             r.render(f"{d}/t.mp4")

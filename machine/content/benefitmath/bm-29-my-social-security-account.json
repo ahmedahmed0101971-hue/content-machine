@@ -1,0 +1,279 @@
+{
+ "schema": 1,
+ "id": "bm-29-my-social-security-account",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "How to",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Your numbers in one place",
+   "pill": "MY SOCIAL SECURITY",
+   "lines": [
+    {
+     "text": "Stop guessing.",
+     "color": "white"
+    },
+    {
+     "text": "See your real numbers",
+     "color": "accent",
+     "cue": "real"
+    }
+   ],
+   "sub": {
+    "text": "Free. About 10 minutes.",
+    "color": "accent2",
+    "cue": "free"
+   },
+   "vo": "Every number we talk about on this channel is a general example. Your real numbers are in one free place: your my Social Security account. It takes about 10 minutes to set up. Here's how to create it safely, and five things to check once you're in."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to sign up",
+   "title": "SIGN UP",
+   "items": [
+    {
+     "text": "Go to ssa.gov/myaccount",
+     "cue": "go"
+    },
+    {
+     "text": "Choose Login.gov or ID.me",
+     "cue": "Login.gov"
+    },
+    {
+     "text": "Verify your identity",
+     "cue": "verify"
+    },
+    {
+     "text": "Link it to your Social Security record",
+     "cue": "link"
+    }
+   ],
+   "vo": "To sign up, type ssa.gov slash myaccount yourself into your browser, never through a link in a text or email. Choose Login.gov or ID.me to create your sign-in, verify your identity with a photo ID, and link it to your Social Security record. You must be at least 18 and have a U.S. mailing address."
+  },
+  {
+   "type": "cards",
+   "chapter": "Check 1 · Your estimates",
+   "label": "CHECK 1 · ESTIMATES",
+   "cards": [
+    {
+     "label": "SEE",
+     "value": "Your benefit at every age 62 to 70",
+     "color": "accent",
+     "cue": "every age"
+    },
+    {
+     "label": "USE",
+     "value": "To choose when to claim",
+     "color": "accent2",
+     "cue": "choose"
+    }
+   ],
+   "vo": "Check one: your benefit estimates at every age from 62 to 70. This is the single most useful page for deciding when to claim."
+  },
+  {
+   "type": "cards",
+   "chapter": "Check 2 · Earnings record",
+   "label": "CHECK 2 · EARNINGS RECORD",
+   "cards": [
+    {
+     "label": "LOOK FOR",
+     "value": "Missing or wrong years",
+     "color": "alert",
+     "cue": "missing"
+    },
+    {
+     "label": "FIX",
+     "value": "With W-2s or tax returns",
+     "color": "accent2",
+     "cue": "fix"
+    }
+   ],
+   "vo": "Check two: your earnings record, year by year. Look for missing years or numbers that look wrong. Your benefit is based on these, so an error costs you every month for life."
+  },
+  {
+   "type": "cards",
+   "chapter": "Checks 3 to 5",
+   "label": "CHECKS 3 · 4 · 5",
+   "cards": [
+    {
+     "label": "COLA NOTICE",
+     "value": "Your new yearly amount",
+     "color": "accent",
+     "cue": "COLA"
+    },
+    {
+     "label": "1099 FORM",
+     "value": "For your tax return",
+     "color": "accent2",
+     "cue": "1099"
+    },
+    {
+     "label": "DIRECT DEPOSIT",
+     "value": "Correct bank details",
+     "color": "accent",
+     "cue": "deposit"
+    }
+   ],
+   "vo": "Checks three to five, if you already get benefits: your COLA notice with your new amount each year, your SSA-1099 tax form for filing your return, and your direct deposit details, to make sure they're correct."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Keep it safe",
+   "title": "KEEP IT SAFE",
+   "items": [
+    {
+     "text": "Use a strong, unique password",
+     "cue": "password"
+    },
+    {
+     "text": "Turn on two-step verification",
+     "cue": "two-step"
+    },
+    {
+     "text": "Never share sign-in codes",
+     "cue": "codes"
+    },
+    {
+     "text": "Watch for change alerts",
+     "cue": "alerts"
+    }
+   ],
+   "vo": "Keep it safe: use a strong, unique password, keep two-step verification on, never share a sign-in code with anyone, even someone who claims to be from Social Security, and pay attention to any alert about changes you didn't make."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does creating an account mean I'm applying?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. It just lets you see your information.",
+    "color": "accent"
+   },
+   "vo": "Does creating an account start your benefits or count as applying? No. It just gives you access to your information. You decide separately when to apply.",
+   "chapter": "Am I applying?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Other things you can do",
+   "title": "ALSO IN YOUR ACCOUNT",
+   "items": [
+    {
+     "text": "Request a replacement card",
+     "cue": "card"
+    },
+    {
+     "text": "Change your address",
+     "cue": "address"
+    },
+    {
+     "text": "Get a benefit verification letter",
+     "cue": "letter"
+    },
+    {
+     "text": "Start an application",
+     "cue": "application"
+    }
+   ],
+   "vo": "You can also do a lot without calling: request a replacement Social Security card in many states, change your address, get a benefit verification letter for a landlord or a loan, and start an application."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can scammers open an account in my name?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Opening yours first helps block that.",
+    "color": "accent"
+   },
+   "vo": "Can someone else open an account in your name? Yes, that's a real fraud risk. Creating your own account first, with strong security, makes it much harder for anyone else to do it.",
+   "chapter": "Fraud protection"
+  },
+  {
+   "type": "outro",
+   "kicker": "CREATE YOURS",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: 5 scam red flags",
+   "vo": "Create yours at ssa.gov slash myaccount. Next: Social Security scams, and five red flags to spot right away."
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1099",
+   "source": "https://www.ssa.gov/myaccount/",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · my Social Security",
+   "url": "https://www.ssa.gov/myaccount/"
+  }
+ ],
+ "ticker": [
+  "Sign in with Login.gov or ID.me",
+  "Check your earnings record",
+  "See estimates from 62 to 70",
+  "Turn on extra security"
+ ],
+ "youtube": {
+  "title": "my Social Security Account: Set It Up in 10 Minutes (And What to Check)",
+  "description": "Your my Social Security account shows your benefit estimates, your full earnings record, your COLA notice and more. Here's how to create it safely and the five things to check once you're in.\n\nIn this video:\n• Why everyone should have an account\n• How to sign up with Login.gov or ID.me\n• Five things to check inside\n• How to keep it safe\n\nOfficial sources:\n• SSA · my Social Security: https://www.ssa.gov/myaccount/\n\nWatch next: Social Security Scams: 5 Red Flags to Spot Right Away\n\n#SocialSecurity #HowTo #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "my social security account",
+   "create my social security account",
+   "ssa.gov my account",
+   "login.gov social security",
+   "social security statement",
+   "social security benefit estimate"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "HOW TO",
+  "hook": "SET IT UP TODAY",
+  "mood": "happy",
+  "big": "10 MIN",
+  "line": "to see your real numbers",
+  "strip": 0,
+  "note": "Free at ssa.gov/myaccount",
+  "template": "BM"
+ }
+}

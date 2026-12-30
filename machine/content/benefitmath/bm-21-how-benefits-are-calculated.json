@@ -1,0 +1,347 @@
+{
+ "schema": 1,
+ "id": "bm-21-how-benefits-are-calculated",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Basics",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The formula behind your check",
+   "pill": "THE FORMULA",
+   "lines": [
+    {
+     "text": "Your check comes from",
+     "color": "white"
+    },
+    {
+     "text": "your best 35 years",
+     "color": "accent",
+     "cue": "35"
+    }
+   ],
+   "sub": {
+    "text": "Here's the math in plain English.",
+    "color": "accent2",
+    "cue": "plain"
+   },
+   "vo": "Your Social Security check isn't random. It comes from a formula, and once you understand it, you'll see exactly what helps your benefit and what hurts it. Three steps: your best 35 years, wage indexing, and three percentages. Let's go."
+  },
+  {
+   "type": "cards",
+   "chapter": "Step 1 · Your best 35 years",
+   "label": "STEP 1",
+   "cards": [
+    {
+     "label": "TAKE",
+     "value": "Your 35 highest-earning years",
+     "color": "accent",
+     "cue": "35"
+    },
+    {
+     "label": "ONLY 30 YEARS?",
+     "value": "5 zeros are added",
+     "color": "alert",
+     "cue": "zeros"
+    }
+   ],
+   "vo": "Step one: Social Security takes your 35 highest-earning years. If you only worked 30 years, five years of zero are averaged in. Those zeros pull your benefit down. So every year of work that replaces a zero raises your check."
+  },
+  {
+   "type": "cards",
+   "chapter": "Step 2 · Wage indexing",
+   "label": "STEP 2 · INDEXING",
+   "cards": [
+    {
+     "label": "OLD EARNINGS",
+     "value": "Adjusted to today's wage levels",
+     "color": "accent",
+     "cue": "adjusted"
+    },
+    {
+     "label": "UNTIL",
+     "value": "The year you turn 60",
+     "color": "accent2",
+     "cue": "60"
+    }
+   ],
+   "vo": "Step two: indexing. A $40,000 salary decades ago was worth much more than $40,000 today. So Social Security adjusts your past earnings to reflect how much average wages have grown, up to the year you turn 60. Earnings after 60 count at face value. Then it averages those 35 years and divides by 420 months, 35 times 12, to get your average indexed monthly earnings."
+  },
+  {
+   "type": "cards",
+   "chapter": "Step 3 · 90% · 32% · 15%",
+   "label": "STEP 3 · THE FORMULA",
+   "cards": [
+    {
+     "label": "FIRST SLICE",
+     "value": "90%",
+     "color": "accent2",
+     "cue": "90"
+    },
+    {
+     "label": "SECOND SLICE",
+     "value": "32%",
+     "color": "accent",
+     "cue": "32"
+    },
+    {
+     "label": "ABOVE THAT",
+     "value": "15%",
+     "color": "alert",
+     "cue": "15"
+    }
+   ],
+   "vo": "Step three: the formula. Your average monthly earnings are split into three slices. You get 90% of the first slice, 32% of the second, and 15% of anything above that. The slice boundaries are called bend points and are updated every year. The result is your full benefit at full retirement age."
+  },
+  {
+   "type": "headline",
+   "chapter": "What it means",
+   "pill": "WHY IT MATTERS",
+   "lines": [
+    {
+     "text": "Lower earners get",
+     "color": "white"
+    },
+    {
+     "text": "a higher percentage back",
+     "color": "accent2",
+     "cue": "higher"
+    }
+   ],
+   "sub": {
+    "text": "The formula is built to be progressive.",
+    "color": "accent",
+    "cue": "progressive"
+   },
+   "vo": "This formula is progressive on purpose. Lower earners get back a bigger share of what they earned, because the 90% slice matters most to them. Higher earners get a bigger check, but a smaller share. And wages above the taxable maximum, $192,300 in 2027, aren't counted at all."
+  },
+  {
+   "type": "checklist",
+   "chapter": "3 ways to raise your benefit",
+   "title": "3 WAYS TO RAISE IT",
+   "items": [
+    {
+     "text": "Replace zero or low years with work",
+     "cue": "replace"
+    },
+    {
+     "text": "Fix errors in your earnings record",
+     "cue": "errors"
+    },
+    {
+     "text": "Delay claiming, up to 70",
+     "cue": "delay"
+    }
+   ],
+   "vo": "Three ways to raise your number. One: replace zero or low years. Even a few more years of work late in your career can knock out a zero. Two: fix any errors in your earnings record. Three: delay claiming, because every year past full retirement age adds 8%, up to 70."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does working after 62 still raise my benefit?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, if it beats one of your 35 years.",
+    "color": "accent"
+   },
+   "vo": "Does working after 62 or even after claiming raise your benefit? Yes, if that year's earnings beat one of your 35 highest years. Social Security recalculates automatically every year.",
+   "chapter": "Working later"
+  },
+  {
+   "type": "cards",
+   "chapter": "Zeros in action",
+   "label": "EXAMPLE · 30 YEARS OF WORK",
+   "cards": [
+    {
+     "label": "30 YEARS AT $50,000",
+     "value": "+ 5 zero years",
+     "color": "alert",
+     "cue": "zero"
+    },
+    {
+     "label": "AVERAGE",
+     "value": "About $42,857, not $50,000",
+     "color": "alert",
+     "cue": "42,857"
+    },
+    {
+     "label": "WORK 5 MORE YEARS",
+     "value": "Zeros replaced",
+     "color": "accent2",
+     "cue": "replaced"
+    }
+   ],
+   "vo": "See the zeros in action. Someone with 30 years of indexed earnings averaging $50,000 has five zero years added. The 35-year average drops to about $42,857 instead of $50,000. Working five more years, even at a lower salary, replaces those zeros and raises the benefit for life."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does the formula use my last salary?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. It uses 35 years, not your final pay.",
+    "color": "accent"
+   },
+   "vo": "Does Social Security use your final salary, like a pension? No. It uses your highest 35 years, so a few low years near the end usually don't hurt, as long as you have 35 good years.",
+   "chapter": "Last salary?"
+  },
+  {
+   "type": "outro",
+   "kicker": "SEE YOUR RECORD",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: working past 65",
+   "vo": "Your full earnings record is in your my Social Security account. Next: working past 65, and the eight-month Medicare rule."
+  }
+ ],
+ "facts": [
+  {
+   "value": "35",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "90%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "32%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15%",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "420",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$192,300",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "30",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$50,000",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$40,000",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$42,857",
+   "source": "https://www.ssa.gov/oact/cola/Benefits.html",
+   "kind": "derived",
+   "note": "50,000 x 30 / 35"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · How benefits are calculated",
+   "url": "https://www.ssa.gov/oact/cola/Benefits.html"
+  },
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  }
+ ],
+ "ticker": [
+  "Highest 35 years of indexed earnings",
+  "Zeros count if you worked fewer years",
+  "Formula · 90% · 32% · 15%",
+  "Wages above $192,300 aren't counted in 2027"
+ ],
+ "youtube": {
+  "title": "How Your Social Security Benefit Is Calculated (The 35-Year Formula)",
+  "description": "Your Social Security check comes from a formula: your highest 35 years, indexed for wages, run through three percentages. Here's how it works in plain English, and three ways to raise your number.\n\nIn this video:\n• Your highest 35 years and why zeros hurt\n• Wage indexing in plain English\n• The 90% · 32% · 15% formula\n• Three ways to raise your benefit\n\nOfficial sources:\n• SSA · How benefits are calculated: https://www.ssa.gov/oact/cola/Benefits.html\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\nWatch next: Working Past 65? The 8-Month Medicare Rule\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "how social security is calculated",
+   "social security formula",
+   "35 years social security",
+   "aime pia",
+   "social security bend points",
+   "increase social security benefit",
+   "social security zeros"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "C",
+  "chip": "THE FORMULA",
+  "hook": "YOUR BEST 35 YEARS",
+  "hl": "35",
+  "mood": "thinking",
+  "bar": 35,
+  "bar_label": "YEARS",
+  "line": "of earnings decide your check",
+  "cta": "SEE THE MATH",
+  "template": "BM"
+ }
+}

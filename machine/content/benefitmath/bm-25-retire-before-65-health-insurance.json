@@ -1,0 +1,282 @@
+{
+ "schema": 1,
+ "id": "bm-25-retire-before-65-health-insurance",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Planning",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The gap before 65",
+   "pill": "EARLY RETIREMENT",
+   "lines": [
+    {
+     "text": "Retire at 62,",
+     "color": "white"
+    },
+    {
+     "text": "Medicare at 65",
+     "color": "accent",
+     "cue": "65"
+    }
+   ],
+   "sub": {
+    "text": "Three years of health insurance to plan.",
+    "color": "alert",
+    "cue": "three"
+   },
+   "vo": "Social Security can start at 62, but Medicare doesn't start until 65. Retire early and you may have years with no job-based health insurance. That gap is one of the biggest costs of early retirement. Here are five common ways people cover it."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · COBRA",
+   "label": "OPTION 1 · COBRA",
+   "cards": [
+    {
+     "label": "WHAT",
+     "value": "Keep your job plan",
+     "color": "accent",
+     "cue": "keep"
+    },
+    {
+     "label": "HOW LONG",
+     "value": "Usually up to 18 months",
+     "color": "accent2",
+     "cue": "18"
+    },
+    {
+     "label": "COST",
+     "value": "Often the full premium",
+     "color": "alert",
+     "cue": "full"
+    }
+   ],
+   "vo": "Option one: COBRA. You keep your employer's plan, same doctors, usually for up to 18 months. The catch is cost: you usually pay the full premium plus a small fee, with no employer help."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Marketplace plans",
+   "label": "OPTION 2 · MARKETPLACE (ACA)",
+   "cards": [
+    {
+     "label": "WHERE",
+     "value": "HealthCare.gov or your state",
+     "color": "accent",
+     "cue": "healthcare"
+    },
+    {
+     "label": "HELP",
+     "value": "Premium tax credits based on income",
+     "color": "accent2",
+     "cue": "credits"
+    },
+    {
+     "label": "WHEN",
+     "value": "Losing job coverage opens a window",
+     "color": "accent",
+     "cue": "window"
+    }
+   ],
+   "vo": "Option two: a Marketplace plan through HealthCare.gov or your state's exchange. Premium tax credits are based on your income, and early retirees often have low taxable income, so help can be significant. Losing job coverage gives you a special enrollment window, usually 60 days."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · A spouse's plan",
+   "label": "OPTION 3 · SPOUSE'S PLAN",
+   "cards": [
+    {
+     "label": "IF",
+     "value": "Your spouse still works",
+     "color": "accent",
+     "cue": "spouse"
+    },
+    {
+     "label": "WHEN",
+     "value": "Join after losing your coverage",
+     "color": "accent2",
+     "cue": "join"
+    }
+   ],
+   "vo": "Option three: join a working spouse's employer plan. Losing your own coverage is a qualifying event that lets you enroll outside the usual open enrollment."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Retiree coverage",
+   "label": "OPTION 4 · RETIREE PLAN",
+   "cards": [
+    {
+     "label": "SOME EMPLOYERS",
+     "value": "Offer coverage until 65",
+     "color": "accent",
+     "cue": "until 65"
+    },
+    {
+     "label": "ASK",
+     "value": "Before you give notice",
+     "color": "alert",
+     "cue": "ask"
+    }
+   ],
+   "vo": "Option four: retiree health coverage. Some employers and many public jobs offer it. Ask before you give notice, because eligibility can depend on age and years of service."
+  },
+  {
+   "type": "cards",
+   "chapter": "5 · A part-time job",
+   "label": "OPTION 5 · PART-TIME WORK",
+   "cards": [
+    {
+     "label": "SOME EMPLOYERS",
+     "value": "Insure part-time staff",
+     "color": "accent",
+     "cue": "part-time"
+    },
+    {
+     "label": "BONUS",
+     "value": "Earnings may replace a zero year",
+     "color": "accent2",
+     "cue": "bonus"
+    }
+   ],
+   "vo": "Option five: a part-time job with benefits. Some large employers offer health coverage to part-time workers. Bonus: those earnings may replace a low year in your Social Security record."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Should I claim Social Security early to pay for insurance?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Run the numbers first.",
+    "color": "accent"
+   },
+   "vo": "Should you claim Social Security early to pay for insurance? Run the numbers first. Claiming early permanently cuts your check, and in some cases the extra income can also reduce Marketplace tax credits. Sometimes using savings for a few years is the better trade.",
+   "chapter": "Claim early for it?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Compare the options",
+   "label": "QUICK COMPARISON",
+   "cards": [
+    {
+     "label": "COBRA",
+     "value": "Same plan · often costly",
+     "color": "accent",
+     "cue": "COBRA"
+    },
+    {
+     "label": "MARKETPLACE",
+     "value": "Income-based help",
+     "color": "accent2",
+     "cue": "marketplace"
+    },
+    {
+     "label": "SPOUSE / RETIREE",
+     "value": "Often best if available",
+     "color": "accent",
+     "cue": "spouse"
+    }
+   ],
+   "vo": "Quick comparison. COBRA keeps everything the same but often costs the most. Marketplace plans can be much cheaper with income-based help. A spouse's plan or retiree coverage is often the best deal, if you have access to one."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What happens at 65?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Sign up for Medicare and drop the bridge plan.",
+    "color": "accent"
+   },
+   "vo": "And when you reach 65? Sign up for Medicare during your seven-month window, then end your Marketplace or COBRA plan once Medicare starts, so you don't pay for both.",
+   "chapter": "At 65"
+  },
+  {
+   "type": "outro",
+   "kicker": "COMPARE PLANS",
+   "domain": "healthcare.gov",
+   "cta": "Next: what Medicare doesn't cover",
+   "vo": "You can compare Marketplace plans at healthcare.gov. Next: what Medicare doesn't cover."
+  }
+ ],
+ "facts": [
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "7",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · When to sign up",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare"
+  },
+  {
+   "name": "Medicare.gov · Working past 65",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start"
+  }
+ ],
+ "ticker": [
+  "Medicare starts at 65",
+  "COBRA · usually up to 18 months",
+  "Marketplace · income-based help",
+  "Losing job coverage opens a special enrollment period"
+ ],
+ "youtube": {
+  "title": "Retiring Before 65? 5 Ways to Cover Health Insurance Until Medicare",
+  "description": "Medicare doesn't start until 65, so retiring earlier leaves a health insurance gap. Here are five common ways people cover it, and the pros and cons of each.\n\nIn this video:\n• Why the gap exists\n• COBRA\n• Marketplace (ACA) plans\n• A spouse's plan, retiree plans, and part-time jobs\n\nOfficial sources:\n• Medicare.gov · When to sign up: https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare\n• Medicare.gov · Working past 65: https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start\n\nWatch next: What Medicare Doesn't Cover\n\n#Retirement #Medicare #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "retire before 65 health insurance",
+   "health insurance before medicare",
+   "early retirement health insurance",
+   "cobra vs aca",
+   "marketplace insurance early retirement"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "RETIRE EARLY?",
+  "hook": "MIND THE GAP",
+  "mood": "worried",
+  "big": "BEFORE 65",
+  "line": "5 ways to cover health insurance",
+  "strip": 0,
+  "note": "Medicare starts at 65",
+  "template": "BM"
+ }
+}

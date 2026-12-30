@@ -1,0 +1,366 @@
+{
+ "schema": 1,
+ "id": "bm-19-divorced-spouse-benefits",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Spouses and survivors",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The 10-year rule",
+   "pill": "DIVORCED?",
+   "lines": [
+    {
+     "text": "Married 10 years?",
+     "color": "white"
+    },
+    {
+     "text": "You may qualify",
+     "color": "accent2",
+     "cue": "qualify"
+    }
+   ],
+   "sub": {
+    "text": "Up to 50% of your ex's full benefit.",
+    "color": "accent",
+    "cue": "50"
+   },
+   "vo": "If you're divorced and your marriage lasted at least 10 years, you may be able to collect Social Security on your ex-spouse's record, up to half of their full benefit. It doesn't reduce their check, it doesn't affect their new spouse, and they're not notified. Here's who qualifies and how much."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who qualifies",
+   "title": "YOU MAY QUALIFY IF…",
+   "items": [
+    {
+     "text": "Marriage lasted 10+ years",
+     "cue": "10"
+    },
+    {
+     "text": "You're currently unmarried",
+     "cue": "unmarried"
+    },
+    {
+     "text": "You're at least 62",
+     "cue": "62"
+    },
+    {
+     "text": "Your own benefit is smaller",
+     "cue": "smaller"
+    }
+   ],
+   "vo": "You may qualify if the marriage lasted at least 10 years, you're currently unmarried, you're 62 or older, your ex is entitled to Social Security, and the benefit on their record is more than your own. Ten years means ten full years. Nine years and eleven months doesn't count."
+  },
+  {
+   "type": "headline",
+   "chapter": "Your ex doesn't have to claim",
+   "pill": "GOOD NEWS",
+   "lines": [
+    {
+     "text": "Divorced 2+ years?",
+     "color": "white"
+    },
+    {
+     "text": "Your ex needn't have filed",
+     "color": "accent",
+     "cue": "needn't"
+    }
+   ],
+   "sub": {
+    "text": "They just need to be at least 62.",
+    "color": "accent2",
+    "cue": "62"
+   },
+   "vo": "Here's an important difference from married couples. A married spouse can't collect until the worker files. But if you've been divorced for at least two years, you can collect even if your ex hasn't applied yet, as long as they're at least 62 and qualify."
+  },
+  {
+   "type": "cards",
+   "chapter": "How much",
+   "label": "EXAMPLE · EX'S FULL BENEFIT $2,600",
+   "cards": [
+    {
+     "label": "UP TO 50%",
+     "value": "$1,300 at your full age",
+     "color": "accent2",
+     "cue": "1,300"
+    },
+    {
+     "label": "YOUR OWN",
+     "value": "$900",
+     "color": "accent",
+     "cue": "900"
+    },
+    {
+     "label": "YOU GET",
+     "value": "$900 + $400 top-up",
+     "color": "accent",
+     "cue": "400"
+    }
+   ],
+   "vo": "How much? Up to 50% of your ex's full retirement benefit if you claim at your own full retirement age, less if you claim earlier. If your ex's full benefit is $2,600, that's up to $1,300. If your own benefit is $900, you'd get your $900 plus a $400 top-up. Deemed filing applies to anyone born after January 1, 1954, so you'll be considered for both at once."
+  },
+  {
+   "type": "cards",
+   "chapter": "If your ex dies",
+   "label": "DIVORCED SURVIVOR BENEFITS",
+   "cards": [
+    {
+     "label": "UP TO",
+     "value": "100% of what your ex got",
+     "color": "accent2",
+     "cue": "100"
+    },
+    {
+     "label": "FROM AGE",
+     "value": "60 (50 if disabled)",
+     "color": "accent",
+     "cue": "60"
+    },
+    {
+     "label": "REMARRIED AFTER 60",
+     "value": "Still eligible",
+     "color": "accent2",
+     "cue": "after 60"
+    }
+   ],
+   "vo": "And if your ex dies, you may be able to get survivor benefits as a divorced spouse, up to 100% of what they were getting, starting as early as 60, or 50 if you're disabled. If you remarry after 60, you can still get it. Caring for your ex's child under 16? The 10-year rule doesn't even apply."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Remarriage rules",
+   "title": "REMARRIAGE RULES",
+   "items": [
+    {
+     "text": "You remarry: spousal benefit on your ex usually stops",
+     "cue": "you remarry"
+    },
+    {
+     "text": "Your ex remarries: no effect on you",
+     "cue": "ex remarries"
+    },
+    {
+     "text": "Several ex-spouses can all claim",
+     "cue": "several"
+    }
+   ],
+   "vo": "Remarriage rules. If you remarry, your divorced spouse benefit on your ex's record usually stops. If your ex remarries, it doesn't affect you at all. And if your ex had several marriages that each lasted 10 years, every ex-spouse can collect, without reducing anyone else's check."
+  },
+  {
+   "type": "checklist",
+   "chapter": "How to apply",
+   "title": "WHAT YOU'LL NEED",
+   "items": [
+    {
+     "text": "Your ex's Social Security number, if possible",
+     "cue": "number"
+    },
+    {
+     "text": "Marriage and divorce papers",
+     "cue": "papers"
+    },
+    {
+     "text": "Apply by phone or at an office",
+     "cue": "phone"
+    }
+   ],
+   "vo": "To apply, have your marriage certificate and divorce decree, and your ex's Social Security number if you have it. If you don't, their full name, date of birth and parents' names can help Social Security find the record."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Will my ex find out?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Social Security doesn't notify them.",
+    "color": "accent"
+   },
+   "vo": "Will your ex find out? No. Social Security doesn't notify the ex-spouse, and it doesn't change their benefit or their current spouse's benefit in any way.",
+   "chapter": "Will they know?"
+  },
+  {
+   "type": "cards",
+   "chapter": "Real example",
+   "label": "EXAMPLE · MARIA",
+   "cards": [
+    {
+     "label": "MARRIED",
+     "value": "12 years · divorced 15 years ago",
+     "color": "accent",
+     "cue": "12 years"
+    },
+    {
+     "label": "HER OWN",
+     "value": "$850 at full age",
+     "color": "accent",
+     "cue": "850"
+    },
+    {
+     "label": "ON EX'S RECORD",
+     "value": "Up to $1,250",
+     "color": "accent2",
+     "cue": "1,250"
+    }
+   ],
+   "vo": "An example. Maria was married for 12 years and divorced 15 years ago. She never remarried. Her own benefit at full retirement age is $850. Her ex's full benefit is $2,500, so half of it is $1,250. At her full retirement age she can get $1,250 instead of $850, without her ex ever being told."
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL RULES",
+   "domain": "ssa.gov",
+   "cta": "Next: the IRMAA income cliff",
+   "vo": "The official rules are linked below. Next: IRMAA, the income cliff that can raise your Medicare premium."
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$2,600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,300",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "50% of 2,600"
+  },
+  {
+   "value": "$900",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example own"
+  },
+  {
+   "value": "$400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "1,300 - 900"
+  },
+  {
+   "value": "50",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1954",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "16",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "15",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$850",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,250",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "50% of 2,500"
+  },
+  {
+   "value": "$2,500",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Benefits for spouses",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/applying7.html"
+  },
+  {
+   "name": "SSA · Survivors benefits",
+   "url": "https://www.ssa.gov/benefits/survivors/"
+  }
+ ],
+ "ticker": [
+  "Married at least 10 years",
+  "Currently unmarried",
+  "Both at least 62",
+  "Up to 50% of the ex's full benefit"
+ ],
+ "youtube": {
+  "title": "Divorced? You May Get Social Security From Your Ex (The 10-Year Rule)",
+  "description": "If your marriage lasted at least 10 years, you may get up to 50% of your ex-spouse's Social Security, and they'll never know. Here's who qualifies, how much, and the rules about remarriage.\n\nIn this video:\n• The 10-year rule and other requirements\n• How much a divorced spouse can get\n• Why your ex doesn't need to have claimed\n• Survivor benefits after divorce\n\nOfficial sources:\n• SSA · Benefits for spouses: https://www.ssa.gov/benefits/retirement/planner/applying7.html\n• SSA · Survivors benefits: https://www.ssa.gov/benefits/survivors/\n\nWatch next: IRMAA 2027: The Income Cliff That Raises Your Medicare Premium\n\n#SocialSecurity #Divorce #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "divorced spouse social security",
+   "social security ex spouse benefits",
+   "10 year marriage rule social security",
+   "divorce social security benefits",
+   "can i get my ex husband's social security",
+   "divorced survivor benefits"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "DIVORCED?",
+  "hook": "YOUR EX'S BENEFIT",
+  "mood": "thinking",
+  "big": "10 YEARS",
+  "line": "of marriage can mean up to 50%",
+  "strip": 10,
+  "strip_mark": 10,
+  "note": "Your ex is not notified · their check doesn't change",
+  "template": "BM"
+ }
+}

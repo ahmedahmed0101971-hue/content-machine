@@ -1,0 +1,456 @@
+{
+ "schema": 1,
+ "id": "bm-07-medicare-costs-2027",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Medicare in 2027",
+   "pill": "MEDICARE 2027",
+   "lines": [
+    {
+     "text": "What Medicare",
+     "color": "white"
+    },
+    {
+     "text": "costs in 2027",
+     "color": "accent",
+     "cue": "costs"
+    }
+   ],
+   "sub": {
+    "text": "Premium, deductible, and who pays more.",
+    "color": "accent2",
+    "cue": "premium"
+   },
+   "vo": "What does Medicare actually cost in 2027? The official numbers are out. Let's go through the Part B premium, the deductible, the 20% you pay after that, who pays more because of income, and how people with limited income can get the premium paid for them."
+  },
+  {
+   "type": "big_number",
+   "chapter": "The Part B premium",
+   "label": "STANDARD PART B PREMIUM · 2027",
+   "value": 209.4,
+   "prefix": "$",
+   "decimals": 2,
+   "color": "accent",
+   "caption": "per month",
+   "cards": [
+    {
+     "label": "2026",
+     "value": "$202.90",
+     "color": "muted",
+     "cue": "2026"
+    },
+    {
+     "label": "CHANGE",
+     "value": "+$6.50 a month",
+     "color": "alert",
+     "cue": "6.50"
+    }
+   ],
+   "vo": "The standard Part B premium for 2027 is $209.40 a month, up $6.50 from $202.90 in 2026. If you get Social Security, it's usually taken right out of your check."
+  },
+  {
+   "type": "before_after",
+   "chapter": "The deductible",
+   "label": "PART B DEDUCTIBLE",
+   "before": "$283",
+   "after": "$292",
+   "after_color": "accent2",
+   "badge": "PER YEAR · 2027",
+   "note": "You pay this first before Part B starts sharing costs.",
+   "before_cue": "283",
+   "after_cue": "292",
+   "badge_cue": "per year",
+   "note_cue": "you pay",
+   "vo": "The Part B deductible goes from $283 to $292 for 2027. That's the amount you pay each year for covered doctor and outpatient services before Part B starts sharing the cost."
+  },
+  {
+   "type": "cards",
+   "chapter": "The 20% after that",
+   "label": "EXAMPLE · $1,000 OF COVERED CARE",
+   "cards": [
+    {
+     "label": "YOU PAY FIRST",
+     "value": "$292 deductible",
+     "color": "accent",
+     "cue": "292"
+    },
+    {
+     "label": "THEN 20% OF $708",
+     "value": "$141.60",
+     "color": "alert",
+     "cue": "20%"
+    },
+    {
+     "label": "YOUR TOTAL",
+     "value": "$433.60",
+     "color": "accent2",
+     "cue": "total"
+    }
+   ],
+   "vo": "After the deductible, you generally pay 20% of the Medicare-approved amount, with no yearly cap in Original Medicare. Example: $1,000 of covered care early in the year. You pay the first $292. Of the remaining $708, you pay 20%, which is $141.60. Your total: $433.60. That 20% with no cap is exactly why people buy Medigap or choose Medicare Advantage."
+  },
+  {
+   "type": "cards",
+   "chapter": "Who pays more (IRMAA)",
+   "label": "INCOME-RELATED PREMIUM · 2027",
+   "cards": [
+    {
+     "label": "SINGLE",
+     "value": "Above $112,000 → from $293.10",
+     "color": "alert",
+     "cue": "112,000"
+    },
+    {
+     "label": "MARRIED, JOINT",
+     "value": "Above $224,000 → from $293.10",
+     "color": "alert",
+     "cue": "224,000"
+    },
+    {
+     "label": "TOP BRACKET",
+     "value": "Up to $711.80 a month",
+     "color": "accent2",
+     "cue": "711"
+    }
+   ],
+   "vo": "Higher incomes pay more. It's called IRMAA. For 2027, if your income was above $112,000 single, or $224,000 married filing jointly, your Part B premium starts at $293.10 a month instead of $209.40, and it climbs with income up to $711.80 at the top, for incomes of $500,000 single or $750,000 joint. It's based on your tax return from two years earlier, so 2027 premiums use 2025 income."
+  },
+  {
+   "type": "headline",
+   "chapter": "Income dropped? Appeal it",
+   "pill": "LIFE CHANGE?",
+   "lines": [
+    {
+     "text": "Retired, widowed",
+     "color": "white"
+    },
+    {
+     "text": "or divorced?",
+     "color": "accent",
+     "cue": "retired"
+    }
+   ],
+   "sub": {
+    "text": "You can ask to use your newer, lower income.",
+    "color": "accent2",
+    "cue": "newer"
+   },
+   "vo": "If your income dropped because you retired, were widowed, or divorced, you don't have to accept a premium based on your old salary. You can ask Social Security to use your newer, lower income by reporting a life-changing event. Many people who just retired qualify and never ask."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Help paying the premium",
+   "title": "LIMITED INCOME? GET HELP",
+   "items": [
+    {
+     "text": "Medicare Savings Programs can pay Part B",
+     "cue": "savings programs"
+    },
+    {
+     "text": "Apply through your state Medicaid office",
+     "cue": "state"
+    },
+    {
+     "text": "Extra Help lowers drug costs",
+     "cue": "extra help"
+    }
+   ],
+   "vo": "On a limited income? Medicare Savings Programs, run by each state, can pay your Part B premium and sometimes your deductibles and coinsurance too. You apply through your state's Medicaid office. And Extra Help can lower your prescription drug costs. Many people who qualify never apply."
+  },
+  {
+   "type": "cards",
+   "chapter": "All the IRMAA brackets",
+   "label": "2027 PART B BY INCOME · SINGLE",
+   "cards": [
+    {
+     "label": "UP TO $112,000",
+     "value": "$209.40",
+     "color": "accent",
+     "cue": "standard"
+    },
+    {
+     "label": "$112,000 – $141,000",
+     "value": "$293.10",
+     "color": "accent2",
+     "cue": "141,000"
+    },
+    {
+     "label": "$141,000 – $177,000",
+     "value": "$418.80",
+     "color": "alert",
+     "cue": "177,000"
+    },
+    {
+     "label": "$177,000 – $212,000",
+     "value": "$544.40",
+     "color": "alert",
+     "cue": "212,000"
+    }
+   ],
+   "vo": "Here are the brackets for single filers in 2027. Up to $112,000, you pay the standard $209.40. From $112,000 to $141,000, $293.10. From $141,000 to $177,000, $418.80. From $177,000 to $212,000, $544.40. Above that it keeps climbing. For married couples filing jointly, each income line is doubled."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can one big IRA withdrawal raise my premium?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes, two years later.",
+    "color": "accent"
+   },
+   "vo": "Can one big IRA withdrawal or a home sale push you into a higher bracket? Yes, and it shows up two years later, because Medicare looks back at your tax return from two years earlier. If you're planning a large withdrawal or sale, it's worth checking the brackets first. Sometimes splitting it across two tax years keeps you under the line.",
+   "chapter": "One big withdrawal"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I pay Part A?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Usually not, if you worked 10 years.",
+    "color": "accent"
+   },
+   "vo": "Do you pay a premium for Part A? Usually not. If you or your spouse worked and paid Medicare taxes for about 10 years, Part A hospital coverage is premium-free. Part A does have its own deductible when you're admitted to a hospital, which is another gap that Medigap or an Advantage plan helps cover.",
+   "chapter": "Part A cost"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What about drug costs?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Part D has a yearly out-of-pocket cap.",
+    "color": "accent"
+   },
+   "vo": "And prescription drugs? Part D plans set their own premiums, but there's now a yearly cap on what you pay out of pocket for covered drugs, which has been a big relief for people with expensive prescriptions. Compare plans every fall, because drug lists and prices change each year.",
+   "chapter": "Drug costs"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL 2027 AMOUNTS",
+   "domain": "medicare.gov",
+   "cta": "Next: Advantage vs Medigap",
+   "vo": "The official 2027 amounts are linked below. Next: Medicare Advantage versus Medigap, and how to tell which one fits you."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$209.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$292",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$202.90",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$6.50",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "209.40 - 202.90"
+  },
+  {
+   "value": "$283",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "2026 deductible"
+  },
+  {
+   "value": "$112,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$224,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$293.10",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$711.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$500,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$750,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2025",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "derived",
+   "note": "2-year income lookback"
+  },
+  {
+   "value": "$1,000",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "example bill"
+  },
+  {
+   "value": "$708",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "1,000 - 292"
+  },
+  {
+   "value": "$141.60",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "20% of 708"
+  },
+  {
+   "value": "$433.60",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": "292 + 141.60"
+  },
+  {
+   "value": "$141,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$177,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$212,000",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$418.80",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$544.40",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2026",
+   "source": "https://public-inspection.federalregister.gov/2026-23601.pdf",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "Federal Register · 2027 Part B premium and deductible",
+   "url": "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  },
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  }
+ ],
+ "ticker": [
+  "Part B premium 2027 · $209.40 a month",
+  "Part B deductible 2027 · $292",
+  "IRMAA starts above $112,000 single",
+  "Joint filers · above $224,000"
+ ],
+ "youtube": {
+  "title": "Medicare Costs 2027: Part B Premium $209.40 and the New Deductible",
+  "description": "Medicare Part B costs $209.40 a month in 2027 and the deductible is $292. Here's what you'll pay, who pays more because of income, and how people with limited income can get help.\n\nIn this video:\n• The 2027 Part B premium and deductible\n• The 20% you pay after the deductible\n• Who pays more: the 2027 income brackets (IRMAA)\n• Programs that can pay your premium\n\nOfficial sources:\n• Federal Register · 2027 Part B premium and deductible: https://public-inspection.federalregister.gov/2026-23601.pdf\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n\nWatch next: Medicare Advantage vs Medigap: Which One Fits You?\n\n#Medicare #Medicare2027 #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "medicare part b premium 2027",
+   "medicare costs 2027",
+   "part b deductible 2027",
+   "irmaa 2027",
+   "medicare premiums 2027",
+   "medicare savings program",
+   "how much does medicare cost"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "MEDICARE 2027",
+  "hook": "WHAT YOU'LL PAY",
+  "mood": "thinking",
+  "left": {
+   "label": "MONTHLY PREMIUM",
+   "value": "$209.40",
+   "sub": "Part B · 2027"
+  },
+  "right": {
+   "label": "DEDUCTIBLE",
+   "value": "$292",
+   "sub": "per year"
+  },
+  "band": "+$6.50 A MONTH VS 2026",
+  "note": "Standard amounts · higher incomes pay more",
+  "template": "BM"
+ }
+}

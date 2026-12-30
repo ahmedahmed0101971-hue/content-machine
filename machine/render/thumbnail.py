@@ -43,7 +43,12 @@ def _fields(pkg: dict) -> tuple[str, str, list[str]]:
 
 
 def render_thumbnail(pkg: dict, theme: dict, out_path: str) -> None:
-    """Template C (bold, high-contrast) is the default since 2026-11; "template": "B" keeps the old white one."""
+    """Template C (bold, high-contrast) is the default since 2026-11; "template": "B" keeps the old white one.
+    "template": "BM" = the Benefit Math themes A/B/C (render/thumb_bm.py)."""
+    if str((pkg.get("thumbnail") or {}).get("template", "")).upper() == "BM":
+        from .thumb_bm import render
+        render(pkg, out_path)
+        return
     if str((pkg.get("thumbnail") or {}).get("template", "C")).upper() != "B":
         return render_bold(pkg, out_path)
     top, value, words = _fields(pkg)

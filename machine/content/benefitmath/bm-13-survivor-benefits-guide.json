@@ -1,0 +1,388 @@
+{
+ "schema": 1,
+ "id": "bm-13-survivor-benefits-guide",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Spouses and survivors",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "The benefit nobody explains",
+   "pill": "SURVIVOR BENEFITS",
+   "lines": [
+    {
+     "text": "When a spouse dies,",
+     "color": "white"
+    },
+    {
+     "text": "the check can continue",
+     "color": "accent2",
+     "cue": "continue"
+    }
+   ],
+   "sub": {
+    "text": "Up to 100% of what they were getting.",
+    "color": "accent",
+    "cue": "100"
+   },
+   "vo": "Losing a spouse is hard enough without money worries. What many people don't know is that Social Security survivor benefits can pay a widow or widower up to 100% of what the deceased spouse was receiving. Here's who qualifies, how much it pays at each age, the remarriage rule, and the first call to make."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Who qualifies",
+   "title": "WHO CAN GET SURVIVOR BENEFITS",
+   "items": [
+    {
+     "text": "Widow or widower, 60 or older",
+     "cue": "60"
+    },
+    {
+     "text": "Disabled widow or widower, 50 or older",
+     "cue": "50"
+    },
+    {
+     "text": "Any age, caring for their child under 16",
+     "cue": "16"
+    },
+    {
+     "text": "Divorced, if married 10+ years",
+     "cue": "divorced"
+    }
+   ],
+   "vo": "Who qualifies? A widow or widower age 60 or older. A disabled widow or widower from age 50. A surviving spouse of any age who is caring for the deceased's child under 16 or disabled. And a divorced spouse, if the marriage lasted at least 10 years. Unmarried children under 18, or up to 19 if still in high school, can also qualify."
+  },
+  {
+   "type": "cards",
+   "chapter": "How much at each age",
+   "label": "SURVIVOR BENEFIT BY AGE",
+   "cards": [
+    {
+     "label": "AT 60",
+     "value": "About 71.5%",
+     "color": "alert",
+     "cue": "60"
+    },
+    {
+     "label": "BETWEEN",
+     "value": "Rises each month",
+     "color": "accent",
+     "cue": "rises"
+    },
+    {
+     "label": "AT SURVIVOR FULL AGE",
+     "value": "100%",
+     "color": "accent2",
+     "cue": "100"
+    }
+   ],
+   "vo": "How much? At your full retirement age for survivors, you can get 100% of what your spouse was getting, or was entitled to. You can start as early as 60, but then it's about 71.5%. In between, it rises a little each month you wait. Unlike your own retirement benefit, waiting past full retirement age adds nothing to a survivor benefit."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example",
+   "label": "EXAMPLE · SPOUSE GOT $2,400",
+   "cards": [
+    {
+     "label": "YOUR OWN",
+     "value": "$1,500",
+     "color": "accent",
+     "cue": "own"
+    },
+    {
+     "label": "SURVIVOR AT FULL AGE",
+     "value": "$2,400",
+     "color": "accent2",
+     "cue": "2,400"
+    },
+    {
+     "label": "SURVIVOR AT 60",
+     "value": "≈ $1,716",
+     "color": "alert",
+     "cue": "1,716"
+    }
+   ],
+   "vo": "Example. Your husband was getting $2,400 a month, and your own benefit is $1,500. You don't get both. You get the larger one. At your full retirement age, that's the $2,400 survivor benefit. If you claim the survivor benefit at 60, it's about $1,716. For reference, the average widow or widower living alone gets about $2,005 a month in 2027."
+  },
+  {
+   "type": "headline",
+   "chapter": "A powerful strategy",
+   "pill": "STRATEGY",
+   "lines": [
+    {
+     "text": "Take one now,",
+     "color": "white"
+    },
+    {
+     "text": "switch to the other later",
+     "color": "accent",
+     "cue": "switch"
+    }
+   ],
+   "sub": {
+    "text": "Survivor and retirement benefits can be claimed separately.",
+    "color": "accent2",
+    "cue": "separately"
+   },
+   "vo": "Here's a strategy most people never hear about. Unlike spousal benefits, survivor and retirement benefits can be claimed separately. You might take a reduced survivor benefit at 60, and let your own retirement benefit grow until 70, then switch if yours is bigger. Or the reverse: take your own reduced benefit at 62 and switch to the full survivor benefit at full retirement age. The right order depends on which one is larger, so ask Social Security to compare both."
+  },
+  {
+   "type": "cards",
+   "chapter": "The remarriage rule",
+   "label": "THE REMARRIAGE RULE",
+   "cards": [
+    {
+     "label": "REMARRY BEFORE 60",
+     "value": "Usually lose survivor benefits",
+     "color": "alert",
+     "cue": "before"
+    },
+    {
+     "label": "REMARRY AT 60 OR LATER",
+     "value": "Keep them",
+     "color": "accent2",
+     "cue": "60 or later"
+    },
+    {
+     "label": "DISABLED",
+     "value": "Age 50 or later",
+     "color": "accent",
+     "cue": "50"
+    }
+   ],
+   "vo": "The remarriage rule matters. If you remarry before 60, you generally can't get survivor benefits on your late spouse's record while that marriage lasts. Remarry at 60 or later, or 50 or later if you're disabled, and your survivor benefits continue."
+  },
+  {
+   "type": "cards",
+   "chapter": "Children and the one-time payment",
+   "label": "OTHER SURVIVOR PAYMENTS",
+   "cards": [
+    {
+     "label": "CHILDREN",
+     "value": "Up to 75% each",
+     "color": "accent",
+     "cue": "children"
+    },
+    {
+     "label": "CARING PARENT",
+     "value": "75% with a child under 16",
+     "color": "accent2",
+     "cue": "caring"
+    },
+    {
+     "label": "ONE-TIME",
+     "value": "$255 lump sum",
+     "color": "accent",
+     "cue": "255"
+    }
+   ],
+   "vo": "Children can get up to 75% of the deceased parent's basic benefit each, subject to a family maximum. A surviving parent caring for a child under 16 can get 75% too, at any age. And there's a one-time death payment of $255 to a surviving spouse or child who qualifies. It hasn't changed in decades, but it's yours, so claim it."
+  },
+  {
+   "type": "checklist",
+   "chapter": "The first call to make",
+   "title": "WHAT TO DO FIRST",
+   "items": [
+    {
+     "text": "The funeral home usually reports the death",
+     "cue": "funeral home"
+    },
+    {
+     "text": "Call Social Security to apply",
+     "cue": "call"
+    },
+    {
+     "text": "Don't spend a payment for the month of death",
+     "cue": "month of death"
+    },
+    {
+     "text": "Bring the death and marriage certificates",
+     "cue": "certificates"
+    }
+   ],
+   "vo": "What to do first. The funeral home usually reports the death to Social Security. You still need to contact Social Security yourself to apply for survivor benefits. You generally can't apply online for these. Important: Social Security doesn't pay for the month of death, so a payment received the following month must usually be returned. Have the death certificate and marriage certificate ready."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does my spouse's early claiming hurt me?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It can. The survivor gets what they were getting.",
+    "color": "accent"
+   },
+   "vo": "Does your spouse's early claiming affect you? It can. If your spouse claimed early, the survivor benefit is usually based on that reduced amount, with a floor of 82.5% of their full benefit. That's why the higher earner waiting longer protects the survivor.",
+   "chapter": "Early claiming impact"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL RULES",
+   "domain": "ssa.gov/survivors",
+   "cta": "Next: SSDI explained",
+   "vo": "The official survivor rules are linked below. Please share this with someone who might need it. Next: SSDI, Social Security disability, explained."
+  }
+ ],
+ "facts": [
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "71.5%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$255",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "75%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "16",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "18",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "19",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$2,005",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,400",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,500",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$1,716",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "71.5% of 2,400"
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "82.5%",
+   "source": "https://www.ssa.gov/benefits/survivors/",
+   "kind": "derived",
+   "note": "widow limit"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Survivors benefits",
+   "url": "https://www.ssa.gov/benefits/survivors/"
+  },
+  {
+   "name": "SSA · Benefits for spouses",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/applying7.html"
+  }
+ ],
+ "ticker": [
+  "Up to 100% at survivor full retirement age",
+  "As early as 60 · about 71.5%",
+  "Disabled survivor · from 50",
+  "Remarry after 60 · benefits continue"
+ ],
+ "youtube": {
+  "title": "Social Security Survivor Benefits: What Widows and Widowers Must Know",
+  "description": "When a spouse dies, the survivor can receive up to 100% of what the deceased was getting. Here's who qualifies, how much it pays at each age, the remarriage rule, and the call to make first.\n\nIn this video:\n• Who qualifies for survivor benefits\n• How much: from 71.5% at 60 to 100% at full age\n• The remarriage rule after 60\n• Benefits for children and the one-time payment\n\nOfficial sources:\n• SSA · Survivors benefits: https://www.ssa.gov/benefits/survivors/\n• SSA · Benefits for spouses: https://www.ssa.gov/benefits/retirement/planner/applying7.html\n\nWatch next: SSDI Explained: Who Qualifies and How Much It Pays\n\n#SocialSecurity #Widow #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security survivor benefits",
+   "widow social security benefits",
+   "survivor benefits explained",
+   "social security when spouse dies",
+   "widower benefits",
+   "remarriage social security survivor"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "C",
+  "chip": "SURVIVOR BENEFITS",
+  "hook": "UP TO 100% FOR YOU",
+  "hl": "100%",
+  "mood": "thinking",
+  "bar": 100,
+  "bar_label": "SURVIVOR",
+  "line": "of what your spouse was getting",
+  "cta": "KNOW YOUR RIGHTS",
+  "template": "BM"
+ }
+}

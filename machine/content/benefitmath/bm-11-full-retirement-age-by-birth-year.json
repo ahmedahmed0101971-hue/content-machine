@@ -1,0 +1,535 @@
+{
+ "schema": 1,
+ "id": "bm-11-full-retirement-age-by-birth-year",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "When to claim",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "It's not 65 anymore",
+   "pill": "RETIREMENT AGE",
+   "lines": [
+    {
+     "text": "Your full retirement age",
+     "color": "white"
+    },
+    {
+     "text": "isn't 65",
+     "color": "alert",
+     "cue": "isn't"
+    }
+   ],
+   "sub": {
+    "text": "For most people today, it's 67.",
+    "color": "accent2",
+    "cue": "67"
+   },
+   "vo": "Ask most people when you can retire with full Social Security, and they'll say 65. That hasn't been true for a long time. For anyone born in 1960 or later, full retirement age is 67. Get this one number wrong and you can lose money every month for life. Let's find yours, see exactly how the early reduction is calculated, and cover three rules that change the moment you reach it."
+  },
+  {
+   "type": "date_list",
+   "chapter": "The chart by birth year",
+   "title": "FULL RETIREMENT AGE",
+   "rows": [
+    {
+     "date": "1943–1954",
+     "weekday": "BORN",
+     "text": "Age 66",
+     "color": "accent",
+     "cue": "1943"
+    },
+    {
+     "date": "1955",
+     "weekday": "BORN",
+     "text": "66 and 2 months",
+     "color": "accent",
+     "cue": "1955"
+    },
+    {
+     "date": "1956–1958",
+     "weekday": "BORN",
+     "text": "66 + 4, 6 or 8 months",
+     "color": "accent",
+     "cue": "1956"
+    },
+    {
+     "date": "1959",
+     "weekday": "BORN",
+     "text": "66 and 10 months",
+     "color": "accent",
+     "cue": "1959"
+    },
+    {
+     "date": "1960+",
+     "weekday": "BORN",
+     "text": "Age 67",
+     "color": "accent2",
+     "cue": "1960"
+    }
+   ],
+   "vo": "Here's the chart. Born from 1943 through 1954: full retirement age is 66. Born in 1955: 66 and 2 months. 1956: 66 and 4 months. 1957: 66 and 6 months. 1958: 66 and 8 months. 1959: 66 and 10 months. And born in 1960 or later: 67. This schedule was set by Congress in 1983 and phased in slowly. Anyone turning 62 in 2027 was born in 1965, so their full retirement age is 67."
+  },
+  {
+   "type": "headline",
+   "chapter": "January 1st birthdays",
+   "pill": "BORN ON JAN 1?",
+   "lines": [
+    {
+     "text": "Social Security uses",
+     "color": "white"
+    },
+    {
+     "text": "the previous year",
+     "color": "accent",
+     "cue": "previous"
+    }
+   ],
+   "sub": {
+    "text": "Born January 1, 1960? You count as 1959.",
+    "color": "accent2",
+    "cue": "count"
+   },
+   "vo": "A small quirk: Social Security treats you as reaching an age the day before your birthday. So if you were born on January 1st, you're treated as born the previous year. Born January 1, 1960? Use the 1959 row."
+  },
+  {
+   "type": "big_number",
+   "chapter": "What early claiming costs",
+   "label": "CLAIM AT 62 · FULL AGE 67",
+   "value": 30,
+   "suffix": "%",
+   "color": "alert",
+   "caption": "smaller check, permanently",
+   "cards": [
+    {
+     "label": "FIRST 36 MONTHS",
+     "value": "5/9 of 1% per month",
+     "color": "alert",
+     "cue": "first 36"
+    },
+    {
+     "label": "EXTRA MONTHS",
+     "value": "5/12 of 1% per month",
+     "color": "accent",
+     "cue": "extra"
+    }
+   ],
+   "vo": "How is the early reduction calculated? For each of the first 36 months you claim before full retirement age, your benefit drops by five-ninths of 1%. Beyond 36 months, by five-twelfths of 1% per month. At 62 with a full age of 67, you're 60 months early. The first 36 months cost 20%, the other 24 months cost 10%. Total: 30%, for life."
+  },
+  {
+   "type": "cards",
+   "chapter": "Rule 1 · The earnings limit ends",
+   "label": "AT FULL RETIREMENT AGE · RULE 1",
+   "cards": [
+    {
+     "label": "BEFORE",
+     "value": "2027 limit $25,560",
+     "color": "alert",
+     "cue": "before"
+    },
+    {
+     "label": "AFTER",
+     "value": "No earnings limit",
+     "color": "accent2",
+     "cue": "after"
+    }
+   ],
+   "vo": "Three rules change at your full retirement age. Rule one: the earnings limit disappears. Before it, working can cause some benefits to be withheld, with a 2027 limit of $25,560. From your full retirement age on, you can earn any amount with no withholding."
+  },
+  {
+   "type": "cards",
+   "chapter": "Rule 2 · Delayed credits start",
+   "label": "AT FULL RETIREMENT AGE · RULE 2",
+   "cards": [
+    {
+     "label": "FROM FULL AGE",
+     "value": "+8% a year you wait",
+     "color": "accent2",
+     "cue": "8%"
+    },
+    {
+     "label": "UNTIL",
+     "value": "Age 70",
+     "color": "accent",
+     "cue": "70"
+    }
+   ],
+   "vo": "Rule two: delayed retirement credits begin. Every year you wait past full retirement age, up to 70, adds 8% to your benefit. Before full retirement age, waiting only avoids a reduction. After it, waiting actually grows your check."
+  },
+  {
+   "type": "cards",
+   "chapter": "Rule 3 · Spousal and survivor amounts",
+   "label": "AT FULL RETIREMENT AGE · RULE 3",
+   "cards": [
+    {
+     "label": "SPOUSAL",
+     "value": "Full 50% only at your full age",
+     "color": "accent",
+     "cue": "spousal"
+    },
+    {
+     "label": "SURVIVOR",
+     "value": "Full 100% at survivor full age",
+     "color": "accent2",
+     "cue": "survivor"
+    }
+   ],
+   "vo": "Rule three: spousal and survivor benefits reach their full amount. A spousal benefit is only the full 50% if you claim at your own full retirement age. A survivor benefit is only the full 100% at your full retirement age for survivors, which can be slightly different from the retirement one."
+  },
+  {
+   "type": "headline",
+   "chapter": "65 still matters",
+   "pill": "DON'T FORGET",
+   "lines": [
+    {
+     "text": "Medicare still",
+     "color": "white"
+    },
+    {
+     "text": "starts at 65",
+     "color": "accent",
+     "cue": "65"
+    }
+   ],
+   "sub": {
+    "text": "Full retirement age moved. Medicare didn't.",
+    "color": "alert",
+    "cue": "didn't"
+   },
+   "vo": "And here's the trap. Full retirement age moved to 67, but Medicare eligibility did not. It still starts at 65. If you're waiting until 67 to claim Social Security, you must sign up for Medicare yourself at 65, or risk lifetime penalties."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I retire at 65 and still get full benefits?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. At 65 you'd get about 86.7% if your full age is 67.",
+    "color": "accent"
+   },
+   "vo": "A question people ask a lot: can I retire at 65 with full benefits? Not if your full retirement age is 67. Claiming at 65 means you're 24 months early, which gives you about 86.7% of your full benefit. That's still a 13.3% permanent cut.",
+   "chapter": "Retiring at 65?"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Your next step",
+   "title": "YOUR NEXT STEP",
+   "items": [
+    {
+     "text": "Find your row on the chart",
+     "cue": "row"
+    },
+    {
+     "text": "Mark your full retirement age date",
+     "cue": "mark"
+    },
+    {
+     "text": "Check estimates at ssa.gov/myaccount",
+     "cue": "estimates"
+    }
+   ],
+   "vo": "Your next step: find your row, put your full retirement age date on the calendar, and look at your personal estimates at each age in your my Social Security account."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does full retirement age change for survivors?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Slightly. Survivors use their own chart.",
+    "color": "accent"
+   },
+   "vo": "Is the full retirement age the same for survivor benefits? Not exactly. Survivors have their own schedule, which runs about two years behind the retirement one. For many widows and widowers today, survivor full retirement age is a few months short of 67. Social Security can tell you your exact date.",
+   "chapter": "Survivor age"
+  },
+  {
+   "type": "cards",
+   "chapter": "Three birth-year examples",
+   "label": "EXAMPLES",
+   "cards": [
+    {
+     "label": "BORN 1958",
+     "value": "Full age 66 and 8 months",
+     "color": "accent",
+     "cue": "1958"
+    },
+    {
+     "label": "BORN 1959",
+     "value": "Full age 66 and 10 months",
+     "color": "accent",
+     "cue": "1959"
+    },
+    {
+     "label": "BORN 1965",
+     "value": "Full age 67",
+     "color": "accent2",
+     "cue": "1965"
+    }
+   ],
+   "vo": "Three quick examples. Born in 1958: full retirement age is 66 and 8 months. Born in 1959: 66 and 10 months, so someone born in May 1959 reaches it in March 2026. Born in 1965: simply 67, in 2032."
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL CHART",
+   "domain": "ssa.gov",
+   "cta": "Next: the Part B penalty",
+   "vo": "The official chart is linked below. Next: the Medicare Part B penalty, and how it quietly adds up."
+  }
+ ],
+ "facts": [
+  {
+   "value": "65",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1960",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1943",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1954",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1955",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1959",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "66",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1956",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1957",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1958",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "10",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "30%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "36",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1965",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": "turning 62 in 2027"
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1983",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "36 months x 5/9 of 1%"
+  },
+  {
+   "value": "60",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "months early at 62 with FRA 67"
+  },
+  {
+   "value": "24",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "60 - 36"
+  },
+  {
+   "value": "10%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "24 x 5/12 of 1%"
+  },
+  {
+   "value": "100%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "12",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "13.3%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "100 - 86.7"
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1954",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "1958",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "86.7%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": "24 months x 5/9%"
+  },
+  {
+   "value": "2026",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "2032",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Full retirement age by birth year",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html"
+  },
+  {
+   "name": "SSA · Benefits reduced at 62",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "name": "SSA · Receiving benefits while working",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html"
+  }
+ ],
+ "ticker": [
+  "Born 1943–1954 · 66",
+  "Born 1955–1959 · 66 + 2 to 10 months",
+  "Born 1960 or later · 67",
+  "Medicare still starts at 65"
+ ],
+ "youtube": {
+  "title": "Your Full Retirement Age by Birth Year (And Why It Matters So Much)",
+  "description": "Your full retirement age isn't 65 anymore. Find yours by birth year, see exactly how much claiming early costs month by month, and learn the three things your full retirement age controls.\n\nIn this video:\n• The full retirement age chart by birth year\n• How the early-claiming reduction is calculated\n• Three rules that change at your full retirement age\n• Why 65 is still a key age for Medicare\n\nOfficial sources:\n• SSA · Full retirement age by birth year: https://www.ssa.gov/benefits/retirement/planner/ageincrease.html\n• SSA · Benefits reduced at 62: https://www.ssa.gov/benefits/retirement/planner/agereduction.html\n• SSA · Receiving benefits while working: https://www.ssa.gov/benefits/retirement/planner/whileworking.html\n\nWatch next: Medicare Part B Late Penalty: The 10% That Never Goes Away\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "full retirement age",
+   "full retirement age chart",
+   "what is my full retirement age",
+   "social security retirement age",
+   "retirement age by birth year",
+   "social security age 67",
+   "claiming social security early reduction"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "B",
+  "chip": "SOCIAL SECURITY",
+  "hook": "IT'S NOT 65",
+  "mood": "thinking",
+  "big": "AGE 67",
+  "line": "full retirement age if born 1960 or later",
+  "strip": 0,
+  "note": "Find yours by birth year",
+  "template": "BM"
+ }
+}

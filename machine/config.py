@@ -14,7 +14,13 @@ from pathlib import Path
 
 APP_DIR = Path(__file__).resolve().parent
 ROOT_DIR = APP_DIR.parent
-DATA_DIR = Path(os.environ.get("MACHINE_DATA", ROOT_DIR / "data")).resolve()
+# Desktop edition (Benefit Math Studio): everything lives in the user's home folder, no server, no Drive.
+DESKTOP = os.environ.get("MACHINE_DESKTOP") == "1"
+HOME_DIR = Path(os.environ.get("BM_HOME", Path.home() / "BenefitMath")).resolve()
+DATA_DIR = Path(os.environ.get("MACHINE_DATA", (HOME_DIR / "data") if DESKTOP else (ROOT_DIR / "data"))).resolve()
+INBOX_DIR = HOME_DIR / "videos-to-make"     # desktop: drop a package .json here and it is picked up
+FACES_DIR = HOME_DIR / "faces"              # desktop: optional photos for thumbnails (faces/<mood>/*.jpg)
+CONTENT_DIR = Path(__file__).resolve().parent / "content"
 FONTS_DIR = ROOT_DIR / "assets" / "fonts"
 DEFAULTS_DIR = APP_DIR / "defaults"
 
@@ -32,7 +38,10 @@ DEFAULT_SLOTS = {"short1": "07:00", "longA": "09:00", "longB": "12:00", "longC":
 
 
 def ensure_dirs() -> None:
-    for d in (DATA_DIR, TOKENS_DIR, WORK_DIR):
+    dirs = [DATA_DIR, TOKENS_DIR, WORK_DIR]
+    if DESKTOP:
+        dirs += [INBOX_DIR, FACES_DIR] + [FACES_DIR / m for m in ("thinking", "worried", "happy")]
+    for d in dirs:
         d.mkdir(parents=True, exist_ok=True)
     try:
         os.chmod(TOKENS_DIR, 0o700)
@@ -41,7 +50,7 @@ def ensure_dirs() -> None:
 
 
 def _default_channels() -> dict:
-    with open(DEFAULTS_DIR / "channels.json", encoding="utf-8") as f:
+    with open(DEFAULTS_DIR / ("channels_desktop.json" if DESKTOP else "channels.json"), encoding="utf-8") as f:
         return json.load(f)
 
 

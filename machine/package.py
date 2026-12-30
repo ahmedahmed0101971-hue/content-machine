@@ -94,7 +94,12 @@ def validate(pkg: dict, settings: dict) -> list[str]:
     if not isinstance(tags, list) or len(",".join(tags)) > 480:
         errs.append("التاجات كتير (أقصى حد حوالي 480 حرف)")
     th = pkg.get("thumbnail") or {}
-    if pkg.get("format") == "long":
+    if pkg.get("format") == "long" and str(th.get("template", "")).upper() == "BM":
+        if not th.get("chip") or not th.get("hook"):
+            errs.append("الصورة المصغرة ناقصة (chip و hook)")
+        elif len(str(th["hook"])) > 22 or len(str(th["chip"])) > 28:
+            errs.append("الصورة المصغرة: hook لحد 22 حرف و chip لحد 28")
+    elif pkg.get("format") == "long":
         if not th.get("tile_value") or not th.get("words"):
             errs.append("الصورة المصغرة ناقصة (tile_value و words)")
         else:

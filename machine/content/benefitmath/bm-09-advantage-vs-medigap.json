@@ -1,0 +1,350 @@
+{
+ "schema": 1,
+ "id": "bm-09-advantage-vs-medigap",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Medicare",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Two paths",
+   "pill": "MEDICARE",
+   "lines": [
+    {
+     "text": "Advantage",
+     "color": "white"
+    },
+    {
+     "text": "or Medigap?",
+     "color": "accent",
+     "cue": "medigap"
+    }
+   ],
+   "sub": {
+    "text": "Doctors, costs, and switching later.",
+    "color": "accent2",
+    "cue": "doctors"
+   },
+   "vo": "When you join Medicare, you choose between two paths. Medicare Advantage, or Original Medicare with a Medigap supplement. It decides which doctors you can see, how your bills look, and, in a way most people learn too late, whether you can switch later. Let's put them side by side."
+  },
+  {
+   "type": "cards",
+   "chapter": "Medicare Advantage",
+   "label": "MEDICARE ADVANTAGE (PART C)",
+   "cards": [
+    {
+     "label": "HOW",
+     "value": "A private plan replaces Parts A and B",
+     "color": "accent",
+     "cue": "private plan"
+    },
+    {
+     "label": "DOCTORS",
+     "value": "Usually a network",
+     "color": "alert",
+     "cue": "network"
+    },
+    {
+     "label": "COSTS",
+     "value": "Lower premiums · copays · yearly cap",
+     "color": "accent2",
+     "cue": "premium"
+    }
+   ],
+   "vo": "Medicare Advantage is a private plan approved by Medicare that bundles your hospital and medical coverage, and usually drug coverage too. Premiums are often low, sometimes zero beyond your Part B premium. You pay copays as you use care, and every plan has a yearly out-of-pocket limit. The trade-off: you usually have to use the plan's network, and some services need prior approval."
+  },
+  {
+   "type": "cards",
+   "chapter": "Medigap",
+   "label": "ORIGINAL MEDICARE + MEDIGAP",
+   "cards": [
+    {
+     "label": "HOW",
+     "value": "Medigap fills Medicare's gaps",
+     "color": "accent",
+     "cue": "fills"
+    },
+    {
+     "label": "DOCTORS",
+     "value": "Any doctor that takes Medicare",
+     "color": "accent2",
+     "cue": "any doctor"
+    },
+    {
+     "label": "COSTS",
+     "value": "Higher premium · few surprise bills",
+     "color": "alert",
+     "cue": "higher premium"
+    }
+   ],
+   "vo": "Original Medicare with Medigap works differently. Medicare pays first, and your Medigap policy pays much of what's left, like that 20% coinsurance. You can see any doctor or hospital in the country that accepts Medicare, no network. You pay a higher monthly premium, plus a separate Part D drug plan, but your bills are predictable."
+  },
+  {
+   "type": "headline",
+   "chapter": "The window most people miss",
+   "pill": "MEDIGAP WINDOW",
+   "lines": [
+    {
+     "text": "6 months",
+     "color": "white"
+    },
+    {
+     "text": "with a guaranteed yes",
+     "color": "accent2",
+     "cue": "guaranteed"
+    }
+   ],
+   "sub": {
+    "text": "Starts the month you're 65+ and have Part B.",
+    "color": "accent",
+    "cue": "starts"
+   },
+   "vo": "Now the part that matters most. Your Medigap open enrollment period is six months long. It starts the month you're 65 or older and enrolled in Part B. During those six months, an insurer must sell you any Medigap policy it offers, at the best price, regardless of your health. After it ends, in most states insurers can ask health questions and turn you down."
+  },
+  {
+   "type": "before_after",
+   "chapter": "Why switching later is hard",
+   "label": "STARTING WITH ADVANTAGE?",
+   "before": "ADVANTAGE AT 65",
+   "after": "MEDIGAP AT 72?",
+   "after_color": "alert",
+   "badge": "MAY REQUIRE HEALTH QUESTIONS",
+   "note": "Moving back later isn't always possible.",
+   "before_cue": "start with",
+   "after_cue": "later",
+   "badge_cue": "health",
+   "note_cue": "moving back",
+   "vo": "So imagine you start with Medicare Advantage at 65 and, years later, develop a health condition and want a Medigap plan for the freedom to see any specialist. In most states you may have to answer health questions, and you can be denied. That's why this first choice deserves real thought."
+  },
+  {
+   "type": "checklist",
+   "chapter": "Which fits you",
+   "title": "ADVANTAGE MAY FIT IF…",
+   "items": [
+    {
+     "text": "Your doctors are in the plan's network",
+     "cue": "network"
+    },
+    {
+     "text": "You want low monthly premiums",
+     "cue": "low"
+    },
+    {
+     "text": "You like extras like dental or vision",
+     "cue": "extras"
+    }
+   ],
+   "vo": "Advantage may fit if your doctors are in the plan's network, you want low monthly premiums, and you value extras some plans include, like dental, vision or hearing benefits."
+  },
+  {
+   "type": "checklist",
+   "title": "MEDIGAP MAY FIT IF…",
+   "items": [
+    {
+     "text": "You want any doctor, anywhere in the U.S.",
+     "cue": "anywhere"
+    },
+    {
+     "text": "You travel or live in two states",
+     "cue": "travel"
+    },
+    {
+     "text": "You'd rather pay more monthly for fewer bills",
+     "cue": "fewer bills"
+    }
+   ],
+   "vo": "Medigap may fit if you want to see any doctor anywhere in the country, if you travel or split the year between two states, or if you'd rather pay a higher premium in exchange for fewer bills and no networks. Plans G and N are common choices. Plan F isn't available to people new to Medicare since 2020."
+  },
+  {
+   "type": "headline",
+   "chapter": "January to March",
+   "pill": "RIGHT NOW",
+   "lines": [
+    {
+     "text": "Already on Advantage?",
+     "color": "white"
+    },
+    {
+     "text": "Jan 1 – Mar 31",
+     "color": "accent",
+     "cue": "January"
+    }
+   ],
+   "sub": {
+    "text": "One switch: another Advantage plan, or Original Medicare.",
+    "color": "accent2",
+    "cue": "one switch"
+   },
+   "vo": "And if you're already in a Medicare Advantage plan and unhappy with it, there's a window right now. From January 1 through March 31, you can make one change: switch to a different Advantage plan, or go back to Original Medicare and add a drug plan."
+  },
+  {
+   "type": "cards",
+   "chapter": "Costs side by side",
+   "label": "HOW THE BILLS LOOK",
+   "cards": [
+    {
+     "label": "ADVANTAGE",
+     "value": "Low premium · copays · yearly cap",
+     "color": "accent",
+     "cue": "advantage"
+    },
+    {
+     "label": "MEDIGAP",
+     "value": "Higher premium · small or no bills",
+     "color": "accent2",
+     "cue": "medigap"
+    },
+    {
+     "label": "BOTH",
+     "value": "You still pay the Part B premium",
+     "color": "alert",
+     "cue": "both"
+    }
+   ],
+   "vo": "Here's how the bills feel. With Advantage, you pay a low premium and then copays when you use care, up to the plan's yearly out-of-pocket limit. With Medigap, you pay a higher premium every month and then small or no bills when you see a doctor. With both, you still pay your Part B premium. A healthy person who rarely sees a doctor often pays less with Advantage. Someone with frequent care often pays less with Medigap."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Can I have both?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "No. Medigap doesn't work with Advantage.",
+    "color": "accent"
+   },
+   "vo": "Can you have both? No. Medigap policies only work with Original Medicare. If you join a Medicare Advantage plan, a Medigap policy won't pay anything, so don't pay for both.",
+   "chapter": "Can I have both?"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What about the 20% under Original Medicare?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "That's the main gap Medigap fills.",
+    "color": "accent"
+   },
+   "vo": "Remember the 20% coinsurance under Original Medicare? There's no yearly cap on it. A serious illness can mean thousands of dollars in bills. Filling that gap is the main reason people buy Medigap.",
+   "chapter": "The 20% gap"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Who can help me choose for free?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Your state's SHIP counselors.",
+    "color": "accent"
+   },
+   "vo": "Who can help you choose without a sales pitch? Every state has a State Health Insurance Assistance Program, called SHIP, with free, unbiased counselors. They don't sell plans, and they can compare options for your doctors and prescriptions.",
+   "chapter": "Free help"
+  },
+  {
+   "type": "outro",
+   "kicker": "COMPARE PLANS AT",
+   "domain": "medicare.gov/plan-compare",
+   "cta": "Next: SSDI explained",
+   "vo": "You can compare every plan in your ZIP code at medicare.gov. Next: Social Security disability, SSDI, explained."
+  }
+ ],
+ "facts": [
+  {
+   "value": "65",
+   "source": "https://www.medicare.gov/health-drug-plans/medigap",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2020",
+   "source": "https://www.medicare.gov/health-drug-plans/medigap",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "31",
+   "source": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "20%",
+   "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "72",
+   "source": "https://www.medicare.gov/health-drug-plans/medigap",
+   "kind": "derived",
+   "note": "example age"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Medicare.gov · Medicare Advantage",
+   "url": "https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options"
+  },
+  {
+   "name": "Medicare.gov · Medigap basics",
+   "url": "https://www.medicare.gov/health-drug-plans/medigap"
+  },
+  {
+   "name": "Medicare.gov · Parts of Medicare",
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare"
+  }
+ ],
+ "ticker": [
+  "Medigap open enrollment · 6 months from Part B at 65+",
+  "Advantage plans have a yearly out-of-pocket limit",
+  "Switch Advantage plans · Jan 1 – Mar 31",
+  "Plan F is closed to people new to Medicare since 2020"
+ ],
+ "youtube": {
+  "title": "Medicare Advantage vs Medigap: Which One Fits You? (Plain English)",
+  "description": "Medicare Advantage or Original Medicare with a Medigap plan? The choice affects which doctors you see, what you pay, and whether you can switch later. Here's a clear side-by-side.\n\nIn this video:\n• How each option works\n• Networks, costs and coverage side by side\n• The one-time Medigap window most people miss\n• What you can still change between January and March\n\nOfficial sources:\n• Medicare.gov · Medicare Advantage: https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options\n• Medicare.gov · Medigap basics: https://www.medicare.gov/health-drug-plans/medigap\n• Medicare.gov · Parts of Medicare: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare\n\nWatch next: SSDI Explained: Who Qualifies and How Much It Pays\n\n#Medicare #Medigap #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "medicare advantage vs medigap",
+   "medigap vs medicare advantage",
+   "medicare supplement vs advantage",
+   "medicare open enrollment period",
+   "medigap open enrollment",
+   "medicare plan g",
+   "medicare advantage pros and cons"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "MEDICARE CHOICE",
+  "hook": "WHICH ONE?",
+  "mood": "thinking",
+  "left": {
+   "label": "ADVANTAGE",
+   "value": "Network",
+   "sub": "lower premium · copays"
+  },
+  "right": {
+   "label": "MEDIGAP",
+   "value": "Any doctor",
+   "sub": "higher premium · fewer bills"
+  },
+  "band": "THE 6-MONTH WINDOW",
+  "note": "Medigap open enrollment starts with Part B at 65+",
+  "template": "BM"
+ }
+}

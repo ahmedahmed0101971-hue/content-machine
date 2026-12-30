@@ -7,8 +7,16 @@
 {% if oauth_url %}
 <div class="card" style="border-color:var(--green)">
   <h2>كمّل الربط ({{ 'جوجل درايف' if oauth_for == 'drive' else S.channels[oauth_for].name }})</h2>
+  {% if DESKTOP and oauth_auto %}
   <ol class="howto">
-    <li><a href="{{ oauth_url }}" target="_blank" rel="noopener"><strong>اضغط هنا وافتح صفحة جوجل</strong></a> واختار {{ 'حسابك الأساسي' if oauth_for == 'drive' else 'القناة الصح' }}.</li>
+    <li><a class="btn primary" href="{{ oauth_url }}" target="_blank" rel="noopener">افتح صفحة جوجل</a> واختار <b>قناة Benefit Math</b> (لو عندك كذا قناة).</li>
+    <li>لو ظهرت «Google hasn't verified this app»: اضغط <b>Advanced</b> ثم <b>Go to ... (unsafe)</b>. ده تطبيقك إنت.</li>
+    <li>وافق على الصلاحيات. هتظهرلك صفحة مكتوب فيها «تم ربط القناة ✅». ارجع هنا واعمل تحديث للصفحة.</li>
+  </ol>
+  <details><summary>لو ماظهرتش صفحة «تم»</summary>
+  {% endif %}
+  <ol class="howto">
+    {% if not (DESKTOP and oauth_auto) %}<li><a href="{{ oauth_url }}" target="_blank" rel="noopener"><strong>اضغط هنا وافتح صفحة جوجل</strong></a> واختار {{ 'حسابك الأساسي' if oauth_for == 'drive' else 'القناة الصح' }}.</li>{% endif %}
     <li>لو ظهرت رسالة "Google hasn't verified this app": اضغط <b>Advanced</b> ثم <b>Go to ... (unsafe)</b>. ده تطبيقك إنت، فعادي.</li>
     <li>وافق على كل الصلاحيات.</li>
     <li>هتتحول لصفحة <b>مش هتفتح</b> (This site can't be reached). ده طبيعي جداً.</li>
@@ -19,6 +27,7 @@
     <input class="ltr" type="text" name="pasted" placeholder="http://127.0.0.1:8765/?state=...&code=..." required>
     <p><button class="btn primary">تم · اربط</button></p>
   </form>
+  {% if DESKTOP and oauth_auto %}</details>{% endif %}
 </div>
 {% endif %}
 
@@ -29,7 +38,8 @@
     <details><summary>إزاي أعمله؟ (خطوة بخطوة)</summary>
     <ol class="howto">
       <li>افتح <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a> واعمل مشروع جديد باسم <code>content-machine</code>.</li>
-      <li>من <b>APIs &amp; Services ← Library</b> فعّل الأربعة دول: <code>YouTube Data API v3</code> و <code>YouTube Analytics API</code> و <code>Google Drive API</code> و <code>Cloud Text-to-Speech API</code>.</li>
+      <li>من <b>APIs &amp; Services ← Library</b> فعّل: <code>YouTube Data API v3</code> و <code>YouTube Analytics API</code> و <code>Cloud Text-to-Speech API</code>{% if not DESKTOP %} و <code>Google Drive API</code>{% endif %}.</li>
+      <li>{% if DESKTOP %}<b>عندك مشروع جوجل جاهز من السيرفر؟</b> استخدم نفس Client ID و Client secret ومفتاح الصوت، ومش محتاج تعمل حاجة جديدة.{% endif %}</li>
       <li>من <b>OAuth consent screen</b>: اختار <b>External</b>، اكتب اسم التطبيق وإيميلك، وكمّل.</li>
       <li><b>مهم جداً:</b> بعد ما تخلص، اضغط <b>Publish app</b> علشان يبقى <b>In production</b>. لو سبته Testing، الربط هيقف كل 7 أيام.</li>
       <li>من <b>Credentials ← Create credentials ← OAuth client ID</b> اختار النوع <b>Desktop app</b>.</li>
@@ -63,7 +73,7 @@
   </div>
 </section>
 
-<section class="card step {{ 'done' if S.drive.connected }}">
+{% if not DESKTOP %}<section class="card step {{ 'done' if S.drive.connected }}">
   <div class="n">3</div>
   <div style="flex:1">
     <h3>جوجل درايف</h3>
@@ -72,10 +82,10 @@
     <form method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="step" value="drive_start">
       <button class="btn {{ '' if S.drive.connected else 'primary' }}" {{ 'disabled' if not g.client_id }}>{{ 'اربط تاني' if S.drive.connected else 'اربط جوجل درايف' }}</button></form>
   </div>
-</section>
+</section>{% endif %}
 
 <section class="card step {{ 'done' if S.channels.values()|selectattr('youtube.connected')|list }}">
-  <div class="n">4</div>
+  <div class="n">{{ 3 if DESKTOP else 4 }}</div>
   <div style="flex:1">
     <h3>قنوات يوتيوب</h3>
     <p class="sub">كل قناة بتتربط لوحدها. وقت الموافقة اختار القناة (Brand Account) الصح.</p>
@@ -103,7 +113,7 @@
   </table></div>
 </section>
 
-<section class="card">
+{% if not DESKTOP %}<section class="card">
   <h3>كلمة السر والتحديث</h3>
   <form method="post" class="row">
     <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="step" value="password">
@@ -114,5 +124,5 @@
     <input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn">⟳ تحديث البرنامج لآخر نسخة</button>
   </form>
   <p><a href="{{ url_for('logout') }}">تسجيل خروج</a></p>
-</section>
+</section>{% endif %}
 {% endblock %}

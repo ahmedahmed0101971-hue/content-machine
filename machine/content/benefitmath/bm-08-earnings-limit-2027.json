@@ -1,0 +1,397 @@
+{
+ "schema": 1,
+ "id": "bm-08-earnings-limit-2027",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "When to claim",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Work and collect?",
+   "pill": "EARNINGS TEST",
+   "lines": [
+    {
+     "text": "Working and",
+     "color": "white"
+    },
+    {
+     "text": "collecting early?",
+     "color": "accent",
+     "cue": "collecting"
+    }
+   ],
+   "sub": {
+    "text": "Know the 2027 limit before you claim.",
+    "color": "alert",
+    "cue": "limit"
+   },
+   "vo": "Can you work and collect Social Security at the same time? Yes. But if you're younger than your full retirement age, there's an earnings limit, and going over it means some of your checks get held back. Here are the 2027 numbers, how the withholding works with a real example, and why the money isn't gone forever."
+  },
+  {
+   "type": "big_number",
+   "chapter": "Under full retirement age",
+   "label": "2027 LIMIT · UNDER FULL RETIREMENT AGE",
+   "value": 25560,
+   "prefix": "$",
+   "color": "accent",
+   "caption": "a year · $2,130 a month",
+   "cards": [
+    {
+     "label": "OVER THE LIMIT",
+     "value": "$1 withheld for every $2",
+     "color": "alert",
+     "cue": "every $2"
+    }
+   ],
+   "vo": "If you're under full retirement age for all of 2027, you can earn up to $25,560 with no effect on your benefits. Above that, Social Security withholds $1 of benefits for every $2 you earn over the limit."
+  },
+  {
+   "type": "big_number",
+   "chapter": "The year you reach it",
+   "label": "2027 LIMIT · YEAR YOU REACH FULL AGE",
+   "value": 67920,
+   "prefix": "$",
+   "color": "accent2",
+   "caption": "a year · $5,660 a month",
+   "cards": [
+    {
+     "label": "OVER THE LIMIT",
+     "value": "$1 withheld for every $3",
+     "color": "alert",
+     "cue": "every $3"
+    },
+    {
+     "label": "COUNTS ONLY",
+     "value": "Earnings before that month",
+     "color": "accent",
+     "cue": "before"
+    }
+   ],
+   "vo": "In the calendar year you reach full retirement age, the limit is much higher: $67,920. Over that, it's $1 withheld for every $3, and only the money you earn before the month you reach full retirement age counts. From that month on, there's no limit at all. Earn as much as you like."
+  },
+  {
+   "type": "cards",
+   "chapter": "Example",
+   "label": "EXAMPLE · AGE 63 · $1,400 A MONTH",
+   "cards": [
+    {
+     "label": "YOU EARN",
+     "value": "$35,560",
+     "color": "accent",
+     "cue": "35,560"
+    },
+    {
+     "label": "OVER THE LIMIT",
+     "value": "$10,000",
+     "color": "alert",
+     "cue": "10,000"
+    },
+    {
+     "label": "WITHHELD",
+     "value": "$5,000",
+     "color": "alert",
+     "cue": "5,000"
+    }
+   ],
+   "vo": "Example. You're 63, you claimed a $1,400 monthly benefit, and you earn $35,560 at your job in 2027. That's $10,000 over the limit. Half of that, $5,000, is withheld. Social Security usually does this by holding back whole checks at the start of the year. Four checks of $1,400 cover it, with $600 coming back to you. So you might see no deposit from January to April, then normal checks after that."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What counts",
+   "title": "WHAT COUNTS AS EARNINGS",
+   "items": [
+    {
+     "text": "Wages from a job",
+     "cue": "wages"
+    },
+    {
+     "text": "Net earnings from self-employment",
+     "cue": "self-employment"
+    },
+    {
+     "text": "Not: pensions, IRA withdrawals, interest, dividends",
+     "cue": "not"
+    }
+   ],
+   "vo": "What counts? Wages from a job and net earnings from self-employment. What doesn't count? Pensions, IRA or 401k withdrawals, interest, dividends, capital gains, and other government benefits. So a retiree living on savings and a pension isn't affected by this limit at all."
+  },
+  {
+   "type": "headline",
+   "chapter": "The money isn't lost",
+   "pill": "GOOD NEWS",
+   "lines": [
+    {
+     "text": "Withheld money",
+     "color": "white"
+    },
+    {
+     "text": "isn't lost forever",
+     "color": "accent2",
+     "cue": "isn't lost"
+    }
+   ],
+   "sub": {
+    "text": "Your benefit is recalculated at full retirement age.",
+    "color": "accent",
+    "cue": "recalculated"
+   },
+   "vo": "Here's the part most people miss. Withheld benefits aren't lost. When you reach full retirement age, Social Security recalculates your benefit to give you credit for the months that were withheld, so your monthly check goes up from then on. It's more like a forced delay than a fine."
+  },
+  {
+   "type": "checklist",
+   "chapter": "What to do",
+   "title": "BEFORE YOU CLAIM EARLY",
+   "items": [
+    {
+     "text": "Estimate your 2027 earnings",
+     "cue": "estimate"
+    },
+    {
+     "text": "Report expected earnings to Social Security",
+     "cue": "report"
+    },
+    {
+     "text": "If you'll be way over, consider waiting",
+     "cue": "waiting"
+    }
+   ],
+   "vo": "Before you claim early while working: estimate your earnings for the year, report them to Social Security so they can adjust in advance instead of asking for money back, and if you'll be far over the limit, consider simply waiting. Your check will be bigger anyway."
+  },
+  {
+   "type": "cards",
+   "chapter": "Year you reach full age example",
+   "label": "EXAMPLE · TURNING 67 IN SEPTEMBER 2027",
+   "cards": [
+    {
+     "label": "EARNED JAN–AUG",
+     "value": "$70,920",
+     "color": "accent",
+     "cue": "70,920"
+    },
+    {
+     "label": "OVER $67,920",
+     "value": "$3,000",
+     "color": "alert",
+     "cue": "3,000"
+    },
+    {
+     "label": "WITHHELD (1 PER 3)",
+     "value": "$1,000",
+     "color": "alert",
+     "cue": "1,000"
+    }
+   ],
+   "vo": "Another example, for the year you reach full retirement age. You turn 67 in September 2027 and earn $70,920 from January through August. Only those months count. You're $3,000 over the $67,920 limit, and at $1 for every $3, that's just $1,000 withheld. From September on, you can earn any amount."
+  },
+  {
+   "type": "headline",
+   "chapter": "The first-year monthly rule",
+   "pill": "FIRST YEAR RULE",
+   "lines": [
+    {
+     "text": "Retired mid-year?",
+     "color": "white"
+    },
+    {
+     "text": "There's a monthly test",
+     "color": "accent",
+     "cue": "monthly"
+    }
+   ],
+   "sub": {
+    "text": "$2,130 a month in 2027, under full retirement age.",
+    "color": "accent2",
+    "cue": "2,130"
+   },
+   "vo": "There's also a special rule for your first year of retirement. If you retire in the middle of the year and already earned more than the annual limit, Social Security can still pay you for any whole month you earn under $2,130 and don't do substantial self-employment work. So a big paycheck in spring doesn't cancel your benefits for the fall."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Does my spouse's benefit get withheld too?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "It can, if it's on your record.",
+    "color": "accent"
+   },
+   "vo": "If your spouse gets benefits on your record and you go over the limit, their benefit can be withheld too. But if your spouse is the one working, their earnings only affect their own benefit.",
+   "chapter": "Family benefits"
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "Do I have to report my earnings?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Yes. Report changes to avoid an overpayment.",
+    "color": "accent"
+   },
+   "vo": "Do you have to report your earnings? Yes. Give Social Security an estimate when you apply and update it if it changes. If you don't, they'll find out from your tax records later and send you a bill for the overpayment, which is much harder on your budget than adjusting in advance.",
+   "chapter": "Report earnings"
+  },
+  {
+   "type": "outro",
+   "kicker": "OFFICIAL LIMITS",
+   "domain": "ssa.gov",
+   "cta": "Next: Advantage vs Medigap",
+   "vo": "The 2027 limits are in Social Security's fact sheet, linked below. Next: Medicare Advantage versus Medigap."
+  }
+ ],
+ "facts": [
+  {
+   "value": "$25,560",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$67,920",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$2,130",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "$5,660",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "2027",
+   "source": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "kind": "literal",
+   "note": ""
+  },
+  {
+   "value": "63",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example age"
+  },
+  {
+   "value": "$35,560",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$10,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "35,560 - 25,560"
+  },
+  {
+   "value": "$5,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "half of 10,000"
+  },
+  {
+   "value": "$1,400",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example monthly benefit"
+  },
+  {
+   "value": "$600",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "5,000 - 4 x 1,400"
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "401(k)",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$70,920",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$3,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "70,920 - 67,920"
+  },
+  {
+   "value": "$1,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html",
+   "kind": "derived",
+   "note": "3,000 / 3"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · 2027 COLA fact sheet",
+   "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html"
+  },
+  {
+   "name": "SSA · Receiving benefits while working",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/whileworking.html"
+  }
+ ],
+ "ticker": [
+  "Under full retirement age · $25,560 a year",
+  "Year you reach it · $67,920",
+  "Monthly test · $2,130",
+  "No limit from your full retirement age"
+ ],
+ "youtube": {
+  "title": "Can You Work and Collect Social Security? The 2027 Earnings Limit Explained",
+  "description": "Working while collecting Social Security before full retirement age? In 2027 the limit is $25,560, or $67,920 in the year you reach full retirement age. Here's exactly how the withholding works.\n\nIn this video:\n• The 2027 earnings limits\n• How much gets withheld, with an example\n• What counts as earnings (and what doesn't)\n• Why withheld money isn't lost forever\n\nOfficial sources:\n• SSA · 2027 COLA fact sheet: https://www.ssa.gov/news/en/cola/factsheets/2027.html\n• SSA · Receiving benefits while working: https://www.ssa.gov/benefits/retirement/planner/whileworking.html\n\nWatch next: Medicare Advantage vs Medigap: Which One Fits You?\n\n#SocialSecurity #Retirement #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security earnings limit 2027",
+   "working while collecting social security",
+   "social security earnings test",
+   "retirement earnings test 2027",
+   "can i work and collect social security",
+   "social security work limit"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "WORKING + SOCIAL SECURITY",
+  "hook": "THE 2027 LIMIT",
+  "mood": "thinking",
+  "left": {
+   "label": "UNDER FULL AGE",
+   "value": "$25,560",
+   "sub": "$1 withheld per $2 over"
+  },
+  "right": {
+   "label": "YEAR YOU REACH IT",
+   "value": "$67,920",
+   "sub": "$1 withheld per $3 over"
+  },
+  "band": "NO LIMIT AFTER FULL AGE",
+  "note": "SSA 2027 fact sheet",
+  "template": "BM"
+ }
+}

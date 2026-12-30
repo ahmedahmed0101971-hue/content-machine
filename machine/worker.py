@@ -41,6 +41,20 @@ def tick() -> None:
     s = config.load_settings()
     db.kv_set("worker_heartbeat", time.time())
 
+    if config.DESKTOP:                     # Benefit Math Studio: local inbox, no radar, no Drive
+        from . import desktop
+        try:
+            desktop.import_inbox()
+        except Exception as e:
+            _throttled_error("inbox", f"مشكلة في قراءة فولدر الفيديوهات: {e}")
+        try:
+            pipeline.check_new()
+        except Exception as e:
+            _throttled_error("check", f"مشكلة في فحص الباكدجات: {e}")
+        if _due("cleanup", 86400):
+            pipeline.cleanup(keep_days=30)
+        return
+
     if drive_ready() and _due("import", 120):
         try:
             pipeline.import_from_drive()
@@ -208,7 +222,7 @@ def main() -> None:
             tick()
         except Exception as e:
             _throttled_error("tick", f"خطأ عام في الماكينة: {e}")
-        _stop.wait(30)
+        _stop.wait(10 if config.DESKTOP else 30)
 
 
 if __name__ == "__main__":

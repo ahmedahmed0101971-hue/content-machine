@@ -1,0 +1,336 @@
+{
+ "schema": 1,
+ "id": "bm-27-couples-claiming-strategies",
+ "channel": "benefitmath",
+ "format": "long",
+ "slot": "longA",
+ "date": "2027-01-06",
+ "priority": "normal",
+ "series": "Spouses and survivors",
+ "scenes": [
+  {
+   "type": "headline",
+   "chapter": "Two checks, one plan",
+   "pill": "MARRIED",
+   "lines": [
+    {
+     "text": "Two checks.",
+     "color": "white"
+    },
+    {
+     "text": "One plan.",
+     "color": "accent",
+     "cue": "one plan"
+    }
+   ],
+   "sub": {
+    "text": "The right order can be worth a lot.",
+    "color": "accent2",
+    "cue": "worth"
+   },
+   "vo": "When you're married, Social Security isn't two separate decisions. It's one plan with two checks, spousal benefits, and a survivor benefit at the end. The right order can be worth tens of thousands of dollars over a lifetime. Here are four common strategies and who each one fits."
+  },
+  {
+   "type": "headline",
+   "chapter": "The rule behind it all",
+   "pill": "KEY RULE",
+   "lines": [
+    {
+     "text": "When one spouse dies,",
+     "color": "white"
+    },
+    {
+     "text": "the larger check survives",
+     "color": "accent2",
+     "cue": "larger"
+    }
+   ],
+   "sub": {
+    "text": "The smaller one stops.",
+    "color": "alert",
+    "cue": "stops"
+   },
+   "vo": "First, the rule that drives everything. When one spouse dies, the survivor keeps the larger of the two checks, and the smaller one stops. So the higher earner's check is really a joint, lifetime check. Keep that in mind for all four strategies."
+  },
+  {
+   "type": "cards",
+   "chapter": "1 · Split strategy",
+   "label": "STRATEGY 1 · SPLIT",
+   "cards": [
+    {
+     "label": "LOWER EARNER",
+     "value": "Claims at 62 to full age",
+     "color": "accent",
+     "cue": "lower"
+    },
+    {
+     "label": "HIGHER EARNER",
+     "value": "Waits to 70",
+     "color": "accent2",
+     "cue": "higher"
+    },
+    {
+     "label": "FITS",
+     "value": "Healthy couple, some savings",
+     "color": "accent",
+     "cue": "fits"
+    }
+   ],
+   "vo": "Strategy one, the split. The lower earner claims earlier, bringing in some income, while the higher earner waits to 70 to build the biggest possible check, which also becomes the survivor benefit. Example: if the higher earner's full benefit is $2,800, waiting to 70 makes it about $3,472. This often fits a healthy couple with some savings."
+  },
+  {
+   "type": "cards",
+   "chapter": "2 · Both at full age",
+   "label": "STRATEGY 2 · BOTH AT FULL AGE",
+   "cards": [
+    {
+     "label": "BOTH",
+     "value": "Claim at full retirement age",
+     "color": "accent",
+     "cue": "both"
+    },
+    {
+     "label": "SPOUSAL",
+     "value": "Full 50% available",
+     "color": "accent2",
+     "cue": "50"
+    },
+    {
+     "label": "FITS",
+     "value": "Middle-of-the-road plan",
+     "color": "accent",
+     "cue": "fits"
+    }
+   ],
+   "vo": "Strategy two: both claim at full retirement age, 67 for most people now. No early reduction, and the lower earner gets the full spousal amount, up to 50%, if it's bigger than their own. A balanced, simple plan."
+  },
+  {
+   "type": "cards",
+   "chapter": "3 · Both delay",
+   "label": "STRATEGY 3 · BOTH TO 70",
+   "cards": [
+    {
+     "label": "BOTH",
+     "value": "Wait to 70",
+     "color": "accent2",
+     "cue": "70"
+    },
+    {
+     "label": "RESULT",
+     "value": "Two maximum checks",
+     "color": "accent",
+     "cue": "two"
+    },
+    {
+     "label": "FITS",
+     "value": "Similar earners, long lives, savings",
+     "color": "accent",
+     "cue": "similar"
+    }
+   ],
+   "vo": "Strategy three: both wait to 70. It works best when both have similar earnings, good health, and enough savings to bridge the gap. Note: if one spouse would mainly receive a spousal benefit, waiting past full retirement age doesn't increase it."
+  },
+  {
+   "type": "cards",
+   "chapter": "4 · Both early",
+   "label": "STRATEGY 4 · BOTH EARLY",
+   "cards": [
+    {
+     "label": "BOTH",
+     "value": "Claim at 62",
+     "color": "alert",
+     "cue": "62"
+    },
+    {
+     "label": "TRADE-OFF",
+     "value": "Lower checks for life",
+     "color": "alert",
+     "cue": "lower"
+    },
+    {
+     "label": "FITS",
+     "value": "Health issues or real need",
+     "color": "accent",
+     "cue": "need"
+    }
+   ],
+   "vo": "Strategy four: both claim early. It means smaller checks for life and a smaller survivor benefit, but it can be right when health is poor, when money is needed now, or when there's no other way to cover basic bills."
+  },
+  {
+   "type": "headline",
+   "pill": "YOU ASKED",
+   "lines": [
+    {
+     "text": "What if one of us never worked?",
+     "color": "white"
+    }
+   ],
+   "sub": {
+    "text": "Up to 50% as a spousal benefit.",
+    "color": "accent"
+   },
+   "vo": "What if one spouse never worked? They can still get up to 50% of the other's full benefit at their own full retirement age, once the worker has filed. Example: if the worker's full benefit is $2,000, the spouse could get up to $1,000.",
+   "chapter": "One never worked"
+  },
+  {
+   "type": "checklist",
+   "chapter": "Decide together",
+   "title": "DECIDE TOGETHER",
+   "items": [
+    {
+     "text": "Both get your estimates at ssa.gov",
+     "cue": "estimates"
+    },
+    {
+     "text": "Compare ages and health honestly",
+     "cue": "health"
+    },
+    {
+     "text": "Plan for the survivor's income",
+     "cue": "survivor"
+    }
+   ],
+   "vo": "Decide together: both of you get your estimates, talk honestly about health and family history, and plan for the survivor's income, not just the first few years."
+  },
+  {
+   "type": "cards",
+   "chapter": "Age gap couples",
+   "label": "BIG AGE GAP?",
+   "cards": [
+    {
+     "label": "OLDER, HIGHER EARNER",
+     "value": "Waiting protects a younger spouse",
+     "color": "accent2",
+     "cue": "older"
+    },
+    {
+     "label": "WHY",
+     "value": "The survivor may live many more years",
+     "color": "accent",
+     "cue": "survivor"
+    }
+   ],
+   "vo": "If there's a big age gap, and the older spouse is the higher earner, waiting can matter even more. The younger spouse may live many years as a survivor, on the older spouse's bigger check."
+  },
+  {
+   "type": "outro",
+   "kicker": "GET BOTH ESTIMATES",
+   "domain": "ssa.gov/myaccount",
+   "cta": "Next: lower the tax on benefits",
+   "vo": "Next: four legal ways to lower the tax on your Social Security."
+  }
+ ],
+ "facts": [
+  {
+   "value": "70",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "50%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "8%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "62",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "67",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$2,800",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "$3,472",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": "124% of 2,800"
+  },
+  {
+   "value": "$1,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  },
+  {
+   "value": "124%",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/delayret.html",
+   "kind": "derived",
+   "note": ""
+  },
+  {
+   "value": "$2,000",
+   "source": "https://www.ssa.gov/benefits/retirement/planner/applying7.html",
+   "kind": "derived",
+   "note": "example"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SSA · Benefits for spouses",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/applying7.html"
+  },
+  {
+   "name": "SSA · Survivors benefits",
+   "url": "https://www.ssa.gov/benefits/survivors/"
+  },
+  {
+   "name": "SSA · Delayed retirement credits",
+   "url": "https://www.ssa.gov/benefits/retirement/planner/delayret.html"
+  }
+ ],
+ "ticker": [
+  "The survivor keeps the larger check",
+  "Spousal benefit · up to 50% at full age",
+  "Delayed credits · +8% a year to 70",
+  "No delayed credits on spousal benefits"
+ ],
+ "youtube": {
+  "title": "Married? 4 Social Security Claiming Strategies for Couples",
+  "description": "Married couples have more Social Security choices than singles, and the right one can add tens of thousands of dollars over a lifetime. Here are four common strategies and who each one fits.\n\nIn this video:\n• Higher earner waits, lower earner claims\n• Both claim at full retirement age\n• Both delay to 70\n• Both claim early, and when that makes sense\n\nOfficial sources:\n• SSA · Benefits for spouses: https://www.ssa.gov/benefits/retirement/planner/applying7.html\n• SSA · Survivors benefits: https://www.ssa.gov/benefits/survivors/\n• SSA · Delayed retirement credits: https://www.ssa.gov/benefits/retirement/planner/delayret.html\n\nWatch next: 4 Legal Ways to Lower the Tax on Your Social Security\n\n#SocialSecurity #Marriage #BenefitMath\n\nEducational content only, not financial, legal, tax or medical advice. Narration is AI-generated; every figure is checked against the official sources above. Benefit Math is independent and is not affiliated with the Social Security Administration, Medicare, the IRS or any government agency.",
+  "tags": [
+   "social security strategies for married couples",
+   "when should married couples claim social security",
+   "spousal benefit strategy",
+   "social security couples",
+   "maximize social security married"
+  ],
+  "category_id": "27"
+ },
+ "thumbnail": {
+  "theme": "A",
+  "chip": "MARRIED COUPLES",
+  "hook": "WHO CLAIMS FIRST?",
+  "mood": "thinking",
+  "left": {
+   "label": "LOWER EARNER",
+   "value": "Claim",
+   "sub": "earlier"
+  },
+  "right": {
+   "label": "HIGHER EARNER",
+   "value": "Wait",
+   "sub": "to 70"
+  },
+  "band": "THE BIGGER CHECK SURVIVES",
+  "note": "4 strategies · who each one fits",
+  "template": "BM"
+ }
+}
