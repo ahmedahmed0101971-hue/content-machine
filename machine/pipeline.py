@@ -123,13 +123,14 @@ def workdir(pid: str) -> Path:
     return d
 
 
-def stretch_timeline(speech: list[float], min_long: float, max_pause: float = 3.5):
-    """Long videos must pass 8:00 for mid-roll ads: add short natural pauses between scenes (at most max_pause each)."""
-    tl = build_timeline(speech)
-    if tl[-1].end >= min_long:
+def stretch_timeline(speech: list[float], min_long: float, max_pause: float = 3.5, pause: float = 0.0):
+    """Calm pace: `pause` seconds of silence after each scene. Long videos must pass 8:00 for mid-roll ads,
+    so if needed the pause grows (at most max_pause per scene). Captions keep following the real voice."""
+    tl = build_timeline(speech, pause=pause)
+    if not min_long or tl[-1].end >= min_long:
         return tl
-    extra = min(max_pause, (min_long - tl[-1].end) / len(speech) + 0.05)
-    return build_timeline([x + extra for x in speech])
+    extra = min(max_pause, pause + (min_long - tl[-1].end) / len(speech) + 0.05)
+    return build_timeline(speech, pause=max(pause, extra))
 
 
 def render_package(p: dict, with_voice: bool = True, progress=None) -> dict:
@@ -147,10 +148,9 @@ def render_package(p: dict, with_voice: bool = True, progress=None) -> dict:
     else:
         speech = [estimate_speech(sc["vo"], float(ch["voice"].get("rate", 1.0))) for sc in pkg["scenes"]]
         clips = [audio.placeholder_speech(x) for x in speech]
-    tl = build_timeline(speech)
-    min_long = float(ch.get("min_long_seconds", 0) or 0)
-    if pkg["format"] == "long" and min_long:
-        tl = stretch_timeline(speech, min_long)
+    min_long = float(ch.get("min_long_seconds", 0) or 0) if pkg["format"] == "long" else 0
+    tl = stretch_timeline(speech, min_long, pause=float(ch.get("scene_pause", 0) or 0))
+    if min_long:
         if tl[-1].end < min_long:
             events.warn(f"«{pkg['youtube']['title'][:60]}» مدته {tl[-1].end / 60:.1f} دقيقة، أقل من {min_long / 60:.1f}")
     r = VideoRenderer(pkg, ch["theme"], tl)

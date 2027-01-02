@@ -106,6 +106,15 @@ def _migrate(s: dict) -> dict:
             m["full_auto"] = True
             m["auto_publish"] = True
         done.add("money_full_auto")
+    if "bm_light_calm" not in done:                    # owner asked (2027-01-02): white theme, big type, calm pace
+        b = s.get("channels", {}).get("benefitmath")
+        if b is not None:
+            d = _default_channels().get("benefitmath", {})
+            b.setdefault("theme", {}).update({k: d.get("theme", {}).get(k) for k in
+                                              ("mode", "pace", "bg_top", "bg_bot", "accent", "accent2", "alert") if k in d.get("theme", {})})
+            b.setdefault("voice", {})["rate"] = min(float(b.get("voice", {}).get("rate", 0.88)), 0.88)
+            b["scene_pause"] = d.get("scene_pause", 0.8)
+        done.add("bm_light_calm")
     s["_migrations"] = sorted(done)
     return s
 

@@ -130,7 +130,11 @@ def env(t: float, t0: float, end: float, dur: float = 0.45) -> float:
     return ease((t - t0) / dur) * (1 - ease((t - (end - 0.35)) / 0.35))
 
 
-def anim(frame, layer, x, y, t, t0, end, kind="up", anchor="lm", dur=0.45) -> None:
+ANIM_DUR = 0.45  # set to a slower value for a calm pace
+
+
+def anim(frame, layer, x, y, t, t0, end, kind="up", anchor="lm", dur=None) -> None:
+    dur = ANIM_DUR if dur is None else dur
     p = clamp((t - t0) / dur)
     a = env(t, t0, end, dur)
     if kind == "up":
@@ -143,15 +147,16 @@ def anim(frame, layer, x, y, t, t0, end, kind="up", anchor="lm", dur=0.45) -> No
         place(frame, layer, x, y, a, anchor=anchor)
 
 
-def background(w: int, h: int, top: tuple, bot: tuple) -> Image.Image:
+def background(w: int, h: int, top: tuple, bot: tuple, dots: tuple = (255, 255, 255, 22)) -> Image.Image:
     y = np.linspace(0, 1, h)[:, None, None]
     grad = (np.array(top) + (np.array(bot) - np.array(top)) * y).repeat(w, axis=1)
     img = Image.fromarray(grad.astype(np.uint8), "RGB").convert("RGBA")
+    dot_col = dots
     dots = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(dots)
     for gx in range(48, w, 48):
         for gy in range(48, h, 48):
-            d.point((gx, gy), fill=(255, 255, 255, 22))
+            d.point((gx, gy), fill=dot_col)
     img.alpha_composite(dots)
     return img
 

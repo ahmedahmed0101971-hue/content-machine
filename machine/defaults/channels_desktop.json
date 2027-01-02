@@ -4,24 +4,64 @@
     "enabled": true,
     "auto_publish": false,
     "full_auto": false,
-    "youtube": {"connected": false, "channel_title": "", "channel_id": ""},
+    "youtube": {
+      "connected": false,
+      "channel_title": "",
+      "channel_id": ""
+    },
     "theme": {
       "brand": "BENEFIT MATH",
       "badge": "=",
-      "accent": "#E8A33D",
-      "accent2": "#7FC8A9",
-      "alert": "#FF8A5B",
-      "bg_top": "#0B2238",
-      "bg_bot": "#123456",
-      "ticker_label": "KEY FACTS"
+      "accent": "#B45309",
+      "accent2": "#047857",
+      "alert": "#C2410C",
+      "bg_top": "#FBF8F2",
+      "bg_bot": "#EDF1F7",
+      "ticker_label": "KEY FACTS",
+      "mode": "light",
+      "pace": "calm"
     },
-    "voice": {"name": "en-US-Chirp3-HD-Charon", "rate": 0.92},
+    "voice": {
+      "name": "en-US-Chirp3-HD-Charon",
+      "rate": 0.88
+    },
     "min_long_seconds": 495,
-    "slots": {"longA": "09:00", "longB": "15:00", "short1": "19:00"},
-    "limits": {"max_long": 3, "max_short": 2},
-    "blocked_words": ["election", "candidate", "democrat", "republican", "trump", "biden", "cure", "miracle", "free money", "stimulus check", "celebrity"],
+    "slots": {
+      "longA": "09:00",
+      "longB": "15:00",
+      "short1": "19:00"
+    },
+    "limits": {
+      "max_long": 3,
+      "max_short": 2
+    },
+    "blocked_words": [
+      "election",
+      "candidate",
+      "democrat",
+      "republican",
+      "trump",
+      "biden",
+      "cure",
+      "miracle",
+      "free money",
+      "stimulus check",
+      "celebrity"
+    ],
     "allowed_phrases": [],
-    "priority_keywords": ["social security", "ssi", "ssdi", "cola", "medicare", "part b", "irs", "401(k)", "survivor", "spousal"],
-    "sources": []
+    "priority_keywords": [
+      "social security",
+      "ssi",
+      "ssdi",
+      "cola",
+      "medicare",
+      "part b",
+      "irs",
+      "401(k)",
+      "survivor",
+      "spousal"
+    ],
+    "sources": [],
+    "scene_pause": 0.8
   }
 }
